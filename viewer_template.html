@@ -153,7 +153,9 @@
     ::-webkit-scrollbar-track { background: transparent }
     ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 99px; border: 2px solid var(--bg) }
     html { scrollbar-color: var(--border) transparent; }
+    .yx-apps-btn { color: var(--text); border-color: var(--border) !important; height: 38px !important; width: 38px !important; }
   </style>
+  <script src="https://yosoymitxel.github.io/Web-scrapping/apps.js" defer></script>
 </head>
 
 <body>
@@ -529,7 +531,17 @@
               )}
             </div>
 
-            {/* Footer actions */}
+            {/* Footer actions: además, seguir el local (Panel avisa) y calcular la compra (Compra) */}
+            <div className="px-4 pt-3 flex flex-wrap gap-x-4 gap-y-1 text-xs font-semibold" style={{ color: 'var(--muted)' }}>
+              <a className="underline underline-offset-4 hover:opacity-80" target="_blank" rel="noreferrer"
+                href={`https://yosoymitxel.github.io/calculadora-para-descuentos/?lugar=${encodeURIComponent(promo.title)}#calculadora`}>
+                <i className="fa-solid fa-calculator mr-1" aria-hidden="true"></i>Calcular una compra
+              </a>
+              <a className="underline underline-offset-4 hover:opacity-80" target="_blank" rel="noreferrer"
+                href={`https://yosoymitxel.github.io/Web-scrapping/?area=promos&local=${encodeURIComponent(promo.title)}#compras`}>
+                <i className="fa-solid fa-bell mr-1" aria-hidden="true"></i>Seguir este local
+              </a>
+            </div>
             <div className="p-4 border-t border-slate-800/40 flex gap-2">
               {promo.discount_percent > 0 && (
                 <button onClick={() => onCalc(promo)}
@@ -713,6 +725,7 @@
                   title={theme === 'dark' ? 'Modo claro' : 'Modo oscuro'} aria-label={theme === 'dark' ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro'}>
                   <i className={`fa-solid ${theme === 'dark' ? 'fa-sun' : 'fa-moon'} text-sm`} aria-hidden="true"></i>
                 </button>
+                <button data-apps></button>
               </div>
               <div className="flex gap-1.5 flex-wrap">
                 {BANKS.map(b => (
