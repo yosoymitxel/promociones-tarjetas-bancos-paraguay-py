@@ -56,17 +56,19 @@
   {
     "id": "basa-90738a3b",
     "title": "CUOTAS SIN INTERESES EN COMPRAS INTERNACIONALES",
-    "desc": null,
+    "desc": "Hasta 6 cuotas sin intereses\nTarjetas: 3. No aplica el beneficio a las Empresariales\nDías: Todos los días\nVigencia: y actualizada para",
     "img": "",
     "href": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/destacadas%20abril/compras%20al%20exterior%20en%20cuotas.pdf",
     "bankId": "basa",
     "bankShort": "BASA",
     "bankColor": "#F59E0B",
     "category": "Otros",
-    "discount_percent": null,
-    "days": [],
-    "installments": 0,
     "validity": null,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "discount_percent": null,
     "expired": false
   },
   {
@@ -3555,7 +3557,7 @@
     "id": "basa-6c2c5846",
     "title": "Celebra",
     "desc": "Tarjetas: Visa Clásica, Visa Oro, Visa Signature, MasterCard Clásica, Basa MasterCard Oro, MasterCard Black, Afinidad Farmacenter, Afinidad Club Libertad\nDías: Todos los días\nVigencia: Todos los días hasta el 31 de diciembre de 2027.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/celebra_136x9617edcf54-e624-4847-9b40-643e6d1dcbc8.png",
+    "img": "",
     "href": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/CUOTAS%20EXTENDIDAS%202027/Celebra.pdf",
     "bankId": "basa",
     "bankShort": "BASA",
@@ -6977,24 +6979,6 @@
     "expired": false
   },
   {
-    "id": "gnb-04ef1935",
-    "title": "Areté Perón - Apertura",
-    "desc": "Hasta 25% de reintegro todos los sábados.\n \nDel 17 de octubre al 28 de noviembre del 2026.\n\n25% de reintegro para pagos con tarjetas de crédito Mastercard afinidades Black, Black Premier y Metalcard Premier del Banco GNB Paraguay.\n20% de reintegro para pagos con tarjetas de crédito Mastercard afinidades Clásicas y Oro del Banco GNB Paraguay.\nTope de compra por periodo de la promoción: Gs. 2.000.000 (guaraníes dos millones) por cuenta de tarjeta de crédito (incluye titulares y adicionales), el cual aplica de forma independiente a este beneficio.\nLos reintegros serán reflejados de manera automática en el extracto del cliente, en un período de 24 a 48hs hábiles luego de la compra.\nNo acumulable con otras promociones.\n\n✓ Areté Perón - Av. Juan Domingo Perón - Asunción, Paraguay",
-    "img": "https://www.beneficiosbancognb.com.py/imagenes/5378_img-d%C3%ADa-gnb-arete-per%C3%B3n.png",
-    "href": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/680",
-    "bankId": "gnb",
-    "bankShort": "GNB",
-    "bankColor": "#10B981",
-    "category": "🛒 Supermercados",
-    "discount_percent": 25,
-    "days": [
-      "Sábado"
-    ],
-    "installments": null,
-    "validity": "Del 17 de octubre al 28 de noviembre del 2026",
-    "expired": false
-  },
-  {
     "id": "gnb-8763619c",
     "title": "La Ruta Gastronómica",
     "desc": "Los sábados y domingos hasta 25% de reintegro.\n \nDel 05 de septiembre al 29 de noviembre del 2026.\n\n25% de reintegro para pagos con tarjetas de crédito Mastercard Black, Black Premier y Metalcard Premier.\n20% de reintegro para pagos con tarjetas de crédito Mastercard Clásica y Oro.\nTicket mínimo de compra: Gs. 250.000 (guaraníes doscientos cincuenta mil) para aplicar al reintegro, compras menores no aplican a la promoción.\nEl descuento será aplicado vía reintegro en el extracto al cierre o podrá visualizarlo a través de la app en los movimientos mensuales de su tarjeta.\nTope de compra mensual en el conjunto de locales adheridos: Gs. 1.000.000 (guaranies un millón) por cuenta de tarjeta de crédito (incluye titulares y adicionales).\nNo aplica para pagos realizados a través de plataformas de terceros como Pedidos ya, Monchis entre otros.\nBeneficio no acumulable con otras promociones.\nLa promoción aplica para pagos realizados a través del delivery propio de los locales.",
@@ -7332,44 +7316,6 @@
     "expired": false
   },
   {
-    "id": "gnb-b68c2c05",
-    "title": "Dermocosmética",
-    "desc": "Hasta 25% de reintegro + 3 cuotas sin intereses los días viernes y sábados.\n \nDel 02 de enero al 28 de noviembre del 2026.\n\n25% de reintegro para pagos vía QR con tarjetas de crédito Mastercard afinidades Black, Black Premier y Metalcard Premier del Banco GNB Paraguay.\n20% de reintegro para pagos con tarjetas de crédito Mastercard afinidades Black, Black Premier y Metalcard Premier del Banco GNB Paraguay.\nHasta 3 cuotas sin intereses para pagos con tarjetas de crédito Mastercard afinidades Black, Black Premier y Metalcard Premier del Banco GNB Paraguay.\nLos reintegros serán realizados de manera automática en la tarjeta del cliente, el cual será reflejado en el extracto y en los movimientos mensuales de su tarjeta en la aplicación del banco. Para el fraccionamiento de las cuotas el cliente deberá solicitar/seleccionar la cantidad de cuotas que desea al momento del pago. Las cuotas se verán reflejadas en el extracto del cliente.\nTope de compra mensual en el conjunto de locales adheridos: Gs. 1.500.000 (guaranies un millón quinientos mil) por cuenta de tarjeta de crédito (incluye titulares y adicionales).\n\n\n\nConsulte las bases y condiciones para información acerca de los locales adheridos.",
-    "img": "https://www.beneficiosbancognb.com.py/imagenes/4153_bb-dermo-web.png",
-    "href": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/322",
-    "bankId": "gnb",
-    "bankShort": "GNB",
-    "bankColor": "#10B981",
-    "category": "💊 Salud y belleza",
-    "discount_percent": 25,
-    "days": [
-      "Sábado",
-      "Viernes"
-    ],
-    "installments": 3,
-    "validity": "Del 02 de enero al 28 de noviembre del 2026",
-    "expired": false
-  },
-  {
-    "id": "gnb-a6a75c98",
-    "title": "Peluquerías & Spa",
-    "desc": "Hasta 25% de reintegro + 3 cuotas sin intereses los días viernes y sábado.\n \nDel 02 de enero al 28 de noviembre del 2026.\n\n25% de reintegro para pagos vía QR con tarjetas de crédito Mastercard afinidades Black, Black Premier y Metalcard Premier del Banco GNB Paraguay.\n20% de reintegro para pagos con tarjetas de crédito Mastercard afinidades Black, Black Premier y Metalcard Premier del Banco GNB Paraguay.\nHasta 3 cuotas sin intereses para pagos con tarjetas de crédito Mastercard afinidades Black, Black Premier y Metalcard Premier del Banco GNB Paraguay.\nLos reintegros serán realizados de manera automática en la tarjeta del cliente, el cual será reflejado en el extracto y en los movimientos mensuales de su tarjeta en la aplicación del banco. Para el fraccionamiento de las cuotas el cliente deberá solicitar/seleccionar la cantidad de cuotas que desea al momento del pago. Las cuotas se verán reflejadas en el extracto del cliente.\nTope de compra mensual en el conjunto de locales adheridos: Gs. 1.500.000 (guaranies un millón quinientos mil) por cuenta de tarjeta de crédito (incluye titulares y adicionales).\n\n \nConsulte las bases y condiciones para información acerca de los locales adheridos.",
-    "img": "https://www.beneficiosbancognb.com.py/imagenes/4154_bb-pelu-spa-web.png",
-    "href": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/323",
-    "bankId": "gnb",
-    "bankShort": "GNB",
-    "bankColor": "#10B981",
-    "category": "💊 Salud y belleza",
-    "discount_percent": 25,
-    "days": [
-      "Sábado",
-      "Viernes"
-    ],
-    "installments": 3,
-    "validity": "Del 02 de enero al 28 de noviembre del 2026",
-    "expired": false
-  },
-  {
     "id": "gnb-aaa1f408",
     "title": "Farmavip",
     "desc": "20% de reintegro los días miércoles\n \nDel 12 de agosto al 30 de diciembre del 2026.\n\n20% de reintegro para pagos con tarjetas de crédito Mastercard del Banco GNB Paraguay todos los miércoles.\nTope de compra mensual: Gs. 1.000.000 (guaraníes un millón) por cuenta de tarjeta de crédito (incluye titulares y adicionales), el cual aplica en forma conjunta a todos los locales del comercio.\nEl 10% del descuento será aplicado en mostrador por el comercio al momento del pago y el porcentaje restante vía reintegro en el extracto del cliente lo cual será reflejado al cierre o podrá visualizarlo en su app en los movimientos mensuales de su tarjeta.\nNo aplica para pedidos realizados vía delivery y/o e-commerce.\nNo acumulable con otras promociones.",
@@ -7428,24 +7374,6 @@
     "expired": false
   },
   {
-    "id": "gnb-07098390",
-    "title": "Pame Garelik Bags",
-    "desc": "20% de descuento + Hasta 6 cuotas sin intereses los días sábados.\n \nDel 04 de julio al 28 de noviembre del 2026.\n\n20% de descuento para pagos con tarjetas de crédito Mastercard Clásicas, Oro, Black, Black Premier y Metalcard Premier del Banco GNB Paraguay.\nHasta 6 cuotas sin intereses con las tarjetas de crédito del Banco GNB Paraguay.\nTope de compra mensual: Gs. 1.500.000 (guaraníes un millón quinientos mil) por cuenta de tarjeta de crédito Incluye titulares y adicionales.\nNo aplica para pagos realizados a través de plataformas de terceros y/o e-commerce.\nNo acumulable con otras promociones.",
-    "img": "https://www.beneficiosbancognb.com.py/imagenes/5241_pame-garelik-06-2026-web.png",
-    "href": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/632",
-    "bankId": "gnb",
-    "bankShort": "GNB",
-    "bankColor": "#10B981",
-    "category": "Otros",
-    "discount_percent": 20,
-    "days": [
-      "Sábado"
-    ],
-    "installments": 6,
-    "validity": "Del 04 de julio al 28 de noviembre del 2026",
-    "expired": false
-  },
-  {
     "id": "gnb-3f7fd68b",
     "title": "Liberato",
     "desc": "20% de reintegro los días viernes.\n \nDel 02 de octubre al 29 de enero del 2027.\n\n20% de reintegro para pagos con tarjetas de crédito Mastercard del Banco GNB Paraguay.\nTope de compra mensual: Gs. 1.000.000 (guaraníes un millón) por cuenta de tarjeta de crédito (incluye titulares y adicionales), el cual aplica en forma conjunta con todas las sucursales de lácteos, restaurantes y heladerías.\nLos reintegros serán reflejados de manera automática en el extracto del cliente, en un período de 24 a 48hs hábiles luego de la compra.\nNo acumulable con otras promociones.",
@@ -7461,24 +7389,6 @@
     ],
     "installments": null,
     "validity": "Del 02 de octubre al 29 de enero del 2027",
-    "expired": false
-  },
-  {
-    "id": "gnb-e65e7dcc",
-    "title": "Mongomery",
-    "desc": "20% de descuento los días sábados.\n \nDel 04 de julio al 28 de noviembre del 2026.\n\n20% de descuento para pagos con tarjetas de crédito Mastercard Clásicas, Oro, Black, Black Premier y Metalcard Premier del Banco GNB Paraguay.\nTope de compra mensual: Gs. 1.000.000 (guaraníes un millón) por cuenta de tarjeta de crédito Incluye titulares y adicionales.\nEl 10% de descuento será aplicado por el comercio en caja/mostrador al momento del pago y el 10% restante será vía reintegro en el extracto al cierre o podrá visualizarlo en su app en los movimientos mensuales de su tarjeta.\nNo aplica para pagos realizados a través de plataformas de terceros y/o e-commerce.\nNo acumulable con otras promociones.",
-    "img": "https://www.beneficiosbancognb.com.py/imagenes/2135_mongomery-al-11-2025-web.png",
-    "href": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/31",
-    "bankId": "gnb",
-    "bankShort": "GNB",
-    "bankColor": "#10B981",
-    "category": "Otros",
-    "discount_percent": 20,
-    "days": [
-      "Sábado"
-    ],
-    "installments": null,
-    "validity": "Del 04 de julio al 28 de noviembre del 2026",
     "expired": false
   },
   {
@@ -7551,24 +7461,6 @@
     ],
     "installments": null,
     "validity": "Del 19 de octubre del 2026 al 26 de abril del 2027",
-    "expired": false
-  },
-  {
-    "id": "gnb-bd51f056",
-    "title": "Penina Shoes - Galan For Men",
-    "desc": "20% de descuento los días sábados.\n \nDel 04 de julio al 28 de noviembre del 2026.\n\n20% de descuento para pagos con tarjetas de crédito Mastercard Clásicas, Oro, Black, Black Premier y Metalcard Premier del Banco GNB Paraguay.\nTope de compra mensual: Gs. 1.000.000 (guaraníes un milón) por cuenta de tarjeta de crédito (incluye titulares y adicionales).\nNo aplica para pagos realizados a través de plataformas de terceros y/o e-commerce.\nEl 10% de descuento será aplicado por el comercio en caja/mostrador al momento del pago y el 10% restante será vía reintegro en el extracto al cierre o podrá visualizarlo en su app en los movimientos mensuales de su tarjeta.\nNo acumulable con otras promociones.",
-    "img": "https://www.beneficiosbancognb.com.py/imagenes/4762_penina-al-11-2025-web.png",
-    "href": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/488",
-    "bankId": "gnb",
-    "bankShort": "GNB",
-    "bankColor": "#10B981",
-    "category": "Otros",
-    "discount_percent": 20,
-    "days": [
-      "Sábado"
-    ],
-    "installments": null,
-    "validity": "Del 04 de julio al 28 de noviembre del 2026",
     "expired": false
   },
   {
@@ -7759,42 +7651,6 @@
     "expired": false
   },
   {
-    "id": "gnb-37e12d8a",
-    "title": "Calzados Rajomar",
-    "desc": "Hasta 20% de descuento + Hasta 6 cuotas sin intereses todos los sábados.\n \nDel 18 de julio al 28 de noviembre del 2026.\n\n20% de descuento para pagos con tarjetas de crédito Mastercard Black, Black Premier y Metalcard Premier del Banco GNB Paraguay.\n15% de descuento para pagos con tarjetas de crédito Mastercard Clásicas y Oro del Banco GNB Paraguay.\nHasta 6 cuotas sin intereses para pagos con tarjetas de crédito del Banco GNB Paraguay.\nTope de compra mensual: Gs. 1.000.000 (guaraníes un millón) por cuenta de tarjeta de crédito Incluye titulares y adicionales, (aplica en forma conjunta a los dos comercios adheridos).\nNo aplica para pagos realizados a través de plataformas de terceros y/o e-commerce.\nNo acumulable con otras promociones.",
-    "img": "https://www.beneficiosbancognb.com.py/imagenes/5260_rajomar-2026-web.png",
-    "href": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/640",
-    "bankId": "gnb",
-    "bankShort": "GNB",
-    "bankColor": "#10B981",
-    "category": "👗 Moda",
-    "discount_percent": 20,
-    "days": [
-      "Sábado"
-    ],
-    "installments": 6,
-    "validity": "Del 18 de julio al 28 de noviembre del 2026",
-    "expired": false
-  },
-  {
-    "id": "gnb-dc3c38d5",
-    "title": "Tienda Shelly",
-    "desc": "20% de descuento + Hasta 6 cuotas sin intereses los sábados.\n \nDel 01 de agosto al 28 de noviembre del 2026.\n\n20% de descuento para pagos con las tarjetas de crédito Mastercard del Banco GNB Paraguay.\nHasta 6 cuotas sin intereses con las tarjetas de crédito del Banco GNB Paraguay.\nTope de compra mensual: Gs. 1.000.000 (guaranies un millón) por cuenta de tarjeta de crédito (incluye titulares y adicionales)\nNo participan de la promoción las tarjetas de débito y crédito de afinidades Empresariales, Corporativas, Gift Card, Gourmet y Prepagas.\nNo acumulable con otras promociones.",
-    "img": "https://www.beneficiosbancognb.com.py/imagenes/5272_shelly-2026-web.png",
-    "href": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/644",
-    "bankId": "gnb",
-    "bankShort": "GNB",
-    "bankColor": "#10B981",
-    "category": "Otros",
-    "discount_percent": 20,
-    "days": [
-      "Sábado"
-    ],
-    "installments": 6,
-    "validity": "Del 01 de agosto al 28 de noviembre del 2026",
-    "expired": false
-  },
-  {
     "id": "gnb-f40545d9",
     "title": "Moët Hennessy",
     "desc": "Hasta 25% de descuento los jueves y viernes + Hasta 6 cuotas sin intereses todos los días.\n \nDel 27 de agosto al 31 de diciembre del 2026.\n\n25% de descuento para pagos con tarjetas de crédito Mastercard afinidades Black, Black Premier y Metalcard Premier del Banco GNB Paraguay.\n20% de descuento para pagos con tarjetas de crédito Mastercard afinidades Clásicas y Oro del Banco GNB Paraguay.\nHasta 6 cuotas sin intereses todos los días para pagos con tarjetas de crédito del Banco GNB Paraguay.\nTope de compra mensual: Gs. 1.500.000 (guaraníes un millón quinientos mil) por cuenta de tarjeta de crédito (incluye titulares y adicionales), el cual aplica en forma conjunta a todos los locales de los comercios adheridos.\nLos reintegros serán reflejados de manera automática en el extracto del cliente, en un período de 24 a 48hs hábiles luego de la compra.\nNo participan de la promoción las tarjetas de débito y crédito de afinidades Empresariales, Corporativas, Gift Card, Gourmet y Prepagas.\nNo acumulable con otras promociones.",
@@ -7864,24 +7720,6 @@
     ],
     "installments": null,
     "validity": "Del 11 de septiembre al 25 de diciembre del 2026",
-    "expired": false
-  },
-  {
-    "id": "gnb-965005ee",
-    "title": "Athina Sleepwear",
-    "desc": "20% de descuento los viernes y sábados +  Hasta 6 cuotas sin intereses todos los días.\n \nDel 18 de septiembre al 28 de noviembre del 2026.\n\n20% de descuento para pagos con tarjetas de crédito del Banco GNB Paraguay.\nHasta 6 cuotas sin intereses todos los días para pagos con tarjetas de crédito del Banco GNB Paraguay.\nLos reintegros serán reflejados de manera automática en el extracto del cliente, en un período de 24 a 48hs hábiles luego de la compra.\nNo participan de la promoción las tarjetas de débito y crédito de afinidades Empresariales, Corporativas, Gift Card, Gourmet y Prepagas.\nNo acumulable con otras promociones.",
-    "img": "https://www.beneficiosbancognb.com.py/imagenes/5356_athina-2026-web.png",
-    "href": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/670",
-    "bankId": "gnb",
-    "bankShort": "GNB",
-    "bankColor": "#10B981",
-    "category": "Otros",
-    "discount_percent": 20,
-    "days": [
-      "Todos"
-    ],
-    "installments": 6,
-    "validity": "Del 18 de septiembre al 28 de noviembre del 2026",
     "expired": false
   },
   {
@@ -8027,24 +7865,6 @@
     ],
     "installments": 6,
     "validity": "Del 16 de julio al 18 de diciembre del 2026",
-    "expired": false
-  },
-  {
-    "id": "gnb-cb4b5ac9",
-    "title": "Di Valentini",
-    "desc": "20% de descuento + Hasta 6 cuotas sin intereses los días sábados.\n \nDel 11 de julio al 28 de noviembre del 2026.\n\n20% de descuento para pagos con tarjetas de crédito Mastercard Clásicas, Oro, Black, Black Premier y Metalcard Premier del Banco GNB Paraguay.\nHasta 6 cuotas sin intereses para pagos con tarjetas de crédito del Banco GNB Paraguay.\nTope de compra mensual: Gs. 1.500.000 (guaraníes un millón quinientos mil) por cuenta de tarjeta de crédito Incluye titulares y adicionales, (aplica en forma conjunta a los dos comercios adheridos).\nNo participan de la promoción las tarjetas de débito y crédito; Visa, de afinidades Empresariales, Corporativas, Gift Card, Gourmet y Prepagas.\nNo aplica para pagos realizados a través de plataformas de terceros y/o e-commerce.\nNo acumulable con otras promociones.",
-    "img": "https://www.beneficiosbancognb.com.py/imagenes/5247_divallentini-2026-web.png",
-    "href": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/635",
-    "bankId": "gnb",
-    "bankShort": "GNB",
-    "bankColor": "#10B981",
-    "category": "Otros",
-    "discount_percent": 20,
-    "days": [
-      "Sábado"
-    ],
-    "installments": 6,
-    "validity": "Del 11 de julio al 28 de noviembre del 2026",
     "expired": false
   },
   {
@@ -8250,24 +8070,6 @@
     "expired": false
   },
   {
-    "id": "gnb-c7956a95",
-    "title": "Casa Paraná",
-    "desc": "25% de reintegro los días sábados.\n \nDel 10 de enero al 28 de noviembre del 2026.\n\n25% de reintegro los sábados para tarjetas de crédito Mastercard Clásicas, Oro, Black, Black Premier y Metalcard Premier con un tope de compra de Gs. 1.000.000.\nEl descuento será aplicado vía reintegro en el extracto al cierre o podrá visualizarlo a través de la app en los movimientos mensuales de su tarjeta.\nTope de compra mensual de Gs. 1.000.000, siendo Gs. 250.000 el tope de reintegro.\nLos reintegros serán reflejados de manera automática en el extracto del cliente, en un período de 24 a 48hs hábiles luego de la compra.\nNo acumulable con otras promociones.\n\nConsulte las bases y condiciones para más información acerca del beneficio.",
-    "img": "https://www.beneficiosbancognb.com.py/imagenes/3645_casa-parana-al-12-2023-web.png",
-    "href": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/234",
-    "bankId": "gnb",
-    "bankShort": "GNB",
-    "bankColor": "#10B981",
-    "category": "Otros",
-    "discount_percent": 25,
-    "days": [
-      "Sábado"
-    ],
-    "installments": null,
-    "validity": "Del 10 de enero al 28 de noviembre del 2026",
-    "expired": false
-  },
-  {
     "id": "gnb-d5f0209e",
     "title": "Chiqui Chic",
     "desc": "20% de descuento sobre la seña + Hasta 12 cuotas sin intereses todos los días.\n \nDel 05 de enero al 31 de diciembre del 2026.\n\n20% de descuento sobre la seña Gs. 1.000.000 para pagos con tarjetas de crédito Visa y/o Mastercard de afinidades Clásica, Oro, Experience, Black, Black Premier, Metalcard Premier, Platinum e Infinite.\nHasta 12 cuotas sin intereses para pagos con tarjetas de crédito Visa y/o Mastercard de afinidades Clásica, Oro, Experience, Black, Black Premier, Metalcard Premier, Platinum e Infinite.\nEl 20% de descuento será aplicado al momento del pago en caja/mostrador. El fraccionamiento de las cuotas deberá ser solicitado al momento de la compra por Plan 1 de Bancard. Las cuotas se verán reflejadas en el extracto del cliente.\nLa promoción aplica todos los días durante el periodo de promoción.\nNo acumulable con otras promociones.\n\n✓ Chiqui Chic Austria esq. Capitan Emeterio Miranda Esquivel, Asuncion. +595 981 212 570",
@@ -8378,24 +8180,6 @@
     ],
     "installments": null,
     "validity": "Del 07 de julio al 29 de diciembre del 2026",
-    "expired": false
-  },
-  {
-    "id": "gnb-3e80b0eb",
-    "title": "Deport Center",
-    "desc": "Hasta 25% de descuento los días jueves y viernes + 6 cuotas sin intereses todos los días.\n \nDel 16 de enero al 28 de noviembre del 2026.\n\nHasta 25% de descuento (20% para pagos con TC física +5% para pagos con QR) con tarjetas de crédito Mastercard afinidades Black, Black Premier y Metalcard Premier.\nHasta 20% de descuento (15% para pagos con TC física +5% para pagos con QR) para pagos con tarjetas de crédito afinidades Clásicas, Oro, Experience, Platinum e Infinite Premier.\nHasta 6 cuotas sin intereses para pagos con tarjetas de crédito del Banco GNB Paraguay.\nEl 10% del descuento será aplicado en mostrador por el comercio al momento del pago y el porcentaje restante vía reintegro en el extracto del cliente lo cual será reflejado al cierre o podrá visualizarlo en su app en los movimientos mensuales de su tarjeta. Para el fraccionamiento de las cuotas el cliente deberá solicitar/seleccionar la cantidad de cuotas que desea al momento del pago. Las cuotas se verán reflejadas en el extracto del cliente.\nTope de compra mensual: Gs.1.000.000 (guaraníes un millón), por cuenta de tarjeta de crédito (incluye titulares y adicionales), el cual aplica en forma conjunta a todos los locales del comercio.\nLos reintegros serán reflejados de manera automática en el extracto del cliente, en un período de 24 a 48hs hábiles luego de la compra.\nNo acumulable con otras promociones.",
-    "img": "https://www.beneficiosbancognb.com.py/imagenes/4249_deport-center-2024-web.png",
-    "href": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/343",
-    "bankId": "gnb",
-    "bankShort": "GNB",
-    "bankColor": "#10B981",
-    "category": "🏋️ Deportes y fitness",
-    "discount_percent": 25,
-    "days": [
-      "Todos"
-    ],
-    "installments": 6,
-    "validity": "Del 16 de enero al 28 de noviembre del 2026",
     "expired": false
   },
   {
@@ -8598,42 +8382,6 @@
     ],
     "installments": 12,
     "validity": "Del 03 de julio al 31 de diciembre del 2026",
-    "expired": false
-  },
-  {
-    "id": "gnb-654d3b2b",
-    "title": "CDC Calzados",
-    "desc": "20% de descuento los sábados.\n \nDel 04 de julio al 28 de noviembre del 2026.\n\n20% de descuento para pagos con tarjetas de crédito Mastercard Clásicas, Oro, Black, Black Premier y Metalcard Premier del Banco GNB Paraguay.\nEl 10% de descuento será aplicado por el comercio en caja/mostrador al momento del pago y el 10% restante será vía reintegro en el extracto al cierre o podrá visualizarlo en su app en los movimientos mensuales de su tarjeta.\nTope de compra mensual: Gs. 800.000 (guaraníes ochocientos mil) por cuenta de tarjeta de crédito Incluye titulares y adicionales.\nNo aplica para pagos realizados a través de plataformas de terceros y/o e-commerce.\nNo acumulable con otras promociones.",
-    "img": "https://www.beneficiosbancognb.com.py/imagenes/4588_cdc-al-06-2025-web.png",
-    "href": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/433",
-    "bankId": "gnb",
-    "bankShort": "GNB",
-    "bankColor": "#10B981",
-    "category": "👗 Moda",
-    "discount_percent": 20,
-    "days": [
-      "Sábado"
-    ],
-    "installments": null,
-    "validity": "Del 04 de julio al 28 de noviembre del 2026",
-    "expired": false
-  },
-  {
-    "id": "gnb-54105d41",
-    "title": "Cecconello",
-    "desc": "20% de descuento + Hasta 6 cuotas sin intereses los días sábados.\n \nDel 11 de julio al 28 de noviembre del 2026.\n\n20% de descuento para pagos con tarjetas de crédito Mastercard Clásicas, Oro, Black, Black Premier y Metalcard Premier del Banco GNB Paraguay.\nHasta 6 cuotas sin intereses para pagos con tarjetas de crédito del Banco GNB Paraguay.\nTope de compra mensual: Gs. 1.500.000 (guaraníes un millón quinientos mil) por cuenta de tarjeta de crédito Incluye titulares y adicionales, (aplica en forma conjunta a los dos comercios adheridos).\nNo participan de la promoción las tarjetas de débito y crédito; Visa, de afinidades Empresariales, Corporativas, Gift Card, Gourmet y Prepagas.\nNo aplica para pagos realizados a través de plataformas de terceros y/o e-commerce.\nNo acumulable con otras promociones.",
-    "img": "https://www.beneficiosbancognb.com.py/imagenes/4636_cecconello-2026-web.png",
-    "href": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/449",
-    "bankId": "gnb",
-    "bankShort": "GNB",
-    "bankColor": "#10B981",
-    "category": "Otros",
-    "discount_percent": 20,
-    "days": [
-      "Sábado"
-    ],
-    "installments": 6,
-    "validity": "Del 11 de julio al 28 de noviembre del 2026",
     "expired": false
   },
   {
@@ -13172,42 +12920,6 @@
     "expired": false
   },
   {
-    "id": "itau-d580510c",
-    "title": "Paseo Via Allegra",
-    "desc": "6 Cuotas sin intereses con 25 % Hasta\n\nEl 27 y 28 noviembre de 2026. Pagando con tus tarjetas de crédito Itaú. Tenés 20% de ahorro + 5% PERSONAL BANK y hasta 6 cuotas sin intereses. Aplica a locales adheridos, consultar al comercio.\n\nVigencia: Del 13/03/2024 al 28/11/2026\n\nBeneficio: Tenés 20% de ahorro + 5% PERSONAL BANK y hasta 6 cuotas sin intereses\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/via_allegra_136x96.jpg",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=15089&c=30171",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "Otros",
-    "discount_percent": 25,
-    "days": [
-      "Todos"
-    ],
-    "installments": 6,
-    "validity": "Del 13/03/2024 al 28/11/2026",
-    "expired": false
-  },
-  {
-    "id": "itau-c28a2f15",
-    "title": "Fuschia",
-    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 7 al 28 de octubre 2026. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro + 5% adicional pagando con VISA via GPAY y APPLE PAY y hasta 6 cuotas sin intereses. Aplica los sábados en sucursal Palma.\n\nVigencia: Del 27/09/2025 al 28/11/2026\n\nBeneficio: Tenes 20% de ahorro + 5% adicional pagando con VISA via GPAY y APPLE PAY y hasta 6 cuotas sin intereses\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/FUSCHIA_136X963a76fd5b-54e1-408a-a372-9547ebe36c0e.png",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16662&c=10",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "📱 Tecnología",
-    "discount_percent": 25,
-    "days": [
-      "Sábado"
-    ],
-    "installments": 6,
-    "validity": "Del 27/09/2025 al 28/11/2026",
-    "expired": false
-  },
-  {
     "id": "itau-187cf4de",
     "title": "Asismed",
     "desc": "12 Cuotas sin intereses con tarjeta de crédito\n\nHasta el 31 de diciembre de 2026. Pagando con tu tarjeta de credito Itaú. Tenes hasta 12 cuotas sin intereses. Promoción aplica a nuevos contratos. Aplica a pagos anuales. Aplica a PLAN VIP PLUS, PLAN EXCLUSIVO SUPERIOR, PLAN VIP PLUS SUPERIOR, PLAN EXCLUSIVO VIP.\n\nVigencia: Del 04/04/2025 al 31/12/2026\n\nBeneficio: Hasta 12 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 12 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
@@ -13964,24 +13676,6 @@
     "expired": false
   },
   {
-    "id": "itau-5ff6fb6b",
-    "title": "Celebra",
-    "desc": "10 Cuotas sin intereses con 25 % Hasta\n\nDel 25 al 28 de noviembre de 2026. Pagando con tus tarjetas de crédito Itaú. Tenés 20% de ahorro + 5% con billeteras GPAY y APPLE PAY + Hasta 10 cuotas sin intereses.\n\nVigencia: Del 25/10/2024 al 28/11/2026\n\nBeneficio: Tenés 20% de ahorro + 5% con billeteras GPAY y APPLE PAY + Hasta 10 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 10 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/celebra_136x9617edcf54-e624-4847-9b40-643e6d1dcbc8.png",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=15827&c=30364",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "📱 Tecnología",
-    "discount_percent": 25,
-    "days": [
-      "Todos"
-    ],
-    "installments": 10,
-    "validity": "Del 25/10/2024 al 28/11/2026",
-    "expired": false
-  },
-  {
     "id": "itau-ea51efa8",
     "title": "Olier",
     "desc": "10 Cuotas sin intereses con tarjeta de crédito\n\nHasta el 31 de diciembre de 2026. Pagando con tus tarjetas de crédito Itaú. Tenes hasta 10 cuotas sin intereses.\n\nVigencia: Del 11/05/2025 al 31/12/2026\n\nBeneficio: hasta 10 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 10 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
@@ -14123,42 +13817,6 @@
     ],
     "installments": 6,
     "validity": "Del 01/04/2025 al 30/11/2026",
-    "expired": false
-  },
-  {
-    "id": "itau-4c5e0f99",
-    "title": "Ocre",
-    "desc": "40 % Hasta con 10 Cuotas sin intereses\n\nDel 23 al 28 de noviembre 2026. Pagando con tus tarjetas de crédito Itaú. Tenés hasta 40% de ahorro y hasta 10 cuotas sin intereses.\n\nVigencia: Del 06/11/2023 al 28/11/2026\n\nBeneficio: Tenés hasta 40% de ahorro y hasta 10 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 10 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/Ocre.jpg",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=14811&c=1282",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "Otros",
-    "discount_percent": 40,
-    "days": [
-      "Todos"
-    ],
-    "installments": 10,
-    "validity": "Del 06/11/2023 al 28/11/2026",
-    "expired": false
-  },
-  {
-    "id": "itau-01b67af9",
-    "title": "Ocre Office",
-    "desc": "40 % Hasta con 10 Cuotas sin intereses\n\nDel 23 al 28 de noviembre 2026. Pagando con tus tarjetas de crédito Itaú. Tenés hasta 40% de ahorro y hasta 10 cuotas sin intereses.\n\nVigencia: Del 06/11/2023 al 28/11/2026\n\nBeneficio: Tenés hasta 40% de ahorro y hasta 10 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 10 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/ocreoffice_136x9637e727e0-b5c2-4fa6-b71a-9ac9248f7735.png",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=14811&c=31389",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "Otros",
-    "discount_percent": 40,
-    "days": [
-      "Todos"
-    ],
-    "installments": 10,
-    "validity": "Del 06/11/2023 al 28/11/2026",
     "expired": false
   },
   {
@@ -16369,24 +16027,6 @@
     "expired": false
   },
   {
-    "id": "itau-f4a611f0",
-    "title": "GRILL WEST",
-    "desc": "50 % Hasta con 6 Cuotas sin intereses\n\nDel 19 al 22 y del 26 al 28 de noviembre 2026. Pagando con tus tarjetas de crédito Itaú. Tenes hasta 50% de ahorro y hasta 6 cuotas sin intereses.\n\nVigencia: Del 16/11/2026 al 28/11/2026\n\nBeneficio: Tenes hasta 50% de ahorro y hasta 6 cuotas sin intereses.\n\nBases y condiciones: Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/GRILLWEST.136x96338721d6-5ea1-4d04-9d6d-7a5dfb4c6519.png",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=17081&c=31602",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "🍽️ Gastronomía",
-    "discount_percent": 50,
-    "days": [
-      "Todos"
-    ],
-    "installments": 6,
-    "validity": "Del 16/11/2026 al 28/11/2026",
-    "expired": false
-  },
-  {
     "id": "itau-c76c199d",
     "title": "FAUSTO CULTURAL",
     "desc": "10 Cuotas sin intereses con tarjeta de crédito\n\nDel 20 noviembre al 15 diciembre 2026. Pagando con tus tarjetas de crédito Itaú. Tenes 10 cuotas sin intereses.\n\nVigencia: Del 18/11/2026 al 15/12/2026\n\nBeneficio: Tenes 10 cuotas sin intereses.\n\nBases y condiciones: Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 10 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
@@ -16456,24 +16096,6 @@
     ],
     "installments": 10,
     "validity": "Hasta el 31 de diciembre 2026",
-    "expired": false
-  },
-  {
-    "id": "itau-9b936c0f",
-    "title": "PIK",
-    "desc": "20 % con 6 Cuotas sin intereses\n\n15% de reintegro con tus tarjetas de crédito clásicas, oro y premium. Pagando a través del POS de Pik. El 27 y 28 de noviembre de 2026. Tope de compra de Gs. 1.000.000 por día, por cuenta/tarjeta.\n\nVigencia: Del 21/07/2026 al 28/11/2026\n\nBeneficio: 20% de reintegro y hasta 6 cuotas sin intereses\n\nBases y condiciones: Aplica para compras realizadas a través del POS de Pik en comercios adheridos a la promoción. Conocé los comercios en www.pik.com.py. Beneficio exclusivo para compras con tarjetas de crédito clásicas, oro y premium. No aplicable con tarjetas Amex Platinum y Visa Infinite. Reintegro final en el extracto de hasta Gs. 150.000 por día, por cuenta/tarjeta. El reintegro será acreditado en el extracto de la tarjeta dentro de las 48 horas hábiles. No incluye tarjetas pre-pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Intervoladas, American Express Platinum, Gold y Green y Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Advantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/PIK.136X9630bd160b-aaf0-4437-8d2f-82a31d71f7f1.png",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16184&c=31574",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "Otros",
-    "discount_percent": 20,
-    "days": [
-      "Todos"
-    ],
-    "installments": 6,
-    "validity": "Del 21/07/2026 al 28/11/2026",
     "expired": false
   },
   {
@@ -24646,24 +24268,6 @@
     "expired": false
   },
   {
-    "id": "continental-8e70aa78",
-    "title": "AS Alta Performance",
-    "desc": "Todos los días, en AS Alta Performance. \n- 10% de descuento en caja, en servicios seleccionados, y hasta 12 cuotas sin intereses, pagando con las tarjetas de crédito Continental exclusivamente a través del POS Dinelco.\n\nLímite de compras:\n- Cuotas sin intereses con límite de compra mensual de Gs. 50.000.000 por cuenta de tarjeta.\n\nAplica únicamente para compras presenciales. No aplica para pagos a través de POS Virtual.\nVigente hasta el 28 de noviembre de 2026.\n\n(*) No participan las tarjetas Pre-Pagas, Gourmet Card ni Cabal. No acumulable con otras promociones.\n\n(**) El Banco Continental S.A.E.C.A. se reserva el derecho de modificar o dar por finalizada la continuidad de esta u otra promoción en cualquier momento, de manera unilateral, sin incurrir en reclamo alguno por parte del cliente.\n\n(***) Beneficio exclusivo para clientes del Banco Continental y para uso personal de los mismos.\n\n() Para beneficiarse de la promoción, la factura del producto o servicio adquirido deberá ser emitida a nombre del titular o adicional de la tarjeta con la cual se abonó el pago.",
-    "img": "https://www.bancontinental.com.py/uploads/small_Logo_1413aa9ef8.jpeg",
-    "href": "",
-    "bankId": "continental",
-    "bankShort": "Continental",
-    "bankColor": "#3B82F6",
-    "category": "💊 Salud y belleza",
-    "discount_percent": 10,
-    "days": [
-      "Todos"
-    ],
-    "installments": 12,
-    "validity": "Hasta el 28 de noviembre de 2026",
-    "expired": false
-  },
-  {
     "id": "continental-b8e795b4",
     "title": "Tienda Impacto",
     "desc": "Los jueves, en Tienda Impacto.  \n- 20% de reintegro. Límite de compra de mensual de hasta Gs. 1.000.000 por cuenta de tarjeta.\n\nVálido pagando con tarjetas de crédito Continental. Exclusivo en POS Dinelco.\n\nAplica únicamente para compras o pagos presenciales vía POS físico, con tarjeta física o QR. No aplica para pagos online, a través de links de pago o POS virtuales.\n\nVigente hasta el 19 de febrero de 2027.\n\n(*) No participan las tarjetas Prepagas, Gourmet Card ni Cabal. No acumulable con otras promociones. \n\n(**) El Banco Continental S.A.E.C.A. se reserva el derecho de modificar o dar por finalizada la continuidad de esta u otra promoción en cualquier momento, de manera unilateral, sin incurrir en reclamo alguno por parte del cliente.\n\n(***) Beneficio exclusivo para clientes del Banco Continental y para uso personal de los mismos. \n\n() Para beneficiarse de la promoción, la factura del producto o servicio adquirido deberá ser emitida a nombre del titular o adicional de la tarjeta con la cual se abonó el pago.",
@@ -25906,25 +25510,6 @@
     ],
     "installments": 12,
     "validity": "Hasta el 14 de agosto de 2027",
-    "expired": false
-  },
-  {
-    "id": "continental-3fa881a0",
-    "title": "Global Box",
-    "desc": "Los jueves y sábados, en sucursales adheridas de Global Box.\n- 20% de reintegro. Límite de compra mensual de hasta Gs. 750.000 por cuenta de tarjeta.\n\nAdemás, todos los días:\n- Hasta 6 cuotas sin intereses. Límite de compra mensual de hasta Gs. 15.000.000 por cuenta de tarjeta.\n\nVálido pagando con tarjetas de crédito Continental. Exclusivo en POS Dinelco.\n\nAplica únicamente para compras o pagos presenciales vía POS físico, con tarjeta física o QR. No aplica para pagos online, a través de links de pago o POS virtuales.\n\nVigente hasta el 28 de noviembre de 2026 .\n\n\nSucursales adheridas:\n\nAsunción\n- Cecillio da Silva 1002\n- Avda. Boggiani 5728 casi Cap. Nudelman\n- General Díaz esq. Nuestra Señora de la Asunción\n- Avda. República Argentina esq. Isaac Kostianovsky\n- Calle Tte. 2do Benigno Villamayor Nro. 285 casi Luis Morales\n\nCiudad del Este\n- Abdon Palacios casi Puente Cavalcanti KM4\n\nEncarnación\n- Monseñor Wiessen casi Independencia Nacional - Edificio Soloaga, Local 1\n\nLambaré\n- Avda. Bruno Guggiari y Rca. Argentina\n\nLuque\n- Avda. Gral. Elizardo Aquino Nº 999 esq. Tte. Rivas - PB Local 6\n\nMariano Roque Alonso\n- Ruta PY09 Doctor Carlos Antonio López y Waldino R. Lovera\n\nSan Lorenzo\n- Hernandarias casi 10 de agosto\n\n\n(*) No participan las tarjetas Prepagas, Gourmet Card ni Cabal. No acumulable con otras promociones.\n\n(**) El Banco Continental S.A.E.C.A. se reserva el derecho de modificar o dar por finalizada la continuidad de esta u otra promoción en cualquier momento, de manera unilateral, sin incurrir en reclamo alguno por parte del cliente.\n\n(***) Beneficio exclusivo para clientes del Banco Continental y para uso personal de los mismos.\n\n() Para beneficiarse de la promoción, la factura del producto o servicio adquirido deberá ser emitida a nombre del titular o adicional de la tarjeta con la cual se abonó el pago.",
-    "img": "https://www.bancontinental.com.py/uploads/small_GLOBALBOX_COLOR_2026_jpg_logo_821439174d.jpeg",
-    "href": "",
-    "bankId": "continental",
-    "bankShort": "Continental",
-    "bankColor": "#3B82F6",
-    "category": "💳 Servicios",
-    "discount_percent": 20,
-    "days": [
-      "Jueves",
-      "Sábado"
-    ],
-    "installments": 6,
-    "validity": "Hasta el 28 de noviembre de 2026",
     "expired": false
   },
   {
