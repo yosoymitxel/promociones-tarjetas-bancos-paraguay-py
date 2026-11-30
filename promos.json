@@ -39,7 +39,7 @@
     "id": "basa-c2be51f6",
     "title": "BLACK SHOPPING WEEKEND",
     "desc": "Hasta 12 cuotas sin intereses\nTarjetas: Visa Clásica, Visa Oro, Visa Signature, MasterCard Clásica, Basa MasterCard Oro, MasterCard Black, Afinidad Farmacenter, Afinidad Club Libertad\nDías: Todos los días\nVigencia: 27,28,29 de noviembre de 2026.",
-    "img": "https://www.bancontinental.com.py/uploads/imagen_2026_11_26_T142332_040_008a3ed655.png",
+    "img": "",
     "href": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/diciembre%202026/BLACK%20SHOPPING%20WEEKEND.pdf",
     "bankId": "basa",
     "bankShort": "BASA",
@@ -2998,19 +2998,17 @@
   {
     "id": "basa-51dc7004",
     "title": "ACE",
-    "desc": "20% / 25% de reintegro\nTarjetas: Visa Clásica, Visa Oro, Visa Signature, MasterCard Clásica, Basa MasterCard Oro, MasterCard Black, Afinidad Farmacenter, Afinidad Club Libertad\nDías: Todos los días\nVigencia: Todos los días hasta el 31 de diciembre de 2026.",
+    "desc": null,
     "img": "https://www.bancontinental.com.py/uploads/ace_Tape_Ruvicha_ff26847ff7.png",
     "href": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/modificacion%20byc%20vencidas%20junio%20sin%20tarjetas/Basa_Alianzas_Bases-Y-Condiciones_ACE%20SAC.pdf",
     "bankId": "basa",
     "bankShort": "BASA",
     "bankColor": "#F59E0B",
     "category": "Otros",
-    "validity": "Hasta el 31 de diciembre de 2026",
-    "discount_percent": 20,
-    "days": [
-      "Todos"
-    ],
+    "discount_percent": null,
+    "days": [],
     "installments": null,
+    "validity": null,
     "expired": false
   },
   {
@@ -6976,25 +6974,6 @@
     ],
     "installments": null,
     "validity": "Del 26 de octubre del 2026 al 13 de enero del 2027",
-    "expired": false
-  },
-  {
-    "id": "gnb-8763619c",
-    "title": "La Ruta Gastronómica",
-    "desc": "Los sábados y domingos hasta 25% de reintegro.\n \nDel 05 de septiembre al 29 de noviembre del 2026.\n\n25% de reintegro para pagos con tarjetas de crédito Mastercard Black, Black Premier y Metalcard Premier.\n20% de reintegro para pagos con tarjetas de crédito Mastercard Clásica y Oro.\nTicket mínimo de compra: Gs. 250.000 (guaraníes doscientos cincuenta mil) para aplicar al reintegro, compras menores no aplican a la promoción.\nEl descuento será aplicado vía reintegro en el extracto al cierre o podrá visualizarlo a través de la app en los movimientos mensuales de su tarjeta.\nTope de compra mensual en el conjunto de locales adheridos: Gs. 1.000.000 (guaranies un millón) por cuenta de tarjeta de crédito (incluye titulares y adicionales).\nNo aplica para pagos realizados a través de plataformas de terceros como Pedidos ya, Monchis entre otros.\nBeneficio no acumulable con otras promociones.\nLa promoción aplica para pagos realizados a través del delivery propio de los locales.",
-    "img": "https://www.beneficiosbancognb.com.py/imagenes/4296_ruta-gastro-10-2025-web.png",
-    "href": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/260",
-    "bankId": "gnb",
-    "bankShort": "GNB",
-    "bankColor": "#10B981",
-    "category": "🍽️ Gastronomía",
-    "discount_percent": 25,
-    "days": [
-      "Domingo",
-      "Sábado"
-    ],
-    "installments": null,
-    "validity": "Del 05 de septiembre al 29 de noviembre del 2026",
     "expired": false
   },
   {
@@ -12946,7 +12925,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "💊 Salud y belleza",
+    "category": "Otros",
     "discount_percent": 20,
     "days": [
       "Jueves"
@@ -13097,6 +13076,24 @@
     ],
     "installments": 10,
     "validity": "Del 10/11/2025 al 13/12/2026",
+    "expired": false
+  },
+  {
+    "id": "itau-21760af0",
+    "title": "Hp Store",
+    "desc": "25 % con 10 Cuotas sin intereses\n\nDel 1 al al 31 de Diciembre del 2026. Pagando con tus tarjetas de crédito de Itaú. Tenes hasta 25% de descuento y hasta 10 cuotas sin intereses.\n\nVigencia: Del 02/01/2025 al 31/12/2026\n\nBeneficio: Tenes hasta 25% de descuento y hasta 10 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 10 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, MasterCard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/Hp_Store_136x96px.jpg",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=14814&c=1033",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "📱 Tecnología",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 10,
+    "validity": "Del 02/01/2025 al 31/12/2026",
     "expired": false
   },
   {
@@ -14561,24 +14558,6 @@
     ],
     "installments": 10,
     "validity": "Del 05/01/2026 al 30/11/2026",
-    "expired": false
-  },
-  {
-    "id": "itau-1564a27c",
-    "title": "Mi portal Coca Cola",
-    "desc": "25 % con tarjeta de crédito\n\nDel 1 de octubre al 29 de noviembre 2026. Pagando con tus tarjetas de crédito Itaú. Tenes 25% de ahorro. Válidos para compras desde el portal web de Coca Cola. Aplica los domingos. Tope de compra de 1.000.000 Gs durante el periodo de la promoción. La promo no aplica a retornables y que no es acumulable con otras promociones. No aplica a QR.\n\nVigencia: Del 19/10/2025 al 29/11/2026\n\nBeneficio: 25% de ahorro.\n\nBases y condiciones: Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/portalcocacola.136x96f01ec60f-7d25-4114-aaa3-58a2ce732f97.png",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16428&c=31719",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "Otros",
-    "discount_percent": 25,
-    "days": [
-      "Domingo"
-    ],
-    "installments": null,
-    "validity": "Del 1 de octubre al 29 de noviembre 2026",
     "expired": false
   },
   {
@@ -19767,24 +19746,6 @@
     ],
     "installments": 6,
     "validity": "Hasta el 31 de diciembre de 2026",
-    "expired": false
-  },
-  {
-    "id": "itau-d9bb9185",
-    "title": "LA JENNY",
-    "desc": "20 % con 10 Cuotas sin intereses\n\nHasta el 29 de noviembre 2026. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro y hasta 10 cuotas sin intereses.\n\nVigencia: Del 08/05/2026 al 29/11/2026\n\nBeneficio: Tenes 20% de ahorro y hasta 10 cuotas sin intereses.\n\nBases y condiciones: Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 10 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/lajenny136x96554d0341-6de7-414e-ae98-d6ae844f0a9e.jpeg",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16990&c=31982",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "Otros",
-    "discount_percent": 20,
-    "days": [
-      "Todos"
-    ],
-    "installments": 10,
-    "validity": "Hasta el 29 de noviembre 2026",
     "expired": false
   },
   {
@@ -32885,24 +32846,6 @@
     "expired": false
   },
   {
-    "id": "continental-e31904ea",
-    "title": "Spinelli S.A - Promo especial",
-    "desc": "Del 26 al 29 de noviembre de 2026, en Spinelli S.A.\n- 20% de reintegro. Límite de compra mensual de hasta Gs. 5.000.000 por cuenta de tarjeta.\n\nVálido pagando con tarjetas de crédito Continental. Exclusivo en POS Dinelco.\n\nAplica únicamente para compras o pagos presenciales vía POS físico, con tarjeta física o QR. No aplica para pagos online, a través de links de pago o POS virtuales.\n\nVigente hasta el 29 de noviembre de 2026.\n\n(*) No participan las tarjetas Prepagas, Gourmet Card ni Cabal. No acumulable con otras promociones.\n\n(**) El Banco Continental S.A.E.C.A. se reserva el derecho de modificar o dar por finalizada la continuidad de esta u otra promoción en cualquier momento, de manera unilateral, sin incurrir en reclamo alguno por parte del cliente.\n\n(***) Beneficio exclusivo para clientes del Banco Continental y para uso personal de los mismos.\n\n() Para beneficiarse de la promoción, la factura del producto o servicio adquirido deberá ser emitida a nombre del titular o adicional de la tarjeta con la cual se abonó el pago.",
-    "img": "https://www.bancontinental.com.py/uploads/small_logo_Spinelli_381f9d8d7a.png",
-    "href": "",
-    "bankId": "continental",
-    "bankShort": "Continental",
-    "bankColor": "#3B82F6",
-    "category": "Otros",
-    "discount_percent": 20,
-    "days": [
-      "Todos"
-    ],
-    "installments": null,
-    "validity": "Hasta el 29 de noviembre de 2026",
-    "expired": false
-  },
-  {
     "id": "continental-f1b48b73",
     "title": "Tiendas Max",
     "desc": "Los viernes, en Tiendas Max (estaciones de servicio Petromax).\n- 20% de reintegro. Límite de compra mensual de hasta Gs. 500.000 por cuenta de tarjeta.\n\nVálido pagando con tarjetas de crédito Continental. Exclusivo en POS Dinelco.\n\nAplica únicamente para compras o pagos presenciales vía POS físico, con tarjeta física o QR, ni para pagos online, a través de links de pago o POS virtuales.\n\nVigente hasta el 01 de octubre de 2027.\n\n(*) No participan las tarjetas Prepagas, Gourmet Card ni Cabal. No acumulable con otras promociones\n\nTiendas adheridas:\n\n*Asunción*\n- Artigas y Venezuela\n- Avda. Boggiani esq. Músicos del Chaco\n- Avda. Mcal López y Talavera\n- Calle Roma, entre Independencia Nacional y Nuestra Señora de la Asunción\n\n*Chaco'i - Nueva Asunción*\n- Complejo EL Delta - Chaco'i\n- Ruta Departamental D 075 y Ruta a Chaco'i - Puente Héroes del Chaco\n\n*Mariano Roque Alonso*\n- Ruta PY03 Km 13 1/2\n- San José de los Arroyos\n- Ruta PY 02 - Mcal. José Félix Estigarribia\n\n(**) El Banco Continental S.A.E.C.A. se reserva el derecho de modificar o dar por finalizada la continuidad de esta u otra promoción en cualquier momento, de manera unilateral, sin incurrir en reclamo alguno por parte del cliente.\n\n(***) Beneficio exclusivo para clientes del Banco Continental y para uso personal de los mismos.\n\n() Para beneficiarse de la promoción, la factura del producto o servicio adquirido deberá ser emitida a nombre del titular o adicional de la tarjeta con la cual se abonó el pago.",
@@ -32988,24 +32931,6 @@
     ],
     "installments": null,
     "validity": "Hasta el 16 de enero de 2027",
-    "expired": false
-  },
-  {
-    "id": "continental-4b28836e",
-    "title": "Black Shopping Weekend",
-    "desc": "Del 27 al 29 de noviembre, en tiendas adheridas dentro de los shoppings participantes del Black Shopping Weekend.\n\n- Hasta 12 cuotas sin intereses. Límite de compra mensual de hasta Gs. 10.000.000 por cuenta de tarjeta.\n\nVálido pagando con tarjetas de crédito Continental. Exclusivo en POS Dinelco.\n\nAplica únicamente para compras o pagos presenciales vía POS físico, con tarjeta física o QR. No aplica para pagos online, a través de links de pago o POS virtuales.\n\nVigente hasta el 29 de noviembre de 2026.\n\nComercios adheridos:\n\n*Paseo La Galería*\n- Adidas\n- Aeropostale\n- Aldo\n- Amandau\n- Arezzo\n- Automotor\n- Burger King\n- Benetton\n- Bertoni\n- Cat\n- Champs Elysees Gl\n- Chilli Beans\n- Cole Haan\n- Crocs\n- Cuna Bella\n- Decathlon\n- Delimarket\n- Energy\n- Fuschia\n- Gino Ventori\n- Gondola Isdin\n- Havaianas\n- Heladeria Paris\n- Home\n- I Shop\n- Jack And Jones\n- Jolken Paraguay\n- Josefina\n- Joyeria\n- Kenneth Cole\n- Kfc\n- La Carossa\n- Lacoste\n- Libreria El Lector\n- Lo De Osvaldo\n- Lupo\n- Mac\n- Marsal\n- Mcdonald’s\n- Moschino - Furla\n- Moss By Sallustro\n- Mostaza Sta Teresa\n- Multimarcas\n- Mumuso\n- Ña Eustaquia\n- New Balance\n- Nike Factory\n- Nike\n- Nine West\n- Ovs\n- Ovs Woman\n- Pandora\n- Parfumerie\n- Pederzani\n- Pizza Hut\n- Puma Store\n- Punto Farma\n- Scala\n- Skechers\n- Sport House\n- Springfield\n- Subway\n- Suenolar\n- Superseis\n- Superspuma\n- Swarovski\n- Tbl\n- Tecnostore\n- Tiendas Pilar\n- Tl Sports - Tl18\n- Tommy Hilfiger\n- Under Armour\n- Vans\n- Wrangler-Lee\n- Yves Rocher\n\n*Shopping Del Sol*\n- 360\n- Adidas\n- Aldo\n- Aldo Accesorios\n- Arezzo\n- Burger King\n- Banana Republic\n- Benetton\n- Birkenstock\n- Boutique Blue Moon\n- Burme I\n- Carmen Steffens\n- Cat\n- Cei\n- Champs Elysees Ss\n- Cole Haan\n- Compumarket\n- Cortefiel\n- Crocs\n- Cs Club\n- Cuna Bella\n- Da Vinci\n- Della Poletti\n- Democrata\n- Di Marie\n- Ese Lugar\n- Farmacity\n- Forever 21\n- Fuschia\n- Fuschia Online\n- Gap\n- Ginebra\n- Gino Ventori\n- Havaianas - Luque\n- Havaianas\n- Havanna\n- Hoka - Hk01\n- Hope\n- Hugo Boss\n- Hush Puppies\n- Imarket\n- Impacto Suc\n- Innamorato Helederia\n- Isdin\n- Jack Y Jones\n- Joyeria El Sol\n- Kfc\n- La Caoba Show Room Srl\n- La Faena\n- La Verdad De La Milanesa\n- Lacoste\n- Lupo\n- Mac Store\n- Maestro\n- Mango\n- Merrell\n- Meta Sport\n- Mobo\n- Mostaza\n- Ña Eustaquia\n- New Balance\n- Nice\n- Nike\n- Nine West\n- Nueva Americana\n- Obdulio\n- Oboticario\n- Ovs Kids\n- Pandora\n- Pizza Hut\n- Prune\n- Puma\n- Rookie\n- Shopping Vendome\n- Skechers\n- Springfield\n- Subway\n- Swarovski\n- Swiss Watches\n- Tbl\n- The Library\n- Ticketea\n- Tienda Movil\n- Tiendas Pilar\n- Tl Sports - Tl24\n- Tous\n- Under Armour\n- Vitorinox\n- Women Secret\n\n*Mall Excelsior*\n- Shopping Lion\n\n*Distrito Perseverancia*\n- 360                                                       \n- Academy \n- Adidas Bcs \n- Adidas Ocs \n- Bertoni \n- Billy Smash \n- Champs Elysees \n- Cole Haan \n- Crocs \n- Damat Twen                                                                      \n- Estoy                                                                           \n- Fcia. Punto Farma \n- Fila Distrito \n- Hey Dude \n- Isadora Distrito \n- Le Bistro De La Rotonde                                                         \n- Le Parfum \n- Libreria El Lector                                                                                                                          \n- New Balance                                                   \n- New Era \n- Nissei \n- Panco                                                                           \n- Penti                                                                           \n- Pilar                                                               \n- Pima Cotton \n- Prune \n- Puma \n- Quiksilver \n- Rise \n- Sax                                                                  \n- Skechers                                                   \n- Todomoda \n- Vans                                                                 \n\n*Shopping Mariano*                                                                      \n- Atuare\n- Complot   \n- Meta                                                                \n- Indio \n- Champs Elysees \n- Pipol Watches                                                                   \n- Lupo                                                              \n- Patrol \n- Nice Shop \n- Sallustro \n- Gotitas \n- American Look \n- Havaianas \n- Isadora \n- Todo Moda \n- New Balance \n- Timberland \n- Crocs \n- Ares \n- Bertoni \n- Martel \n- Farmacia Catedral \n- The Vitamin Shoppe                                                              \n- Le Parfum.                                                                  \n- El Lector \n- Compumarket \n- Mobo \n- Cat \n- Dynasty \n- Cei Calzados \n- Tl6 Multimarcas                                                                 \n- Sport House \n- Nueva Americana \n- Gondola                                                                 \n- Tienda \n- Kekala \n- Mostaza \n- Mcdonald’s \n- Pizza Hut \n- Kfc \n- Burger King\n- Happy Time                                                                      \n- Vgs \n\n*Shopping Mariscal*\n- Academy\n- Aeropostale\n- Albertina\n- Aldo\n- American Look\n- Arezzo\n- Aura Face Lab\n- Burger King\n- Balboa\n- Bertoni\n- Books\n- Boutique\n- Bristol\n- Cat\n- Champs Elysees\n- Chilli Beans\n- Compumarket\n- Crocs\n- Derma Store\n- El Lector\n- Ese Lugar\n- F. Catedral\n- Fuschia Allegra\n- Fuschia\n- Gap\n- Havaianas\n- Havanna\n- Heladeria Paris\n- Hering Store\n- Hope\n- Imarket\n- Indio\n- Isadora\n- Josefina\n- Joseph\n- Kfc\n- Koggi\n- La Feria\n- Lacoste\n- Locos Por El Sandwich\n- Lomiteria Popular\n- Lupo 2\n- Maestro\n- Mariscal Play\n- Martel\n- Mcdonald’s\n- Meta Sports\n- Mobo\n- Moss By Sallustro\n- Mostaza\n- Mylan\n- Nelore Estrellita\n- New Balance\n- Nice\n- Nike\n- Nueva Americana\n- Oboticario\n- Outdoors\n- Ovs Kids\n- Pandora\n- Patrol\n- Pizza Hut\n- Prune\n- Puma Store\n- Rommy\n- Skechers\n- Sport House\n- Sueñolar\n- Swarovski\n- Tbl\n- The Vitamin Shoppe\n- Tiendas Pilar\n- Tl Multimarcas 19\n- Todomoda\n- Under Armour\n- Unicentro\n- Vans\n- Wrangler\n\n*Shopping Multiplaza*\n- 360\n- Aeropostale\n- Alborada - Super Ofertas\n- Atuare\n- Arte Joyas\n- Asubowling\n- Autolav Services Eas\n- Burger King\n- Bacon\n- Bertoni\n- Box Sport\n- Bristol \n- Cabure\n- Cat\n- Candilandia\n- Cei\n- Complot\n- Crocs\n- Digitech\n- Egny Eckert\n- El Lector\n- El Recreo\n- Eneache\n- Eurojoyas\n- Farmacia Salemma\n- Ferreshop\n- Fixo Cargo\n- Fuschia\n- Gondola\n- Gonzalez Gimenez\n- Gotitas\n- Havaianas\n- Ja Vira\n- Joseph\n- Joyeria Artesanos\n- Kalua\n- Kfc\n- Koala B8\n- La Hora De Las Compras\n- La Milanesa\n- Lion\n- Lual Perfumeria 3\n- Lumijo\n- Lupo\n- Lupo Damas\n- Mcdonald’s\n- Me Encanta Jugueteria\n- Meta\n- Miss Bubble\n- Mobo\n- Mostaza\n- Multitech\n- Multitech\n- Multitiendas\n- Ña Eustaquia\n- Nice\n- Next Urban\n- Ña Virginia\n- Oboticario\n- Orofirenz\n- Outlet Puma\n- Patrol\n- Pizza Hut\n- Portobello Comida Hogareña\n- Premier Fitness Los Laureles\n- Punto Farma 33\n- Rondina\n- Rondina\n- Rondina\n- Route 66\n- Ruta 66\n- Sallustro - Multitienda\n- Scala\n- Smart Care Delivery\n- Sport House\n- Sr. Pancho\n- Tiendas Pilar\n- Tl Sport\n- Tl Sports Outdoors\n- Todo Moda\n- Todo Rico\n- Vgs\n- Yogen Fruz\n\n*Shopping Pinedo*\n- Aeropostal                                                       \n- Aldo                                                                   \n- Atuare\n- American Footwear                                                               \n- Burger King \n- Bertoni \n- Bristol \n- Cat \n- Cei Calzados \n- Champs Elysees \n- Compumarket \n- Crocs \n- Dynasty Calzados                                                                \n- Eberhard Lewkowitz \n- El Ojo Del Amo                                                                  \n- Farmaoliva \n- Ferrex \n- Fuschia \n- Gods \n- Gondola Pinedo                                                                  \n- Gotitas \n- Guess \n- Havaianas \n- Indio Casa De Termos \n- Isadora                                                         \n- Jeep \n- Joseph \n- Kekala \n- KFC \n- La Portada \n- La Verdad De La Milanesa                                                        \n- Lupo                                                                    \n- Maestro \n- Martel \n- McDonald’s \n- Meta \n- Meyer Lab \n- Mobo \n- Moss By Sallustro \n- Mostaza \n- Multitech \n- Na Eustaquia \n- New Balance \n- Nice                                                       \n- Nike                                                                 \n- OBoticario \n- Patrol \n- Pituka \n- Pizza Hut \n- Puma Store \n- Rookie                                                                 \n- Rusty                                                                           \n- Sallustro Sport \n- Skechers                                                                 \n- Sport House                                                                     \n- Sueñolar \n- The Vitamin \n- Tienda Chilli Beans \n- Tienda Movil                                                           \n- Tiendas Pilar \n- Timberland \n- Tl Multimarcas 11                                                               \n- Todomoda \n- Traffic \n- Utilpar \n- Wrangler \n\n*Shopping San Lorenzo*\n- Adidas\n- Aeropostale\n- American Look\n- Atuare\n- Bertoni\n- Casa Paraná\n- CEI\n- Complot\n- Compumarket\n- Crocs\n- Diez y Nueve Store\n- Dynasty Calzados\n- Farmacity\n- Gotitas\n- Joseph Coiffure\n- Joseph\n- Kappa Outlet\n- Koala\n- Martel\n- McDonald’s\n- Meta\n- Mobo\n- Mostaza\n- Multitech\n- Ña Eustaquia\n- Nice\n- Outdoors\n- Parrillada Corte Fino\n- Pituka\n- Pizza Hut\n- Premier\n- Puma Store\n- Sagga\n- Sallustro Outlet\n- Sport House\n- Subway\n- The Vitamin Shoppe\n- Ticketea\n- Tienda\n- TL Multimarcas 10\n- Vamos Tour\n- VGS\n- Wrangler\n- Shopping Villamorra\n- 3 Sabores\n- Alborada Super Store\n- Alo Móvil\n- Angies\n- Bianti\n- Cabana\n- Danque\n- Dynasty Feria\n- El Lector\n- Fajas Magic\n- Freeshopp Discovery\n- Himalay Store\n- Lual Perfumería\n- Marketshop\n- Micro World\n- Mobo\n- Multitech\n- Ña Eustaquia\n- Neumann\n- Neusa Joyas\n- One More\n- Penalty\n- Portobello C H 2\n- Punto Farma 42\n- The Vitamin Shoppe\n- Tienda Rey O\n- Tienda Yankee\n- Top Technology EAS\n\n\n(*) No participan las tarjetas Prepagas, Gourmet Card ni Cabal. No acumulable con otras promociones.\n\n(**) El Banco Continental S.A.E.C.A. se reserva el derecho de modificar o dar por finalizada la continuidad de esta u otra promoción en cualquier momento, de manera unilateral, sin incurrir en reclamo alguno por parte del cliente.\n\n(***) Beneficio exclusivo para clientes del Banco Continental y para uso personal de los mismos.",
-    "img": "https://www.bancontinental.com.py/uploads/imagen_2026_11_26_T142332_040_008a3ed655.png",
-    "href": "",
-    "bankId": "continental",
-    "bankShort": "Continental",
-    "bankColor": "#3B82F6",
-    "category": "Otros",
-    "discount_percent": null,
-    "days": [
-      "Todos"
-    ],
-    "installments": 12,
-    "validity": "Hasta el 29 de noviembre de 2026",
     "expired": false
   },
   {
