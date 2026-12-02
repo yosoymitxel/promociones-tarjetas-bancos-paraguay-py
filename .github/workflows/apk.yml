@@ -43,6 +43,9 @@ jobs:
           npx cap init "$APP_NAME" "$APP_ID" --web-dir www
           node -e "const f='capacitor.config.json',c=require('./'+f);c.server={url:process.env.APP_URL,androidScheme:'https',errorPath:'index.html'};require('fs').writeFileSync(f,JSON.stringify(c,null,2))"
           npx cap add android
+          # Cámara para el escáner de códigos de barras (el WebView de Capacitor pide el permiso al usarla).
+          sed -i 's|<uses-permission android:name="android.permission.INTERNET" />|&\n    <uses-permission android:name="android.permission.CAMERA" />|' android/app/src/main/AndroidManifest.xml
+          grep -q "permission.CAMERA" android/app/src/main/AndroidManifest.xml
       - name: Compilar y firmar
         env:
           KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
