@@ -55,7 +55,8 @@ jobs:
           sed -i -E 's/versionCode [0-9]+/versionCode ${{ github.run_number }}/; s/versionName "[^"]*"/versionName "1.0.${{ github.run_number }}"/' app/build.gradle
           if [ -z "$KEYSTORE_B64" ] || [ -z "$KEYSTORE_PASSWORD" ]; then
             echo "::warning::Sin secretos de firma: APK firmado con clave de prueba (para actualizar habrá que desinstalar)."
-            ./gradlew assembleDebug
+            # Maven Central a veces responde 429 (demasiadas descargas): hasta 3 intentos.
+            for i in 1 2 3; do ./gradlew assembleDebug && break; [ "$i" = 3 ] && exit 1; echo "::warning::gradle falló (intento $i), reintento en 90 s"; sleep 90; done
             cp app/build/outputs/apk/debug/app-debug.apk "../../$APK_FILE"
             exit 0
           fi
@@ -65,7 +66,8 @@ jobs:
           keytool -list -keystore "$KEYSTORE_PATH" -storepass "$KEYSTORE_PASSWORD" -alias app >/dev/null || { echo "::error::ANDROID_KEYSTORE_PASSWORD no abre ANDROID_KEYSTORE_B64"; exit 1; }
           sed -i "0,/^android {/s||android {\n    signingConfigs { release { storeFile file(System.getenv('KEYSTORE_PATH')); storePassword System.getenv('KEYSTORE_PASSWORD'); keyAlias 'app'; keyPassword System.getenv('KEYSTORE_PASSWORD') } }|" app/build.gradle
           sed -i -E 's/^( *)release \{/&\n\1    signingConfig signingConfigs.release/' app/build.gradle
-          ./gradlew assembleRelease
+          # Maven Central a veces responde 429 (demasiadas descargas): hasta 3 intentos.
+          for i in 1 2 3; do ./gradlew assembleRelease && break; [ "$i" = 3 ] && exit 1; echo "::warning::gradle falló (intento $i), reintento en 90 s"; sleep 90; done
           cp app/build/outputs/apk/release/app-release.apk "../../$APK_FILE"
           rm -f "$KEYSTORE_PATH"
       - uses: softprops/action-gh-release@v2
