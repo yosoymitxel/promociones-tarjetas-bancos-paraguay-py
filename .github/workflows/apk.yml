@@ -1,0 +1,72 @@
+# APK de Promos: una app Android (Capacitor) que abre https://yosoymitxel.github.io/promociones-tarjetas-bancos-paraguay-py/
+# Carga el sitio publicado, así que se actualiza sola con cada cambio de la web; el APK solo se
+# vuelve a compilar al tocar este archivo o a mano (Actions → APK → Run workflow).
+# Firma: secretos ANDROID_KEYSTORE_B64 y ANDROID_KEYSTORE_PASSWORD (alias "app"). Sin ellos se firma
+# con una clave de prueba y Android pide desinstalar para actualizar.
+name: APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/apk.yml']
+
+permissions:
+  contents: write
+
+env:
+  APP_NAME: Promos
+  APP_ID: py.yosoymitxel.promos
+  APP_URL: https://yosoymitxel.github.io/promociones-tarjetas-bancos-paraguay-py/
+  APK_FILE: promos.apk
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '17' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: Proyecto Capacitor
+        run: |
+          mkdir -p build/www && cd build
+          # Página local solo para cuando no hay conexión al abrir la app.
+          cat > www/index.html <<HTML
+          <!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+          <title>$APP_NAME</title><body style="margin:0;display:grid;min-height:100vh;place-items:center;background:#111318;color:#e2e2e9;font:16px system-ui;text-align:center;padding:24px">
+          <div><h1 style="font-size:24px;margin:0 0 8px">Sin conexión</h1><p style="opacity:.75;margin:0 0 20px">$APP_NAME necesita internet para cargar.</p>
+          <button onclick="location.href='$APP_URL'" style="min-height:48px;padding:0 24px;border:0;border-radius:999px;background:#a8c7fa;color:#062e6f;font:600 16px system-ui">Reintentar</button></div></body></html>
+          HTML
+          npm init -y >/dev/null
+          npm i @capacitor/cli@6.2.0 @capacitor/core@6.2.0 @capacitor/android@6.2.0
+          npx cap init "$APP_NAME" "$APP_ID" --web-dir www
+          node -e "const f='capacitor.config.json',c=require('./'+f);c.server={url:process.env.APP_URL,androidScheme:'https',errorPath:'index.html'};require('fs').writeFileSync(f,JSON.stringify(c,null,2))"
+          npx cap add android
+      - name: Compilar y firmar
+        env:
+          KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+        run: |
+          cd build/android
+          sed -i -E 's/versionCode [0-9]+/versionCode ${{ github.run_number }}/; s/versionName "[^"]*"/versionName "1.0.${{ github.run_number }}"/' app/build.gradle
+          if [ -z "$KEYSTORE_B64" ] || [ -z "$KEYSTORE_PASSWORD" ]; then
+            echo "::warning::Sin secretos de firma: APK firmado con clave de prueba (para actualizar habrá que desinstalar)."
+            ./gradlew assembleDebug
+            cp app/build/outputs/apk/debug/app-debug.apk "../../$APK_FILE"
+            exit 0
+          fi
+          export KEYSTORE_PASSWORD="$(printf %s "$KEYSTORE_PASSWORD" | tr -d '[:space:]')"
+          export KEYSTORE_PATH="$RUNNER_TEMP/release.keystore"
+          printf %s "$KEYSTORE_B64" | tr -d '[:space:]' | base64 -d > "$KEYSTORE_PATH"
+          keytool -list -keystore "$KEYSTORE_PATH" -storepass "$KEYSTORE_PASSWORD" -alias app >/dev/null || { echo "::error::ANDROID_KEYSTORE_PASSWORD no abre ANDROID_KEYSTORE_B64"; exit 1; }
+          sed -i "0,/^android {/s||android {\n    signingConfigs { release { storeFile file(System.getenv('KEYSTORE_PATH')); storePassword System.getenv('KEYSTORE_PASSWORD'); keyAlias 'app'; keyPassword System.getenv('KEYSTORE_PASSWORD') } }|" app/build.gradle
+          sed -i -E 's/^( *)release \{/&\n\1    signingConfig signingConfigs.release/' app/build.gradle
+          ./gradlew assembleRelease
+          cp app/build/outputs/apk/release/app-release.apk "../../$APK_FILE"
+          rm -f "$KEYSTORE_PATH"
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0.${{ github.run_number }}
+          name: Promos 1.0.${{ github.run_number }}
+          files: ${{ env.APK_FILE }}
