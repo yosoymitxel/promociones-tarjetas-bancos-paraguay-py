@@ -38,19 +38,17 @@
   {
     "id": "basa-753e6c9f",
     "title": "BASA DISFRUTAR",
-    "desc": "20% / 30% de reintegro\nTarjetas: Visa Clásica, Visa Oro, Visa Signature, MasterCard Clásica, Afinidad Farmacenter, Afinidad Club Libertad\nDías: Todos los días\nVigencia: del 07 al 17 de diciembre de 2026.",
+    "desc": null,
     "img": "",
     "href": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/diciembre%202026/BASA%20DISFRUTAR%204.pdf",
     "bankId": "basa",
     "bankShort": "BASA",
     "bankColor": "#F59E0B",
     "category": "Otros",
-    "validity": null,
-    "discount_percent": 20,
-    "days": [
-      "Todos"
-    ],
+    "discount_percent": null,
+    "days": [],
     "installments": null,
+    "validity": null,
     "expired": false
   },
   {
@@ -4392,19 +4390,17 @@
   {
     "id": "basa-63a94517",
     "title": "Fortis Mayorista",
-    "desc": "Hasta 12 cuotas sin intereses\nTarjetas: Visa Clásica, Visa Oro, Visa Signature, MasterCard Clásica, MasterCard Black, Afinidad Farmacenter, Afinidad Club Libertad\nDías: Todos los días\nVigencia: Todos los días hasta el 31 de diciembre de 2027.",
+    "desc": null,
     "img": "https://www.bancontinental.com.py/uploads/small_logo_fortis_6f68fad6d4.png",
     "href": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/CUOTAS%20EXTENDIDAS%202027/Fortis.pdf",
     "bankId": "basa",
     "bankShort": "BASA",
     "bankColor": "#F59E0B",
     "category": "🛒 Supermercados",
-    "validity": "Hasta el 31 de diciembre de 2027",
-    "days": [
-      "Todos"
-    ],
-    "installments": 12,
     "discount_percent": null,
+    "days": [],
+    "installments": null,
+    "validity": null,
     "expired": false
   },
   {
