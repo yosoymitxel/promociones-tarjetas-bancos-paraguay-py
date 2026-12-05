@@ -146,29 +146,180 @@
     @media (max-width: 767px) { section[data-more="0"] .more-f { display: none !important; } }
 
 
-    /* Calendario y mapa de promociones */
+    /* Calendario y mapa: interfaz responsive */
+    .section-nav { display:inline-flex; align-items:center; gap:4px; width:max-content; max-width:100%; padding:4px; margin-bottom:28px; border:1px solid var(--border); border-radius:14px; background:var(--surface); }
+    .section-nav-button { min-width:138px; min-height:42px; padding:9px 16px; border:0 !important; border-radius:10px !important; transition:background .18s,color .18s,transform .18s; }
+    .section-nav-button:hover { transform:translateY(-1px); }
+    .calendar-section-header,.map-section-header { display:flex; align-items:flex-end; justify-content:space-between; gap:20px; margin-bottom:22px; }
+    .section-eyebrow { display:flex; align-items:center; gap:8px; margin-bottom:9px; color:var(--ac); font-size:10px; font-weight:800; letter-spacing:.13em; text-transform:uppercase; }
+    .section-eyebrow i { font-size:11px; }
+    .calendar-section-header h2,.map-section-header h2 { font-family:var(--display); font-size:clamp(26px,3vw,36px); font-weight:800; line-height:1.05; letter-spacing:-.04em; }
+    .calendar-section-header p,.map-section-header p { max-width:560px; margin-top:8px; color:var(--muted); font-size:13px; line-height:1.6; }
+    .calendar-filters { display:grid; grid-template-columns:repeat(2,minmax(160px,1fr)); gap:8px; width:min(430px,48%); }
+    .calendar-filter { width:100%; min-height:42px; padding:9px 12px; border:1px solid var(--border); border-radius:11px; background:var(--surface); color:var(--text); font-size:12px; }
+    .calendar-layout { display:grid; grid-template-columns:minmax(0,1fr) 350px; align-items:start; gap:16px; }
+    .calendar-main,.calendar-agenda { min-width:0; border:1px solid var(--border); border-radius:22px; background:var(--surface); }
+    .calendar-main { padding:18px; }
+    .calendar-month-bar { display:flex; align-items:center; justify-content:space-between; gap:14px; margin-bottom:16px; }
+    .calendar-month-title { min-width:0; }
+    .calendar-month-title strong { display:block; overflow:hidden; font-family:var(--display); font-size:20px; font-weight:800; letter-spacing:-.035em; text-transform:capitalize; text-overflow:ellipsis; white-space:nowrap; }
+    .calendar-month-title span { display:block; margin-top:4px; color:var(--muted); font-size:11px; }
+    .calendar-month-actions { display:flex; flex:none; align-items:center; gap:6px; }
+    .calendar-month-actions .icon-btn { width:38px; height:38px; }
+    .calendar-today-btn { width:auto !important; padding:0 11px; color:var(--text); font-size:11px; font-weight:700; }
     .calendar-grid { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:6px; }
-    .calendar-day { min-height:88px; padding:9px; border:1px solid var(--border); border-radius:13px; text-align:left; background:var(--surface); color:var(--text); transition:border-color .15s,background .15s; }
-    .calendar-day:hover { border-color:var(--border-hover); }
-    .calendar-day.outside { opacity:.4; }
-    .calendar-day.selected { border-color:var(--ac); background:var(--ac-soft); }
-    .calendar-day.today .calendar-day-number { color:var(--ac); font-weight:800; }
-    .calendar-day-number { display:block; font-size:13px; }
-    .calendar-day-count { display:inline-flex; margin-top:8px; padding:2px 6px; border-radius:99px; background:var(--ac-soft); color:var(--ac); font-size:10px; font-weight:700; }
-    .calendar-weekday { padding:6px 4px; text-align:center; color:var(--muted); font-size:11px; font-weight:700; }
-    .map-layout { display:grid; grid-template-columns:310px minmax(0,1fr); gap:16px; }
-    .promo-map { width:100%; height:620px; min-height:460px; overflow:hidden; border-radius:18px; background:var(--s2); }
-    .promo-map-pin { background:transparent; border:0; }
-    .promo-map-pin span { display:block; width:27px; height:27px; border:3px solid #fff; border-radius:50% 50% 50% 0; transform:rotate(-45deg); background:#4f8a58; box-shadow:0 2px 8px #0006; }
+    .calendar-weekday { min-width:0; padding:7px 2px 10px; color:var(--muted); font-size:10px; font-weight:800; letter-spacing:.05em; text-align:center; text-transform:uppercase; }
+    .calendar-day { display:flex; min-width:0; min-height:88px; flex-direction:column; justify-content:space-between; padding:9px; border:1px solid var(--border); border-radius:13px; background:var(--input-bg); color:var(--text); text-align:left; transition:border-color .16s,background .16s,transform .16s; }
+    .calendar-day:hover { transform:translateY(-2px); border-color:var(--border-hover); }
+    .calendar-day.outside { opacity:.34; }
+    .calendar-day.selected { border-color:var(--ac); background:var(--ac-soft); box-shadow:inset 0 0 0 1px var(--ac); }
+    .calendar-day.today .calendar-day-number { color:var(--ac); font-weight:900; }
+    .calendar-day-top { display:flex; align-items:center; justify-content:space-between; gap:3px; }
+    .calendar-day-number { font-size:13px; font-weight:650; line-height:1; }
+    .calendar-day-count { display:inline-flex; min-width:20px; height:20px; align-items:center; justify-content:center; padding:0 5px; border-radius:99px; background:var(--ac-soft); color:var(--ac); font-size:10px; font-weight:800; }
+    .calendar-day-dots { display:flex; min-height:7px; align-items:center; gap:4px; }
+    .calendar-day-dot { width:6px; height:6px; flex:none; border-radius:50%; }
+    .calendar-footnote { display:flex; align-items:center; gap:8px; margin-top:15px; color:var(--muted); font-size:11px; line-height:1.5; }
+    .calendar-footnote i { color:var(--ac); }
+    .calendar-agenda { position:sticky; top:16px; padding:18px; }
+    .calendar-agenda-head { display:flex; align-items:flex-start; justify-content:space-between; gap:12px; padding-bottom:14px; border-bottom:1px solid var(--border); }
+    .calendar-agenda-date { font-family:var(--display); font-size:17px; font-weight:800; line-height:1.2; text-transform:capitalize; }
+    .calendar-agenda-subtitle { margin-top:5px; color:var(--muted); font-size:11px; line-height:1.4; }
+    .calendar-agenda-list { display:flex; max-height:610px; flex-direction:column; gap:8px; overflow:auto; padding:13px 2px 2px 0; }
+    .calendar-agenda-item { display:flex; width:100%; min-width:0; align-items:center; gap:10px; padding:11px; border:1px solid var(--border); border-radius:13px; background:var(--input-bg); color:var(--text); text-align:left; transition:border-color .16s,transform .16s; }
+    .calendar-agenda-item:hover { transform:translateY(-1px); border-color:var(--border-hover); }
+    .calendar-agenda-bank { display:flex; width:30px; height:30px; flex:none; align-items:center; justify-content:center; border-radius:9px; background:var(--s2); font-size:9px; font-weight:900; }
+    .calendar-agenda-copy { min-width:0; flex:1; }
+    .calendar-agenda-name { display:block; overflow:hidden; font-size:12px; font-weight:750; text-overflow:ellipsis; white-space:nowrap; }
+    .calendar-agenda-meta { display:block; overflow:hidden; margin-top:4px; color:var(--muted); font-size:10px; text-overflow:ellipsis; white-space:nowrap; }
+    .calendar-agenda-discount { flex:none; color:var(--ac); font-family:var(--display); font-size:13px; font-weight:900; }
+    .calendar-agenda-empty { display:flex; min-height:230px; flex-direction:column; align-items:center; justify-content:center; padding:24px 14px; color:var(--muted); text-align:center; }
+    .calendar-agenda-empty i { margin-bottom:12px; color:var(--faint); font-size:23px; }
+    .calendar-agenda-empty strong { color:var(--text); font-size:13px; }
+    .calendar-agenda-empty span { max-width:230px; margin-top:6px; font-size:11px; line-height:1.6; }
+    .map-layout { display:grid; grid-template-columns:320px minmax(0,1fr); align-items:start; gap:16px; }
+    .map-controls { position:sticky; top:16px; display:flex; min-width:0; flex-direction:column; gap:16px; padding:18px; border:1px solid var(--border); border-radius:22px; background:var(--surface); }
+    .map-search-label,.map-filter-title { display:block; margin-bottom:8px; color:var(--muted); font-size:10px; font-weight:800; letter-spacing:.1em; text-transform:uppercase; }
+    .map-search-row { display:grid; grid-template-columns:minmax(0,1fr); gap:8px; }
+    .map-search-input { width:100%; min-height:44px; padding:10px 12px; border:1px solid var(--border); border-radius:11px; background:var(--input-bg); color:var(--text); font-size:12px; }
+    .map-search-submit { display:flex; min-height:42px; align-items:center; justify-content:center; gap:8px; padding:9px 13px; border:0; border-radius:11px; background:var(--ac); color:var(--ac-tx); font-size:12px; font-weight:850; transition:filter .16s,transform .16s; }
+    .map-search-submit:hover:not(:disabled) { transform:translateY(-1px); filter:brightness(1.05); }
+    .map-search-submit:disabled { cursor:wait; opacity:.65; }
+    .map-suggestions { display:flex; flex-direction:column; gap:5px; margin-top:8px; }
+    .map-suggestion { display:flex; align-items:center; justify-content:space-between; gap:8px; padding:8px 10px; border:1px solid var(--border); border-radius:9px; background:var(--input-bg); color:var(--text); font-size:11px; text-align:left; }
+    .map-suggestion:hover { border-color:var(--ac); }
+    .map-suggestion small { color:var(--muted); font-size:10px; }
+    .map-message { padding:10px 11px; border:1px solid var(--border); border-radius:10px; background:var(--s2); color:var(--muted); font-size:11px; line-height:1.55; }
+    .map-filter-head { display:flex; align-items:center; justify-content:space-between; gap:10px; padding-top:14px; border-top:1px solid var(--border); }
+    .map-filter-head .map-filter-title { margin:0; }
+    .map-filter-toggle { display:none; align-items:center; gap:6px; border:0; background:transparent; color:var(--ac); font-size:11px; font-weight:800; }
+    .map-filter-fields { display:grid; gap:8px; margin-top:10px; }
+    .map-filter-select { width:100%; min-height:41px; padding:9px 11px; border:1px solid var(--border); border-radius:10px; background:var(--input-bg); color:var(--text); font-size:11px; }
+    .map-stats { display:grid; grid-template-columns:1fr 1fr; gap:8px; padding:12px; border:1px solid var(--border); border-radius:13px; background:var(--s2); }
+    .map-stat { min-width:0; }
+    .map-stat strong { display:block; font-family:var(--display); font-size:20px; font-weight:850; line-height:1; }
+    .map-stat span { display:block; margin-top:5px; color:var(--muted); font-size:9px; line-height:1.3; }
+    .map-help { color:var(--muted); font-size:10px; line-height:1.6; }
+    .map-links { display:flex; flex-wrap:wrap; align-items:center; gap:12px; font-size:10px; }
+    .map-links a { color:var(--ac); font-weight:750; text-decoration:underline; text-underline-offset:3px; }
+    .map-links button { color:var(--muted); text-decoration:underline; text-underline-offset:3px; }
+    .map-visual { position:relative; min-width:0; overflow:hidden; padding:8px; border:1px solid var(--border); border-radius:22px; background:var(--surface); }
+    .promo-map { width:100%; height:min(68vh,720px); min-height:560px; overflow:hidden; border-radius:15px; background:var(--s2); }
+    .promo-map-pin { border:0; background:transparent; }
+    .promo-map-pin span { display:block; width:27px; height:27px; border:3px solid #fff; border-radius:50% 50% 50% 0; background:#4f8a58; box-shadow:0 2px 8px #0006; transform:rotate(-45deg); }
     .leaflet-popup-content-wrapper,.leaflet-popup-tip { background:var(--surface); color:var(--text); }
-    .leaflet-popup-content { margin:12px 14px; min-width:190px; }
-    .map-popup-title { display:block; margin-bottom:4px; font-weight:800; }
-    .map-popup-address { margin-bottom:8px; color:var(--muted); font-size:11px; line-height:1.4; }
-    .map-popup-promo { display:block; width:100%; margin:5px 0; padding:6px 8px; border:1px solid var(--border); border-radius:8px; text-align:left; color:var(--text); font-size:11px; }
+    .leaflet-popup-content { min-width:190px; margin:12px 14px; }
+    .map-popup-title { display:block; margin-bottom:4px; font-weight:850; }
+    .map-popup-address { margin-bottom:8px; color:var(--muted); font-size:11px; line-height:1.45; }
+    .map-popup-promo { display:block; width:100%; margin:5px 0; padding:7px 8px; border:1px solid var(--border); border-radius:8px; color:var(--text); font-size:11px; text-align:left; }
     .map-popup-promo:hover { border-color:var(--ac); }
-    .map-popup-link { display:inline-block; margin-top:7px; color:var(--ac); font-size:11px; font-weight:700; }
-    @media(max-width:900px) { .map-layout { grid-template-columns:1fr; } .promo-map { height:480px; min-height:400px; } }
-    @media(max-width:520px) { .calendar-grid { gap:3px; } .calendar-day { min-height:66px; padding:6px 4px; border-radius:9px; } .calendar-day-count { margin-top:5px; padding:1px 4px; font-size:9px; } .promo-map { height:420px; min-height:360px; } }
+    .map-popup-link { display:inline-block; margin-top:8px; color:var(--ac); font-size:11px; font-weight:800; }
+    .map-empty { position:absolute; z-index:500; top:50%; left:50%; width:min(290px,calc(100% - 42px)); padding:15px 18px; border:1px solid var(--border); border-radius:14px; background:var(--surface); box-shadow:var(--shadow); color:var(--muted); text-align:center; pointer-events:none; transform:translate(-50%,-50%); }
+    .map-empty i { display:block; margin-bottom:8px; color:var(--ac); font-size:18px; }
+    .map-empty strong { display:block; color:var(--text); font-size:12px; }
+    .map-empty span { display:block; margin-top:5px; font-size:10px; line-height:1.5; }
+    .map-results { margin-top:15px; padding:14px 4px 3px; border-top:1px solid var(--border); }
+    .map-results-heading { display:flex; align-items:center; justify-content:space-between; gap:10px; margin:0 3px 10px; font-size:12px; font-weight:850; }
+    .map-results-heading span { color:var(--muted); font-size:10px; font-weight:600; }
+    .map-results-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+    .map-result { display:flex; min-width:0; align-items:center; gap:10px; padding:10px; border:1px solid var(--border); border-radius:12px; background:var(--input-bg); color:var(--text); text-align:left; transition:border-color .16s,background .16s; }
+    .map-result:hover,.map-result.selected { border-color:var(--ac); background:var(--ac-soft); }
+    .map-result-pin { display:grid; width:29px; height:29px; flex:none; place-items:center; border-radius:9px; background:var(--s2); color:var(--ac); font-size:12px; }
+    .map-result-copy { min-width:0; flex:1; }
+    .map-result-address { display:block; overflow:hidden; font-size:11px; font-weight:750; text-overflow:ellipsis; white-space:nowrap; }
+    .map-result-meta { display:block; overflow:hidden; margin-top:4px; color:var(--muted); font-size:9px; text-overflow:ellipsis; white-space:nowrap; }
+    .map-results-empty { padding:18px 10px; color:var(--muted); font-size:11px; line-height:1.6; text-align:center; }
+    @media(max-width:1050px) {
+      .calendar-layout { grid-template-columns:minmax(0,1fr) 310px; gap:12px; }
+      .calendar-main,.calendar-agenda { padding:14px; }
+      .calendar-grid { gap:4px; }
+      .calendar-day { min-height:78px; padding:7px; }
+      .map-layout { grid-template-columns:280px minmax(0,1fr); gap:12px; }
+      .map-controls { padding:14px; }
+      .promo-map { min-height:500px; }
+    }
+    @media(max-width:850px) {
+      .calendar-section-header,.map-section-header { align-items:flex-start; flex-direction:column; }
+      .calendar-filters { width:100%; max-width:520px; }
+      .calendar-layout { grid-template-columns:1fr; }
+      .calendar-agenda { position:static; }
+      .calendar-agenda-list { max-height:none; }
+      .map-layout { grid-template-columns:1fr; }
+      .map-controls { position:static; }
+      .map-filter-toggle { display:flex; }
+      .map-filter-fields { display:none; grid-template-columns:repeat(2,minmax(0,1fr)); }
+      .map-filter-fields.is-open { display:grid; }
+      .map-search-row { grid-template-columns:minmax(0,1fr) auto; }
+      .map-search-submit { width:48px; padding:0; }
+      .map-search-submit span { display:none; }
+      .promo-map { height:58vh; min-height:420px; max-height:650px; }
+    }
+    @media(max-width:600px) {
+      .section-nav { display:grid; width:100%; grid-template-columns:repeat(3,minmax(0,1fr)); gap:3px; margin-bottom:20px; }
+      .section-nav-button { min-width:0; min-height:45px; gap:6px; padding:8px 4px; font-size:11px; }
+      .section-nav-button i { font-size:12px; }
+      .calendar-section-header,.map-section-header { gap:14px; margin-bottom:15px; }
+      .calendar-section-header h2,.map-section-header h2 { font-size:27px; }
+      .calendar-section-header p,.map-section-header p { font-size:12px; }
+      .calendar-filters { grid-template-columns:1fr 1fr; gap:6px; }
+      .calendar-filter { min-width:0; min-height:42px; padding:8px; font-size:10px; }
+      .calendar-main { padding:10px 8px 12px; border-radius:17px; }
+      .calendar-month-bar { gap:8px; margin-bottom:9px; }
+      .calendar-month-title strong { font-size:17px; }
+      .calendar-month-title span { font-size:9px; }
+      .calendar-month-actions { gap:4px; }
+      .calendar-month-actions .icon-btn { width:34px; height:34px; }
+      .calendar-today-btn { padding:0 8px; font-size:10px; }
+      .calendar-grid { gap:3px; }
+      .calendar-weekday { padding:6px 0 8px; font-size:8px; letter-spacing:0; }
+      .calendar-day { min-height:59px; padding:6px 4px; border-radius:9px; }
+      .calendar-day-number { font-size:11px; }
+      .calendar-day-count { min-width:17px; height:17px; padding:0 3px; font-size:9px; }
+      .calendar-day-dot { width:4px; height:4px; }
+      .calendar-footnote { align-items:flex-start; margin-top:10px; font-size:10px; }
+      .calendar-agenda { padding:13px; border-radius:17px; }
+      .calendar-agenda-date { font-size:15px; }
+      .calendar-agenda-list { gap:6px; }
+      .calendar-agenda-item { padding:9px; }
+      .map-controls { gap:12px; padding:13px; border-radius:17px; }
+      .map-search-row { grid-template-columns:minmax(0,1fr) 45px; gap:6px; }
+      .map-search-input { min-height:44px; padding:9px; font-size:11px; }
+      .map-search-submit { width:45px; min-height:44px; border-radius:10px; }
+      .map-filter-fields { gap:6px; }
+      .map-filter-select { min-height:40px; padding:8px; font-size:10px; }
+      .map-stats { grid-template-columns:repeat(2,minmax(0,1fr)); padding:10px; }
+      .map-stat strong { font-size:18px; }
+      .map-visual { padding:5px; border-radius:17px; }
+      .promo-map { height:56vh; min-height:370px; max-height:540px; border-radius:12px; }
+      .map-empty { width:calc(100% - 36px); padding:13px; }
+      .map-results { margin-top:10px; padding-top:11px; }
+      .map-results-grid { grid-template-columns:1fr; }
+      .map-result { min-height:56px; padding:9px; }
+      .map-help { font-size:9px; }
+    }
+    @media(prefers-reduced-motion:reduce) {
+      .calendar-day,.calendar-agenda-item,.map-search-submit,.map-result,.section-nav-button { transition:none !important; transform:none !important; }
+    }
 
     @keyframes fadeUp { from { opacity: 0; transform: translateY(6px) } to { opacity: 1; transform: none } }
     .fade-up { animation: fadeUp .3s cubic-bezier(.16, 1, .3, 1) both; }
@@ -644,216 +795,464 @@
 
     // ─── Calendario de promociones ───────────────────────────────────
     function CalendarView({ promos, onOpen }) {
-      const [month, setMonth] = useState(() => { const d = new Date(); return new Date(d.getFullYear(), d.getMonth(), 1); });
-      const [selected, setSelected] = useState(() => { const d = new Date(); return new Date(d.getFullYear(), d.getMonth(), d.getDate()); });
-      const [bank, setBank] = useState('');
-      const [category, setCategory] = useState('');
-      const monthLabel = month.toLocaleDateString('es-PY', { month:'long', year:'numeric' });
-      const dated = useMemo(() => promos.map(p => ({ promo:p, range:promoDateRange(p) })).filter(x =>
-        x.range && (!bank || x.promo.bankId === bank) && (!category || x.promo.category === category)
-      ), [promos, bank, category]);
-      const offset = (month.getDay() + 6) % 7;
-      const gridStart = new Date(month.getFullYear(), month.getMonth(), 1 - offset);
-      const cells = Array.from({ length:42 }, (_,i) => new Date(gridStart.getFullYear(), gridStart.getMonth(), gridStart.getDate() + i));
-      const sameDay = (a,b) => a.getFullYear()===b.getFullYear() && a.getMonth()===b.getMonth() && a.getDate()===b.getDate();
-      const eventsFor = date => dated.filter(x => promoAppliesOnDate(x.promo, date, x.range)).map(x => x.promo);
+      const today = new Date();
+      today.setHours(0,0,0,0);
+      const [month,setMonth] = useState(() => new Date(today.getFullYear(),today.getMonth(),1));
+      const [selected,setSelected] = useState(() => new Date(today));
+      const [bank,setBank] = useState('');
+      const [category,setCategory] = useState('');
+
+      const dated = useMemo(() => promos
+        .map(p => ({promo:p,range:promoDateRange(p)}))
+        .filter(item => item.range && (!bank || item.promo.bankId===bank) && (!category || item.promo.category===category)),
+      [promos,bank,category]);
+
+      const offset = (month.getDay()+6)%7;
+      const gridStart = new Date(month.getFullYear(),month.getMonth(),1-offset);
+      const cells = Array.from({length:42},(_,i)=>new Date(gridStart.getFullYear(),gridStart.getMonth(),gridStart.getDate()+i));
+      const dateKey = date => [date.getFullYear(),String(date.getMonth()+1).padStart(2,'0'),String(date.getDate()).padStart(2,'0')].join('-');
+
+      const eventsByDate = useMemo(()=>{
+        const events = Object.create(null);
+        for(let i=0;i<42;i++){
+          const date = new Date(gridStart.getFullYear(),gridStart.getMonth(),gridStart.getDate()+i);
+          events[dateKey(date)] = [];
+        }
+        const lastDate = new Date(gridStart.getFullYear(),gridStart.getMonth(),gridStart.getDate()+41);
+        for(const item of dated){
+          const startDate = new Date(Math.max(item.range.start.getTime(),gridStart.getTime()));
+          startDate.setHours(0,0,0,0);
+          const endDate = new Date(Math.min(item.range.end.getTime(),lastDate.getTime()));
+          endDate.setHours(0,0,0,0);
+          for(const cursor=new Date(startDate);cursor<=endDate;cursor.setDate(cursor.getDate()+1)){
+            if(promoAppliesOnDate(item.promo,cursor,item.range)) events[dateKey(cursor)].push(item.promo);
+          }
+        }
+        return events;
+      },[dated,month]);
+
+      const eventsFor = date => eventsByDate[dateKey(date)]||[];
       const selectedPromos = eventsFor(selected);
-      const today = new Date(); today.setHours(0,0,0,0);
+      const monthPromoDays = cells.reduce((count,date)=>count+(date.getMonth()===month.getMonth()&&eventsFor(date).length?1:0),0);
+      const sameDay = (a,b)=>a.getFullYear()===b.getFullYear()&&a.getMonth()===b.getMonth()&&a.getDate()===b.getDate();
+      const shiftMonth = delta=>{
+        const next = new Date(month.getFullYear(),month.getMonth()+delta,1);
+        setMonth(next); setSelected(next);
+      };
+      const goToday = ()=>{
+        setMonth(new Date(today.getFullYear(),today.getMonth(),1));
+        setSelected(new Date(today));
+      };
+
       return (
         <section className="fade-up">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-5">
-            <div><h2 className="text-2xl font-extrabold">Calendario de promociones</h2><p className="text-sm mt-1" style={{color:'var(--muted)'}}>Fechas de vigencia y días de disponibilidad detectados en las bases</p></div>
-            <div className="grid grid-cols-2 gap-2 md:w-[420px]">
-              <select className="w-full px-3 py-2.5 text-sm border rounded-xl" value={bank} onChange={e=>setBank(e.target.value)}>
-                <option value="">Todos los bancos</option>{BANKS.map(b=><option key={b.id} value={b.id}>{b.name}</option>)}
+          <header className="calendar-section-header">
+            <div>
+              <div className="section-eyebrow"><i className="fa-solid fa-calendar-days"></i> Agenda de beneficios</div>
+              <h2>Promociones por fecha</h2>
+              <p>Consultá qué descuentos están vigentes cada día y abrí sus condiciones sin perder el contexto.</p>
+            </div>
+            <div className="calendar-filters">
+              <select aria-label="Filtrar calendario por banco" className="calendar-filter" value={bank} onChange={e=>setBank(e.target.value)}>
+                <option value="">Todos los bancos</option>
+                {BANKS.map(b=><option key={b.id} value={b.id}>{b.name}</option>)}
               </select>
-              <select className="w-full px-3 py-2.5 text-sm border rounded-xl" value={category} onChange={e=>setCategory(e.target.value)}>
-                <option value="">Todas las categorías</option>{CATEGORIES.map(([c])=><option key={c} value={c}>{c}</option>)}
+              <select aria-label="Filtrar calendario por categoría" className="calendar-filter" value={category} onChange={e=>setCategory(e.target.value)}>
+                <option value="">Todas las categorías</option>
+                {CATEGORIES.map(([c])=><option key={c} value={c}>{c}</option>)}
               </select>
             </div>
-          </div>
-          <div className="glass rounded-3xl p-3 md:p-5">
-            <div className="flex items-center justify-between gap-3 mb-4">
-              <div className="flex items-center gap-2">
-                <button className="icon-btn h-9 !w-9" onClick={()=>setMonth(d=>new Date(d.getFullYear(),d.getMonth()-1,1))} aria-label="Mes anterior"><i className="fa-solid fa-chevron-left"></i></button>
-                <button className="icon-btn h-9 !w-9" onClick={()=>{const d=new Date();setMonth(new Date(d.getFullYear(),d.getMonth(),1));setSelected(new Date(d.getFullYear(),d.getMonth(),d.getDate()));}} aria-label="Ir a hoy"><i className="fa-solid fa-calendar-day"></i></button>
-                <button className="icon-btn h-9 !w-9" onClick={()=>setMonth(d=>new Date(d.getFullYear(),d.getMonth()+1,1))} aria-label="Mes siguiente"><i className="fa-solid fa-chevron-right"></i></button>
+          </header>
+
+          <div className="calendar-layout">
+            <div className="calendar-main">
+              <div className="calendar-month-bar">
+                <div className="calendar-month-title">
+                  <strong>{month.toLocaleDateString('es-PY',{month:'long',year:'numeric'})}</strong>
+                  <span>{monthPromoDays} días con promociones · {dated.length.toLocaleString('es-PY')} promociones con fecha</span>
+                </div>
+                <div className="calendar-month-actions">
+                  <button type="button" className="icon-btn" onClick={()=>shiftMonth(-1)} aria-label="Mes anterior"><i className="fa-solid fa-chevron-left"></i></button>
+                  <button type="button" className="icon-btn calendar-today-btn" onClick={goToday}>Hoy</button>
+                  <button type="button" className="icon-btn" onClick={()=>shiftMonth(1)} aria-label="Mes siguiente"><i className="fa-solid fa-chevron-right"></i></button>
+                </div>
               </div>
-              <h3 className="font-display text-lg md:text-xl font-bold capitalize">{monthLabel}</h3>
-              <span className="chip">{dated.length.toLocaleString('es-PY')} con fecha</span>
+              <div className="calendar-grid mb-1" aria-hidden="true">
+                {['Lun','Mar','Mié','Jue','Vie','Sáb','Dom'].map(day=><div key={day} className="calendar-weekday">{day}</div>)}
+              </div>
+              <div className="calendar-grid" role="group" aria-label="Días del calendario">
+                {cells.map((date,index)=>{
+                  const dayPromos = eventsFor(date);
+                  const count = dayPromos.length;
+                  const colors = [...new Set(dayPromos.map(p=>(BANKS.find(b=>b.id===p.bankId)||{color:'#777'}).color))].slice(0,3);
+                  const outside = date.getMonth()!==month.getMonth();
+                  const isToday = sameDay(date,today);
+                  const isSelected = sameDay(date,selected);
+                  const dateLabel = date.toLocaleDateString('es-PY',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+                  return (
+                    <button type="button" key={index} aria-pressed={isSelected}
+                      aria-label={dateLabel+(count?' · '+count+' promociones':' · sin promociones detectadas')}
+                      title={dateLabel+(count?' · '+count+' promociones':'')}
+                      onClick={()=>setSelected(date)}
+                      className={'calendar-day'+(outside?' outside':'')+(isToday?' today':'')+(isSelected?' selected':'')}>
+                      <span className="calendar-day-top">
+                        <span className="calendar-day-number">{date.getDate()}</span>
+                        {count>0&&<span className="calendar-day-count">{count>99?'99+':count}</span>}
+                      </span>
+                      <span className="calendar-day-dots" aria-hidden="true">
+                        {colors.map((color,i)=><span key={i} className="calendar-day-dot" style={{background:color}}></span>)}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+              <div className="calendar-footnote">
+                <i className="fa-solid fa-circle-info"></i>
+                <span>Los puntos indican bancos con promociones ese día. Los días sin fecha interpretable no se asignan al calendario.</span>
+              </div>
             </div>
-            <div className="calendar-grid mb-1">{['Lun','Mar','Mié','Jue','Vie','Sáb','Dom'].map(d=><div key={d} className="calendar-weekday">{d}</div>)}</div>
-            <div className="calendar-grid">
-              {cells.map((date,i)=>{
-                const count=eventsFor(date).length;
-                const outside=date.getMonth()!==month.getMonth();
-                const isToday=sameDay(date,today);
-                const isSelected=sameDay(date,selected);
-                return <button type="button" key={i} onClick={()=>setSelected(date)} className={'calendar-day'+(outside?' outside':'')+(isToday?' today':'')+(isSelected?' selected':'')}>
-                  <span className="calendar-day-number">{date.getDate()}</span>
-                  {count>0 && <span className="calendar-day-count">{count} {count===1?'promo':'promos'}</span>}
-                </button>;
-              })}
-            </div>
+
+            <aside className="calendar-agenda" aria-live="polite">
+              <div className="calendar-agenda-head">
+                <div>
+                  <div className="calendar-agenda-date">{selected.toLocaleDateString('es-PY',{weekday:'long',day:'numeric',month:'long'})}</div>
+                  <div className="calendar-agenda-subtitle">{selectedPromos.length.toLocaleString('es-PY')} promociones aplicables</div>
+                </div>
+                {sameDay(selected,today)&&<span className="chip badge-active">Hoy</span>}
+              </div>
+              {selectedPromos.length===0 ? (
+                <div className="calendar-agenda-empty">
+                  <i className="fa-regular fa-calendar"></i>
+                  <strong>No hay promociones para esta fecha</strong>
+                  <span>Probá otro día o cambiá los filtros de banco y categoría.</span>
+                </div>
+              ) : (
+                <div className="calendar-agenda-list">
+                  {selectedPromos.map(p=>{
+                    const b = BANKS.find(x=>x.id===p.bankId)||{short:p.bankShort||p.bankId,color:'#64748B'};
+                    const detail = [b.short,p.days&&p.days.length?(p.days.includes('Todos')?'Todos los días':p.days.join(' · ')):''].filter(Boolean).join(' · ');
+                    return (
+                      <button type="button" key={p.id} onClick={()=>onOpen(p)} className="calendar-agenda-item">
+                        <span className="calendar-agenda-bank" style={{color:b.color}}>{b.short}</span>
+                        <span className="calendar-agenda-copy">
+                          <span className="calendar-agenda-name">{p.title}</span>
+                          <span className="calendar-agenda-meta">{detail} · {p.validity||'Ver condiciones'}</span>
+                        </span>
+                        {p.discount_percent>0&&<span className="calendar-agenda-discount">{p.discount_percent}%</span>}
+                      </button>
+                    );
+                  })}
+                </div>
+              )}
+            </aside>
           </div>
-          <div className="mt-5 glass rounded-3xl p-4 md:p-5">
-            <div className="flex items-center justify-between gap-3 mb-3">
-              <div><h3 className="font-bold text-lg capitalize">{selected.toLocaleDateString('es-PY',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}</h3><p className="text-xs mt-1" style={{color:'var(--muted)'}}>{selectedPromos.length} promociones disponibles según vigencia y días</p></div>
-              {sameDay(selected,today) && <span className="chip badge-active">Hoy</span>}
-            </div>
-            {selectedPromos.length===0 ? <p className="text-sm py-7 text-center" style={{color:'var(--muted)'}}>No hay promociones con vigencia identificable para esta fecha.</p> :
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-2">{selectedPromos.map(p=>{
-                const b=BANKS.find(x=>x.id===p.bankId)||{short:p.bankShort||p.bankId,color:'#64748B'};
-                return <button type="button" key={p.id} onClick={()=>onOpen(p)} className="flex items-center gap-3 text-left p-3 rounded-xl border hover:border-slate-500 transition-colors" style={{borderColor:'var(--border)',background:'var(--s2)'}}>
-                  <span className="dot" style={{background:b.color}}></span>
-                  <span className="min-w-0 flex-1"><span className="block text-sm font-semibold truncate">{p.title}</span><span className="block text-xs mt-1" style={{color:'var(--muted)'}}>{b.short} · {p.validity || 'Vigencia detectada en detalle'}</span></span>
-                  {p.discount_percent>0 && <span className="pct text-sm">{p.discount_percent}%</span>}
-                </button>;
-              })}</div>
-            }
-          </div>
-          <p className="text-xs mt-3" style={{color:'var(--muted)'}}>El calendario no inventa fechas: las promociones sin una fecha interpretable quedan fuera de la cuadrícula.</p>
         </section>
       );
     }
 
-    // ─── Mapa de promociones: búsqueda explícita y coincidencia estricta ──
+    // ─── Mapa de promociones: geocodificación explícita y exacta ───────
     const MAP_CACHE_KEY = 'promopy-osm-cache-v1';
     const MAP_LAST_REQUEST_KEY = 'promopy-osm-last-request';
+    const MAP_CACHE_TTL = 30 * 86400000;
+
     function readMapCache() {
-      try { const value=JSON.parse(localStorage.getItem(MAP_CACHE_KEY)||'[]'); return Array.isArray(value)?value:[]; }
-      catch { return []; }
+      try {
+        const value = JSON.parse(localStorage.getItem(MAP_CACHE_KEY)||'[]');
+        if (!Array.isArray(value)) return [];
+        return value.filter(row=>row&&typeof row.key==='string'&&Number.isFinite(row.searchedAt)&&Date.now()-row.searchedAt<MAP_CACHE_TTL&&Array.isArray(row.items));
+      } catch { return []; }
     }
-    function MapCanvas({ places, onOpen }) {
-      const node = useRef(null), mapRef = useRef(null), markersRef = useRef(null);
+
+    function mapPlaceId(place) {
+      return String(place.osm_type||'osm')+':'+String(place.osm_id||String(place.lat)+','+String(place.lon));
+    }
+
+    function MapCanvas({ places,onOpen,selectedPlaceId }) {
+      const node = useRef(null);
+      const mapRef = useRef(null);
+      const markersRef = useRef({});
+      const layerRef = useRef(null);
+
       useEffect(()=>{
-        if (!node.current || !window.L) return;
-        const L=window.L;
-        const map=L.map(node.current,{scrollWheelZoom:true}).setView([-25.2867,-57.647],6);
-        L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
-        const markers=L.featureGroup().addTo(map);
-        mapRef.current=map; markersRef.current=markers;
-        const observer=typeof ResizeObserver!=='undefined'?new ResizeObserver(()=>map.invalidateSize()):null;
+        if(!node.current||!window.L) return;
+        const L = window.L;
+        const map = L.map(node.current,{scrollWheelZoom:true}).setView([-25.2867,-57.647],6);
+        L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
+          maxZoom:19,
+          attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+        }).addTo(map);
+        const markers = L.featureGroup().addTo(map);
+        mapRef.current = map;
+        layerRef.current = markers;
+        const observer = typeof ResizeObserver!=='undefined'?new ResizeObserver(()=>map.invalidateSize()):null;
         if(observer) observer.observe(node.current);
-        return ()=>{ if(observer) observer.disconnect(); map.remove(); mapRef.current=null; markersRef.current=null; };
+        return ()=>{
+          if(observer) observer.disconnect();
+          map.remove();
+          mapRef.current = null;
+          layerRef.current = null;
+          markersRef.current = {};
+        };
       },[]);
+
       useEffect(()=>{
-        const map=mapRef.current, group=markersRef.current, L=window.L;
-        if(!map || !group || !L) return;
+        const map = mapRef.current, group = layerRef.current, L = window.L;
+        if(!map||!group||!L) return;
         group.clearLayers();
+        markersRef.current = {};
         places.forEach(place=>{
           const lat=Number(place.lat), lon=Number(place.lon);
           if(!Number.isFinite(lat)||!Number.isFinite(lon)) return;
           const icon=L.divIcon({className:'promo-map-pin',html:'<span></span>',iconSize:[27,27],iconAnchor:[13,25]});
           const marker=L.marker([lat,lon],{icon}).addTo(group);
+          markersRef.current[mapPlaceId(place)] = marker;
+
           const popup=document.createElement('div');
-          const title=document.createElement('strong'); title.className='map-popup-title';
-          title.textContent=place.promos[0]?place.promos[0].title:place.query; popup.appendChild(title);
-          const address=document.createElement('div'); address.className='map-popup-address';
-          address.textContent=place.display_name||'Ubicación de OpenStreetMap'; popup.appendChild(address);
+          const title=document.createElement('strong');
+          title.className='map-popup-title';
+          title.textContent=place.promos[0]?place.promos[0].title:place.query;
+          popup.appendChild(title);
+          const address=document.createElement('div');
+          address.className='map-popup-address';
+          address.textContent=place.display_name||'Ubicación verificada en OpenStreetMap';
+          popup.appendChild(address);
           place.promos.slice(0,8).forEach(p=>{
-            const button=document.createElement('button'); button.type='button'; button.className='map-popup-promo';
+            const button=document.createElement('button');
+            button.type='button';
+            button.className='map-popup-promo';
             button.textContent=(p.bankShort||p.bankId||'Promo')+(p.discount_percent>0?' · '+p.discount_percent+'%':'')+' — '+p.title;
-            button.addEventListener('click',()=>onOpen(p)); popup.appendChild(button);
+            button.addEventListener('click',()=>onOpen(p));
+            popup.appendChild(button);
           });
-          const link=document.createElement('a'); link.className='map-popup-link';
+          const link=document.createElement('a');
+          link.className='map-popup-link';
           link.href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(lat+','+lon);
-          link.target='_blank'; link.rel='noopener noreferrer'; link.textContent='Abrir en Google Maps'; popup.appendChild(link);
+          link.target='_blank';
+          link.rel='noopener noreferrer';
+          link.textContent='Abrir en Google Maps';
+          popup.appendChild(link);
           marker.bindPopup(popup);
         });
         if(group.getLayers().length) map.fitBounds(group.getBounds().pad(0.18),{maxZoom:15});
         else map.setView([-25.2867,-57.647],6);
       },[places,onOpen]);
+
+      useEffect(()=>{
+        const marker=selectedPlaceId?markersRef.current[selectedPlaceId]:null;
+        if(!marker||!mapRef.current) return;
+        mapRef.current.setView(marker.getLatLng(),Math.max(mapRef.current.getZoom(),14),{animate:true});
+        marker.openPopup();
+      },[selectedPlaceId,places]);
+
       return <div ref={node} className="promo-map" role="application" aria-label="Mapa de ubicaciones verificadas de promociones"></div>;
     }
-    function MapView({ promos, onOpen }) {
-      const [query,setQuery]=useState(''), [bank,setBank]=useState(''), [category,setCategory]=useState('');
-      const [discount,setDiscount]=useState(''), [validity,setValidity]=useState('active');
-      const [cache,setCache]=useState(readMapCache), [busy,setBusy]=useState(false), [message,setMessage]=useState('');
-      const key=normalizePlaceName(query);
-      const exactMatches=useMemo(()=>promos.filter(p=>normalizePlaceName(p.title)===key),[promos,key]);
-      const visiblePlaces=useMemo(()=>cache.flatMap(entry=>{
-        const matches=promos.filter(p=>{
+
+    function MapView({ promos,onOpen }) {
+      const [query,setQuery] = useState('');
+      const [bank,setBank] = useState('');
+      const [category,setCategory] = useState('');
+      const [discount,setDiscount] = useState('');
+      const [validity,setValidity] = useState('active');
+      const [cache,setCache] = useState(readMapCache);
+      const [busy,setBusy] = useState(false);
+      const [message,setMessage] = useState('');
+      const [filtersOpen,setFiltersOpen] = useState(false);
+      const [selectedPlaceId,setSelectedPlaceId] = useState('');
+
+      const key = normalizePlaceName(query);
+      const exactMatches = useMemo(()=>promos.filter(p=>normalizePlaceName(p.title)===key),[promos,key]);
+      const suggestions = useMemo(()=>{
+        if(key.length<2||exactMatches.length) return [];
+        const found = new Map();
+        for(const p of promos){
+          const normalized = normalizePlaceName(p.title);
+          if(!normalized||!normalized.includes(key)) continue;
+          const item = found.get(normalized)||{title:p.title,count:0};
+          item.count++;
+          found.set(normalized,item);
+        }
+        return [...found.values()].sort((a,b)=>b.count-a.count).slice(0,5);
+      },[promos,key,exactMatches.length]);
+
+      const visiblePlaces = useMemo(()=>cache.flatMap(entry=>{
+        const matches = promos.filter(p=>{
           if(normalizePlaceName(p.title)!==entry.key) return false;
-          if(bank && p.bankId!==bank) return false;
-          if(category && p.category!==category) return false;
-          if(discount && (!p.discount_percent || p.discount_percent<Number(discount))) return false;
-          const status=getValidityInfo(p.validity).status;
-          if(validity==='active' && status==='expired') return false;
-          if(validity==='future' && status!=='future') return false;
+          if(bank&&p.bankId!==bank) return false;
+          if(category&&p.category!==category) return false;
+          if(discount&&(!p.discount_percent||p.discount_percent<Number(discount))) return false;
+          const status = getValidityInfo(p.validity).status;
+          if(validity==='active'&&status==='expired') return false;
+          if(validity==='future'&&status!=='future') return false;
           return true;
         });
         return matches.length?entry.items.map(item=>({...item,key:entry.key,query:entry.query,promos:matches})):[];
       }),[cache,promos,bank,category,discount,validity]);
-      const relatedCount=visiblePlaces.reduce((n,p)=>n+p.promos.length,0);
-      const searchPlace=async e=>{
-        e.preventDefault();
-        if(!query.trim()) {setMessage('Ingresá el nombre exacto de un comercio.');return;}
-        if(!exactMatches.length) {setMessage('No hay una promoción cuyo comercio coincida exactamente con ese texto. Usá el nombre tal como aparece en las promociones.');return;}
-        const cached=cache.find(x=>x.key===key&&Date.now()-x.searchedAt<30*86400000);
-        if(cached) {setMessage(cached.items.length?'Ubicaciones recuperadas de la caché.':'La última búsqueda exacta no encontró ubicaciones en Paraguay.');return;}
-        const last=Number(localStorage.getItem(MAP_LAST_REQUEST_KEY)||0);
-        if(Date.now()-last<1100) {setMessage('Esperá un segundo antes de realizar otra consulta a OpenStreetMap.');return;}
-        setBusy(true); setMessage('Buscando coincidencias exactas en Paraguay…');
+
+      const relatedCount = visiblePlaces.reduce((count,place)=>count+place.promos.length,0);
+      const activeFilterCount = [bank,category,discount,validity!=='active'?'changed':''].filter(Boolean).length;
+
+      const searchPlace = async event=>{
+        event.preventDefault();
+        if(!query.trim()){
+          setMessage('Escribí el nombre de un comercio que aparezca en las promociones.');
+          return;
+        }
+        if(!exactMatches.length){
+          setMessage('Elegí uno de los nombres sugeridos para mantener la búsqueda exacta.');
+          return;
+        }
+        const cached = cache.find(item=>item.key===key&&Date.now()-item.searchedAt<MAP_CACHE_TTL);
+        if(cached){
+          setMessage(cached.items.length?'Ubicaciones recuperadas de esta búsqueda guardada.':'La búsqueda anterior no encontró coincidencias exactas en Paraguay.');
+          setSelectedPlaceId(cached.items.length?mapPlaceId(cached.items[0]):'');
+          return;
+        }
+        const lastRequest = Number(localStorage.getItem(MAP_LAST_REQUEST_KEY)||0);
+        if(Date.now()-lastRequest<1100){
+          setMessage('Esperá un segundo antes de consultar nuevamente el servicio de mapas.');
+          return;
+        }
+        setBusy(true);
+        setMessage('Comprobando ubicaciones con nombre exacto en Paraguay…');
         localStorage.setItem(MAP_LAST_REQUEST_KEY,String(Date.now()));
-        try {
+        try{
           const url='https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&namedetails=1&countrycodes=py&limit=20&q='+encodeURIComponent(query.trim()+', Paraguay');
           const response=await fetch(url,{headers:{'Accept-Language':'es'}});
           if(!response.ok) throw new Error('OpenStreetMap respondió '+response.status);
           const results=await response.json();
-          const exact=results.filter(r=>{
-            const names=[r.name,r.namedetails&&r.namedetails.name,(r.display_name||'').split(',')[0]];
+          const exact=results.filter(result=>{
+            const names=[result.name,result.namedetails&&result.namedetails.name,(result.display_name||'').split(',')[0]];
             const exactName=names.some(name=>normalizePlaceName(name)===key);
-            const country=String(r.address&&r.address.country_code||'').toLowerCase();
-            return exactName&&country==='py'&&['shop','amenity','leisure','tourism','office','healthcare','building'].includes(r.category)&&Number.isFinite(Number(r.lat))&&Number.isFinite(Number(r.lon));
+            const country=String(result.address&&result.address.country_code||'').toLowerCase();
+            const categoryAllowed=['shop','amenity','leisure','tourism','office','healthcare','building'].includes(result.category);
+            return exactName&&country==='py'&&categoryAllowed&&Number.isFinite(Number(result.lat))&&Number.isFinite(Number(result.lon));
           });
-          const unique=[], ids=new Set();
-          exact.forEach(r=>{
-            const id=String(r.osm_type||'')+':'+String(r.osm_id||r.place_id);
-            if(ids.has(id)) return; ids.add(id);
-            unique.push({lat:Number(r.lat),lon:Number(r.lon),display_name:r.display_name||'',osm_type:r.osm_type||'',osm_id:r.osm_id||null});
+          const unique=[],ids=new Set();
+          exact.forEach(result=>{
+            const id=String(result.osm_type||'')+':'+String(result.osm_id||result.place_id);
+            if(ids.has(id)) return;
+            ids.add(id);
+            unique.push({lat:Number(result.lat),lon:Number(result.lon),display_name:result.display_name||'',osm_type:result.osm_type||'',osm_id:result.osm_id||null});
           });
-          const next=[...cache.filter(x=>x.key!==key),{key,query:query.trim(),searchedAt:Date.now(),items:unique}].slice(-80);
-          setCache(next); try {localStorage.setItem(MAP_CACHE_KEY,JSON.stringify(next));} catch {}
-          setMessage(unique.length?'Se encontraron '+unique.length+' ubicaciones con nombre exacto en Paraguay.':'No hubo coincidencias exactas verificables. No se colocaron marcadores.');
-        } catch(error) {setMessage('No se pudo consultar OpenStreetMap: '+(error.message||'error de red')+'.');}
-        finally {setBusy(false);}
+          const next=[...cache.filter(item=>item.key!==key),{key,query:query.trim(),searchedAt:Date.now(),items:unique}].slice(-80);
+          setCache(next);
+          try{localStorage.setItem(MAP_CACHE_KEY,JSON.stringify(next));}catch{}
+          setSelectedPlaceId(unique.length?mapPlaceId(unique[0]):'');
+          setMessage(unique.length?'Se encontraron '+unique.length+' ubicaciones con coincidencia exacta.':'No hubo coincidencias exactas verificables. No se colocaron marcadores.');
+        }catch(error){
+          setMessage('No se pudo consultar OpenStreetMap: '+(error.message||'error de red')+'.');
+        }finally{setBusy(false);}
       };
-      const clearCache=()=>{setCache([]);try{localStorage.removeItem(MAP_CACHE_KEY);}catch{}setMessage('Se limpiaron las ubicaciones guardadas en este navegador.');};
-      const sel='w-full border rounded-xl px-3 py-2.5 text-sm';
+
+      const clearCache=()=>{
+        setCache([]);
+        setSelectedPlaceId('');
+        try{localStorage.removeItem(MAP_CACHE_KEY);}catch{}
+        setMessage('Se limpiaron las ubicaciones guardadas en este navegador.');
+      };
+      const filterClass='map-filter-select';
+
       return (
         <section className="fade-up">
-          <div className="mb-5"><h2 className="text-2xl font-extrabold">Mapa de promociones</h2><p className="text-sm mt-1" style={{color:'var(--muted)'}}>Ubicaciones verificadas en Paraguay; sin coordenadas inferidas ni pines aproximados.</p></div>
+          <header className="map-section-header">
+            <div>
+              <div className="section-eyebrow"><i className="fa-solid fa-map-location-dot"></i> Comercios adheridos</div>
+              <h2>Mapa de promociones</h2>
+              <p>Buscá un comercio del catálogo. Sólo se muestran puntos con nombre coincidente y ubicación identificada dentro de Paraguay.</p>
+            </div>
+          </header>
+
           <div className="map-layout">
-            <aside className="glass rounded-3xl p-4 md:p-5 flex flex-col gap-4">
-              <form onSubmit={searchPlace} className="flex flex-col gap-2">
-                <label className="text-xs font-bold uppercase tracking-wide" htmlFor="map-store-search">Comercio exacto</label>
-                <input id="map-store-search" className={sel} value={query} onChange={e=>setQuery(e.target.value)} placeholder="Nombre como aparece en la promo"/>
-                <button className="px-4 py-2.5 rounded-xl font-bold text-sm" style={{background:'var(--ac)',color:'var(--ac-tx)'}} disabled={busy}>{busy?'Buscando…':'Buscar ubicación en OSM'}</button>
+            <aside className="map-controls">
+              <form onSubmit={searchPlace}>
+                <label className="map-search-label" htmlFor="map-store-search">Nombre del comercio</label>
+                <div className="map-search-row">
+                  <input id="map-store-search" className="map-search-input" value={query} onChange={e=>setQuery(e.target.value)} placeholder="Ej. Farmacenter" autoComplete="off"/>
+                  <button type="submit" className="map-search-submit" disabled={busy} aria-label={busy?'Buscando':'Buscar comercio'}>
+                    <i className={'fa-solid '+(busy?'fa-spinner fa-spin':'fa-magnifying-glass')}></i><span>{busy?'Buscando…':'Buscar'}</span>
+                  </button>
+                </div>
               </form>
-              {message&&<p aria-live="polite" className="text-xs leading-relaxed" style={{color:'var(--muted)'}}>{message}</p>}
-              <div className="border-t pt-4 flex flex-col gap-3" style={{borderColor:'var(--border)'}}>
-                <span className="text-xs font-bold uppercase tracking-wide">Filtros del mapa</span>
-                <select className={sel} value={bank} onChange={e=>setBank(e.target.value)}><option value="">Todos los bancos</option>{BANKS.map(b=><option key={b.id} value={b.id}>{b.name}</option>)}</select>
-                <select className={sel} value={category} onChange={e=>setCategory(e.target.value)}><option value="">Todas las categorías</option>{CATEGORIES.map(([c])=><option key={c} value={c}>{c}</option>)}</select>
-                <select className={sel} value={discount} onChange={e=>setDiscount(e.target.value)}><option value="">Cualquier descuento</option><option value="10">10% o más</option><option value="20">20% o más</option><option value="30">30% o más</option><option value="50">50% o más</option></select>
-                <select className={sel} value={validity} onChange={e=>setValidity(e.target.value)}><option value="active">Excluir vencidas</option><option value="future">Sólo próximas</option><option value="all">Todas las vigencias</option></select>
+
+              {suggestions.length>0&&(
+                <div className="map-suggestions" aria-label="Comercios coincidentes">
+                  {suggestions.map(item=><button type="button" key={normalizePlaceName(item.title)} className="map-suggestion" onClick={()=>setQuery(item.title)}>
+                    <span>{item.title}</span><small>{item.count} promos</small>
+                  </button>)}
+                </div>
+              )}
+              {message&&<p className="map-message" role="status">{message}</p>}
+
+              <div>
+                <div className="map-filter-head">
+                  <span className="map-filter-title">Filtrar promociones</span>
+                  <button type="button" className="map-filter-toggle" onClick={()=>setFiltersOpen(v=>!v)} aria-expanded={filtersOpen}>
+                    {activeFilterCount?activeFilterCount+' activos':'Mostrar filtros'}
+                    <i className={'fa-solid fa-chevron-'+(filtersOpen?'up':'down')}></i>
+                  </button>
+                </div>
+                <div className={'map-filter-fields'+(filtersOpen?' is-open':'')}>
+                  <select aria-label="Filtrar mapa por banco" className={filterClass} value={bank} onChange={e=>setBank(e.target.value)}>
+                    <option value="">Todos los bancos</option>{BANKS.map(b=><option key={b.id} value={b.id}>{b.name}</option>)}
+                  </select>
+                  <select aria-label="Filtrar mapa por categoría" className={filterClass} value={category} onChange={e=>setCategory(e.target.value)}>
+                    <option value="">Todas las categorías</option>{CATEGORIES.map(([c])=><option key={c} value={c}>{c}</option>)}
+                  </select>
+                  <select aria-label="Filtrar mapa por descuento mínimo" className={filterClass} value={discount} onChange={e=>setDiscount(e.target.value)}>
+                    <option value="">Cualquier descuento</option><option value="10">10% o más</option><option value="20">20% o más</option><option value="30">30% o más</option><option value="50">50% o más</option>
+                  </select>
+                  <select aria-label="Filtrar mapa por vigencia" className={filterClass} value={validity} onChange={e=>setValidity(e.target.value)}>
+                    <option value="active">Excluir vencidas</option><option value="future">Sólo próximas</option><option value="all">Todas las vigencias</option>
+                  </select>
+                </div>
               </div>
-              <div className="rounded-2xl p-3" style={{background:'var(--s2)'}}>
-                <div className="flex items-center justify-between text-xs"><span style={{color:'var(--muted)'}}>Ubicaciones marcadas</span><strong>{visiblePlaces.length}</strong></div>
-                <div className="flex items-center justify-between text-xs mt-2"><span style={{color:'var(--muted)'}}>Promociones relacionadas</span><strong>{relatedCount}</strong></div>
-                <div className="flex items-center justify-between text-xs mt-2"><span style={{color:'var(--muted)'}}>Comercios consultados</span><strong>{cache.length}</strong></div>
+
+              <div className="map-stats">
+                <div className="map-stat"><strong>{visiblePlaces.length}</strong><span>Ubicaciones en el mapa</span></div>
+                <div className="map-stat"><strong>{relatedCount}</strong><span>Promociones relacionadas</span></div>
               </div>
-              <p className="text-[11px] leading-relaxed" style={{color:'var(--muted)'}}>La búsqueda se ejecuta sólo al pulsar el botón. Se exige nombre coincidente y país Paraguay; los resultados se guardan localmente durante 30 días. Las ubicaciones no encontradas quedan sin marcador.</p>
-              <div className="flex flex-wrap gap-3 text-xs">
-                <a className="font-semibold" style={{color:'var(--ac)'}} href={"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(query.trim()+', Paraguay')} target="_blank" rel="noopener noreferrer">Buscar en Google Maps ↗</a>
-                <button type="button" className="underline" style={{color:'var(--muted)'}} onClick={clearCache}>Limpiar caché</button>
+              <p className="map-help">La búsqueda se ejecuta sólo al pulsar Buscar. Se exige coincidencia exacta y el resultado se guarda durante 30 días para evitar consultas repetidas.</p>
+              <div className="map-links">
+                <a href={'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(query.trim()+', Paraguay')} target="_blank" rel="noopener noreferrer">Abrir búsqueda en Google Maps ↗</a>
+                <button type="button" onClick={clearCache}>Limpiar búsquedas guardadas</button>
               </div>
             </aside>
-            <div className="glass rounded-3xl p-2 md:p-3 min-w-0">
-              <MapCanvas places={visiblePlaces} onOpen={onOpen}/>
-              <div className="px-2 pt-3 flex flex-wrap items-center justify-between gap-2 text-[11px]" style={{color:'var(--muted)'}}>
-                <span>© OpenStreetMap contributors</span><a href="https://www.openstreetmap.org/fixthemap" target="_blank" rel="noopener noreferrer">Reportar un problema del mapa</a>
+
+            <div className="map-visual">
+              <div style={{position:'relative'}}>
+                <MapCanvas places={visiblePlaces} onOpen={onOpen} selectedPlaceId={selectedPlaceId}/>
+                {visiblePlaces.length===0&&(
+                  <div className="map-empty">
+                    <i className="fa-solid fa-location-dot"></i>
+                    <strong>Buscá un comercio para empezar</strong>
+                    <span>El mapa se completa sólo con ubicaciones verificadas; no se usan puntos aproximados.</span>
+                  </div>
+                )}
+              </div>
+              <div className="map-results">
+                <div className="map-results-heading"><span>Ubicaciones verificadas</span><span>{visiblePlaces.length} resultados</span></div>
+                {visiblePlaces.length===0?(
+                  <div className="map-results-empty">Todavía no hay ubicaciones para mostrar. Buscá un nombre del catálogo para consultar OpenStreetMap.</div>
+                ):(
+                  <div className="map-results-grid">
+                    {visiblePlaces.map(place=>{
+                      const id=mapPlaceId(place);
+                      const address=(place.display_name||'Paraguay').split(',').slice(0,3).join(', ');
+                      return <button type="button" key={id} className={'map-result'+(selectedPlaceId===id?' selected':'')} onClick={()=>setSelectedPlaceId(id)}>
+                        <span className="map-result-pin"><i className="fa-solid fa-location-dot"></i></span>
+                        <span className="map-result-copy">
+                          <span className="map-result-address">{address}</span>
+                          <span className="map-result-meta">{place.promos.length} promociones · {place.promos[0]&&place.promos[0].title}</span>
+                        </span>
+                        <i className="fa-solid fa-chevron-right text-xs" style={{color:'var(--muted)'}}></i>
+                      </button>;
+                    })}
+                  </div>
+                )}
+              </div>
+              <div className="px-2 pt-3 flex items-center justify-between gap-3 text-[10px]" style={{color:'var(--muted)'}}>
+                <span>© OpenStreetMap contributors</span>
+                <a href="https://www.openstreetmap.org/fixthemap" target="_blank" rel="noopener noreferrer">Reportar un problema</a>
               </div>
             </div>
           </div>
@@ -1047,12 +1446,15 @@
           </p>
 
 
-          <nav className="grid grid-cols-3 gap-2 mb-7" aria-label="Secciones de promociones">
+          <nav className="section-nav" aria-label="Secciones de promociones">
             {[
-              ['promos','fa-tags','Promociones'],['calendario','fa-calendar-days','Calendario'],['mapa','fa-map-location-dot','Mapa']
-            ].map(([id,icon,label])=><button key={id} type="button" onClick={()=>setActiveView(id)} aria-current={activeView===id?'page':undefined}
-              className="flex items-center justify-center gap-2 px-3 py-3 rounded-xl border text-sm font-semibold transition-colors"
-              style={{borderColor:activeView===id?'var(--ac)':'var(--border)',background:activeView===id?'var(--ac-soft)':'var(--surface)',color:activeView===id?'var(--ac)':'var(--muted)'}}>
+              ['promos','fa-tags','Promociones'],
+              ['calendario','fa-calendar-days','Calendario'],
+              ['mapa','fa-map-location-dot','Mapa']
+            ].map(([id,icon,label])=><button key={id} type="button" onClick={()=>setActiveView(id)}
+              aria-current={activeView===id?'page':undefined}
+              className="section-nav-button flex items-center justify-center gap-2 text-sm font-semibold"
+              style={{background:activeView===id?'var(--ac-soft)':'transparent',color:activeView===id?'var(--ac)':'var(--muted)'}}>
               <i className={'fa-solid '+icon}></i><span>{label}</span>
             </button>)}
           </nav>
