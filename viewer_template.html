@@ -1279,6 +1279,9 @@
     function App() {
       const [activeView, setActiveView] = useState(() => { const v=new URLSearchParams(window.location.search).get("vista"); return ["calendario","mapa"].includes(v)?v:"promos"; });
       useEffect(() => { const url=new URL(window.location.href); if(activeView==="promos") url.searchParams.delete("vista"); else url.searchParams.set("vista",activeView); history.replaceState({}, "", url); }, [activeView]);
+      const [search, setSearch] = useState(() => new URLSearchParams(window.location.search).get("q") || "");
+      const [strictSearch, setStrictSearch] = useState(() => new URLSearchParams(window.location.search).get("estricta") === "1");
+      const [sortByRelevance, setSortByRelevance] = useState(() => new URLSearchParams(window.location.search).get("relevancia") !== "0");
       useEffect(() => {
         const url=new URL(window.location.href);
         if(search.trim()) url.searchParams.set("q",search.trim()); else url.searchParams.delete("q");
@@ -1286,9 +1289,6 @@
         if(sortByRelevance) url.searchParams.delete("relevancia"); else url.searchParams.set("relevancia","0");
         history.replaceState({}, "", url);
       }, [search,strictSearch,sortByRelevance]);
-      const [search, setSearch] = useState(() => new URLSearchParams(window.location.search).get("q") || "");
-      const [strictSearch, setStrictSearch] = useState(() => new URLSearchParams(window.location.search).get("estricta") === "1");
-      const [sortByRelevance, setSortByRelevance] = useState(() => new URLSearchParams(window.location.search).get("relevancia") !== "0");
       const [selBank, setSelBank] = useState("");
       const [selCat, setSelCat] = useState("");
       // Shoppings: listas de locales que junta el panel Web-scrapping
