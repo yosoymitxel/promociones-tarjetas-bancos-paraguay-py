@@ -925,7 +925,7 @@
     }
 
     // ─── Mapa de promociones: geocodificación explícita y exacta ───────
-    const MAP_CACHE_KEY = 'promopy-osm-cache-v1';
+    const MAP_CACHE_KEY = 'promopy-osm-cache-v2';
     const MAP_LAST_REQUEST_KEY = 'promopy-osm-last-request';
     const MAP_CACHE_TTL = 30 * 86400000;
 
@@ -933,7 +933,9 @@
       try {
         const value = JSON.parse(localStorage.getItem(MAP_CACHE_KEY)||'[]');
         if (!Array.isArray(value)) return [];
-        return value.filter(row=>row&&typeof row.key==='string'&&Number.isFinite(row.searchedAt)&&Date.now()-row.searchedAt<MAP_CACHE_TTL&&Array.isArray(row.items));
+        // Sólo persistimos resultados positivos: una respuesta vacía de Nominatim
+        // no debe bloquear nuevas búsquedas durante 30 días.
+        return value.filter(row=>row&&typeof row.key==='string'&&Number.isFinite(row.searchedAt)&&Date.now()-row.searchedAt<MAP_CACHE_TTL&&Array.isArray(row.items)&&row.items.length>0);
       } catch { return []; }
     }
 
@@ -1050,57 +1052,91 @@
 
       const relatedCount = visiblePlaces.reduce((count,place)=>count+place.promos.length,0);
 
-      const searchPlace = async event=>{
-        event.preventDefault();
-        if(!query.trim()){
-          setMessage('Escribí el nombre de un comercio que aparezca en las promociones.');
+      const runPlaceSearch = async rawQuery => {
+        if(busy) return;
+        const requested=String(rawQuery||'').trim();
+        const requestedKey=normalizePlaceName(requested);
+        if(requestedKey.length<2){
+          setMessage('Escribí al menos dos letras del nombre del comercio.');
           return;
         }
-        if(!exactMatches.length){
-          setMessage('Elegí uno de los nombres sugeridos para mantener la búsqueda exacta.');
+        // Resolver un nombre parcial y consultar el mapa en el primer envío.
+        const candidates=new Map();
+        for(const promo of promos){
+          const normalized=normalizePlaceName(promo.title);
+          if(!normalized||!(normalized===requestedKey||normalized.includes(requestedKey))) continue;
+          const item=candidates.get(normalized)||{title:promo.title,key:normalized,count:0};
+          item.count++;
+          candidates.set(normalized,item);
+        }
+        const resolved=[...candidates.values()].sort((a,b)=>
+          Number(b.key===requestedKey)-Number(a.key===requestedKey)||
+          Number(b.key.startsWith(requestedKey))-Number(a.key.startsWith(requestedKey))||
+          a.key.length-b.key.length||b.count-a.count
+        )[0];
+        if(!resolved){
+          setMessage('No encontré ese comercio entre las promociones visibles. Probá con el nombre que aparece en una tarjeta.');
           return;
         }
-        const cached = cache.find(item=>item.key===key&&Date.now()-item.searchedAt<MAP_CACHE_TTL);
+        const searchTitle=resolved.title;
+        const searchKey=resolved.key;
+        if(requestedKey===searchKey) setQuery(searchTitle);
+        const cached=cache.find(item=>item.key===searchKey&&Date.now()-item.searchedAt<MAP_CACHE_TTL);
         if(cached){
-          setMessage(cached.items.length?'Ubicaciones recuperadas de esta búsqueda guardada.':'La búsqueda anterior no encontró coincidencias exactas en Paraguay.');
-          setSelectedPlaceId(cached.items.length?mapPlaceId(cached.items[0]):'');
-          return;
-        }
-        const lastRequest = Number(localStorage.getItem(MAP_LAST_REQUEST_KEY)||0);
-        if(Date.now()-lastRequest<1100){
-          setMessage('Esperá un segundo antes de consultar nuevamente el servicio de mapas.');
+          setMessage('Ubicaciones recuperadas de esta búsqueda guardada.');
+          setSelectedPlaceId(mapPlaceId(cached.items[0]));
           return;
         }
         setBusy(true);
-        setMessage('Comprobando ubicaciones con nombre exacto en Paraguay…');
-        localStorage.setItem(MAP_LAST_REQUEST_KEY,String(Date.now()));
+        setSelectedPlaceId('');
+        setMessage('Buscando ubicaciones de «'+searchTitle+'» en Paraguay…');
         try{
-          const url='https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&namedetails=1&countrycodes=py&limit=20&q='+encodeURIComponent(query.trim()+', Paraguay');
+          // Respetar el intervalo de Nominatim sin cancelar la primera consulta.
+          const lastRequest=Number(localStorage.getItem(MAP_LAST_REQUEST_KEY)||0);
+          const wait=Math.max(0,1100-(Date.now()-lastRequest));
+          if(wait) await new Promise(resolve=>setTimeout(resolve,wait));
+          localStorage.setItem(MAP_LAST_REQUEST_KEY,String(Date.now()));
+          const url='https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&namedetails=1&countrycodes=py&limit=30&q='+encodeURIComponent(searchTitle+', Paraguay');
           const response=await fetch(url,{headers:{'Accept-Language':'es'}});
           if(!response.ok) throw new Error('OpenStreetMap respondió '+response.status);
           const results=await response.json();
-          const exact=results.filter(result=>{
-            const names=[result.name,result.namedetails&&result.namedetails.name,(result.display_name||'').split(',')[0]];
-            const exactName=names.some(name=>normalizePlaceName(name)===key);
+          const matches=results.filter(result=>{
+            const names=[
+              result.name,
+              result.namedetails&&result.namedetails.name,
+              ...(result.namedetails?Object.values(result.namedetails):[]),
+              (result.display_name||'').split(',')[0]
+            ].map(normalizePlaceName).filter(Boolean);
+            const namedMatch=names.some(name=>
+              name===searchKey||name.startsWith(searchKey+' ')||name.includes(searchKey)||
+              (name.length>=7&&searchKey.startsWith(name+' '))
+            );
             const country=String(result.address&&result.address.country_code||'').toLowerCase();
-            const categoryAllowed=['shop','amenity','leisure','tourism','office','healthcare','building'].includes(result.category);
-            return exactName&&country==='py'&&categoryAllowed&&Number.isFinite(Number(result.lat))&&Number.isFinite(Number(result.lon));
+            return namedMatch&&country==='py'&&Number.isFinite(Number(result.lat))&&Number.isFinite(Number(result.lon));
           });
           const unique=[],ids=new Set();
-          exact.forEach(result=>{
+          matches.forEach(result=>{
             const id=String(result.osm_type||'')+':'+String(result.osm_id||result.place_id);
             if(ids.has(id)) return;
             ids.add(id);
             unique.push({lat:Number(result.lat),lon:Number(result.lon),display_name:result.display_name||'',osm_type:result.osm_type||'',osm_id:result.osm_id||null});
           });
-          const next=[...cache.filter(item=>item.key!==key),{key,query:query.trim(),searchedAt:Date.now(),items:unique}].slice(-80);
+          // Una respuesta vacía no se almacena: puede ser una omisión temporal de OSM.
+          const next=[...cache.filter(item=>item.key!==searchKey),...(unique.length?[{key:searchKey,query:searchTitle,searchedAt:Date.now(),items:unique}]:[])].slice(-80);
           setCache(next);
           try{localStorage.setItem(MAP_CACHE_KEY,JSON.stringify(next));}catch{}
           setSelectedPlaceId(unique.length?mapPlaceId(unique[0]):'');
-          setMessage(unique.length?'Se encontraron '+unique.length+' ubicaciones con coincidencia exacta.':'No hubo coincidencias exactas verificables. No se colocaron marcadores.');
+          setMessage(unique.length
+            ?'Se encontraron '+unique.length+' ubicaciones para «'+searchTitle+'».'
+            :'OpenStreetMap no devolvió ubicaciones verificables para «'+searchTitle+'». Podés probar otra sugerencia o volver a intentarlo.');
         }catch(error){
           setMessage('No se pudo consultar OpenStreetMap: '+(error.message||'error de red')+'.');
         }finally{setBusy(false);}
+      };
+
+      const searchPlace = event => {
+        event.preventDefault();
+        runPlaceSearch(query);
       };
 
       const clearCache=()=>{
@@ -1133,7 +1169,7 @@
 
               {suggestions.length>0&&(
                 <div className="map-suggestions" aria-label="Comercios coincidentes">
-                  {suggestions.map(item=><button type="button" key={normalizePlaceName(item.title)} className="map-suggestion" onClick={()=>setQuery(item.title)}>
+                  {suggestions.map(item=><button type="button" key={normalizePlaceName(item.title)} className="map-suggestion" disabled={busy} onClick={()=>runPlaceSearch(item.title)}>
                     <span>{item.title}</span><small>{item.count} promos</small>
                   </button>)}
                 </div>
@@ -1144,7 +1180,7 @@
                 <div className="map-stat"><strong>{visiblePlaces.length}</strong><span>Ubicaciones en el mapa</span></div>
                 <div className="map-stat"><strong>{relatedCount}</strong><span>Promociones relacionadas</span></div>
               </div>
-              <p className="map-help">La ubicación es independiente de los filtros: buscá un comercio del conjunto actual. Se exige coincidencia exacta y el resultado se guarda durante 30 días.</p>
+              <p className="map-help">La ubicación es independiente de los filtros. Las sugerencias ejecutan la búsqueda al seleccionarlas; sólo se guardan ubicaciones verificadas durante 30 días.</p>
               <div className="map-links">
                 <a href={'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(query.trim()+', Paraguay')} target="_blank" rel="noopener noreferrer">Abrir búsqueda en Google Maps ↗</a>
                 <button type="button" onClick={clearCache}>Limpiar búsquedas guardadas</button>
@@ -1193,11 +1229,66 @@
       );
     }
 
+    // Búsqueda de promociones: misma normalización, modo estricto y puntuación
+    // de relevancia que Web-scrapping (product-filters.mjs).
+    const normalizePromoText = value => String(value || '')
+      .normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
+      .replace(/[^a-z0-9]+/g,' ').trim();
+    const promoTermRegex = term => new RegExp('(^| )'+term.replace(/[.*+?^$(){}|[\]\\]/g,'\\$&')+(/^\d+$/.test(term)?'(?![0-9])':''));
+    const parsePromoTerms = query => {
+      const all=[],none=[];
+      for(const raw of String(query||'').trim().split(/\s+/).filter(Boolean)){
+        const exclude=raw.startsWith('-')&&raw.length>1;
+        const options=raw.replace(/^-/,'').split(/[\\/,|]/).map(normalizePromoText).filter(Boolean);
+        if(options.length)(exclude?none:all).push(options.map(promoTermRegex));
+      }
+      return {all,none};
+    };
+    const strictPromoTerms = query => parsePromoTerms(normalizePromoText(query).split(' ').filter(word=>word.length>1).join(' '));
+    const matchesPromoTerms = (value,terms) => {
+      if(!terms||(!terms.all.length&&!terms.none.length)) return true;
+      const text=normalizePromoText(value);
+      return terms.all.every(group=>group.some(regex=>regex.test(text)))&&!terms.none.some(group=>group.some(regex=>regex.test(text)));
+    };
+    const searchRelevance = (name,query) => {
+      const words=normalizePromoText(query).split(' ').filter(word=>word.length>1);
+      if(!words.length) return 0;
+      const text=normalizePromoText(name),tokens=text.split(' ');
+      let score=0;
+      for(const word of words){
+        if(tokens.includes(word)) score+=3;
+        else if(tokens.some(token=>token.startsWith(word))) score+=2;
+        else if(text.includes(word)) score+=1;
+      }
+      score/=words.length*3;
+      const phrase=words.join(' ');
+      if(text.includes(phrase)) score+=.5;
+      if(text.startsWith(words[0])) score+=.1;
+      if(/\bpara\b/.test(text)&&!words.includes('para')) score-=.15;
+      return score-Math.min(tokens.length,30)/300;
+    };
+    const promoRelevance = (promo,query) => {
+      const context=[
+        promo.desc,promo.category,promo.validity,promo.group,
+        ...(Array.isArray(promo.affiliated_stores)?promo.affiliated_stores:[])
+      ].join(' ');
+      return searchRelevance(promo.title,query)*2+Math.max(0,searchRelevance(context,query))*.35;
+    };
+
     // ─── Main App ─────────────────────────────────────────────────────
     function App() {
       const [activeView, setActiveView] = useState(() => { const v=new URLSearchParams(window.location.search).get("vista"); return ["calendario","mapa"].includes(v)?v:"promos"; });
       useEffect(() => { const url=new URL(window.location.href); if(activeView==="promos") url.searchParams.delete("vista"); else url.searchParams.set("vista",activeView); history.replaceState({}, "", url); }, [activeView]);
+      useEffect(() => {
+        const url=new URL(window.location.href);
+        if(search.trim()) url.searchParams.set("q",search.trim()); else url.searchParams.delete("q");
+        if(strictSearch) url.searchParams.set("estricta","1"); else url.searchParams.delete("estricta");
+        if(sortByRelevance) url.searchParams.delete("relevancia"); else url.searchParams.set("relevancia","0");
+        history.replaceState({}, "", url);
+      }, [search,strictSearch,sortByRelevance]);
       const [search, setSearch] = useState(() => new URLSearchParams(window.location.search).get("q") || "");
+      const [strictSearch, setStrictSearch] = useState(() => new URLSearchParams(window.location.search).get("estricta") === "1");
+      const [sortByRelevance, setSortByRelevance] = useState(() => new URLSearchParams(window.location.search).get("relevancia") !== "0");
       const [selBank, setSelBank] = useState("");
       const [selCat, setSelCat] = useState("");
       // Shoppings: listas de locales que junta el panel Web-scrapping
@@ -1253,25 +1344,28 @@
 
       // Active-filter count for reset button
       const activeFilters = [selBank, selCat, selMall, selDiscount, selDay, selInst, selValidity].filter(Boolean).length
-        + (todayOnly ? 1 : 0) + (search ? 1 : 0);
+        + (todayOnly ? 1 : 0) + (search ? 1 : 0) + (strictSearch && search ? 1 : 0);
 
       const resetFilters = () => {
-        setSearch(""); setSelBank(""); setSelCat(""); setSelMall(""); setSelDiscount("");
+        setSearch(""); setStrictSearch(false); setSortByRelevance(true);
+        setSelBank(""); setSelCat(""); setSelMall(""); setSelDiscount("");
         setSelDay(""); setSelInst(""); setSelValidity(""); setTodayOnly(false);
       };
 
       const [shown, setShown] = useState(60);
       const filteredPromos = useMemo(() => {
-        const q = debouncedQ.trim().toLowerCase();
-        return PROMOS.filter(p => {
+        const q = normalizePromoText(debouncedQ);
+        const strictTerms = strictSearch ? strictPromoTerms(debouncedQ) : null;
+        const filtered = PROMOS.filter(p => {
 
-          // Text search
+          // Búsqueda normal: frase en los campos existentes. Estricta: todos los términos
+          // deben aparecer en el nombre del comercio, igual que el filtro de productos.
           if (q) {
             const hay = [
               p.title, p.desc, p.category, p.validity, p.group,
               ...(Array.isArray(p.affiliated_stores) ? p.affiliated_stores : [])
-            ].map(v => v == null ? "" : String(v).toLowerCase()).join(" ");
-            if (!hay.includes(q)) return false;
+            ].map(v => v == null ? "" : String(v)).join(" ");
+            if (strictSearch ? !matchesPromoTerms(p.title,strictTerms) : !normalizePromoText(hay).includes(q)) return false;
           }
 
           // Bank
@@ -1327,7 +1421,11 @@
 
           return true;
         });
-      }, [debouncedQ, selBank, selCat, selMall, malls, selDiscount, selDay, selInst, selValidity, todayOnly]);
+        if(!q||!sortByRelevance) return filtered;
+        return filtered.map((promo,index)=>({promo,index,score:promoRelevance(promo,debouncedQ)}))
+          .sort((a,b)=>b.score-a.score||(Number(b.promo.discount_percent)||0)-(Number(a.promo.discount_percent)||0)||a.index-b.index)
+          .map(item=>item.promo);
+      }, [debouncedQ, strictSearch, sortByRelevance, selBank, selCat, selMall, malls, selDiscount, selDay, selInst, selValidity, todayOnly]);
       useEffect(() => setShown(60), [filteredPromos]);
       // Conteo por shopping una sola vez (antes recorría todas las promos en cada render)
       const mallCounts = useMemo(() => Object.fromEntries(malls.map(m => [m.name, PROMOS.filter(p => mallOf(p).includes(m.name)).length])), [malls]);
@@ -1415,6 +1513,25 @@
                   {malls.map(m => { const c = mallCounts[m.name]; return c ? <option key={m.name} value={m.name}>{m.name} ({c})</option> : null; })}
                 </select>
               )}
+            </div>
+            <div className="flex flex-wrap items-center gap-2 border-t border-slate-800/40 pt-3">
+              <button type="button" disabled={!search.trim()} aria-pressed={strictSearch}
+                onClick={() => setStrictSearch(value => !value)}
+                className="inline-flex items-center gap-2 rounded-xl border px-3 py-2 text-xs font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-40"
+                style={{borderColor:strictSearch?'var(--ac)':'var(--border)',background:strictSearch?'var(--ac-soft)':'transparent',color:strictSearch?'var(--ac)':'var(--muted)'}}>
+                <i className="fa-solid fa-filter" aria-hidden="true"></i> Estricto
+                <span className="text-[10px] opacity-70">{strictSearch?'Activo':'Inactivo'}</span>
+              </button>
+              <button type="button" disabled={!search.trim()} aria-pressed={sortByRelevance}
+                onClick={() => setSortByRelevance(value => !value)}
+                className="inline-flex items-center gap-2 rounded-xl border px-3 py-2 text-xs font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-40"
+                style={{borderColor:sortByRelevance?'var(--ac)':'var(--border)',background:sortByRelevance?'var(--ac-soft)':'transparent',color:sortByRelevance?'var(--ac)':'var(--muted)'}}>
+                <i className="fa-solid fa-arrow-down-wide-short" aria-hidden="true"></i> Relevancia
+                <span className="text-[10px] opacity-70">{sortByRelevance?'Activa':'Desactivada'}</span>
+              </button>
+              <span className="text-[11px]" style={{color:'var(--muted)'}} aria-live="polite">
+                {strictSearch?'Todos los términos deben aparecer en el comercio.':'Búsqueda por frase.'} {sortByRelevance?'Los resultados más relacionados aparecen primero.':'Se conserva el orden original.'}
+              </span>
             </div>
             <button type="button" onClick={() => setMoreFilters(v => !v)} aria-expanded={moreFilters}
               className="md:hidden flex items-center justify-between text-sm font-semibold px-1 py-1" style={{ color: 'var(--text)' }}>
