@@ -15,6 +15,9 @@ PromoScraper PY es una herramienta inteligente que recopila, analiza y unifica l
 *   **🔍 Búsqueda y Filtrado Avanzado:** Filtra promociones por banco, categoría, nivel de descuento (% OFF), días de la semana, cuotas sin interés y rangos de vigencia.
 *   **📅 Extracción de Vigencia Automática:** Algoritmos de análisis de texto (Regex) extraen automáticamente las fechas de validez desde las descripciones de las promociones.
 *   **🌓 Modo Claro / Oscuro (Dark Mode):** Interfaz premium tipo *glassmorphism* que se adapta a tus preferencias, con un botón de cambio rápido.
+*   **📅 Calendario independiente:** vista mensual con promociones por fecha de vigencia y días de aplicación, filtrable por banco y categoría.
+*   **🗺️ Mapa de comercios:** OpenStreetMap con filtros por banco, categoría, descuento y vigencia. Las ubicaciones sólo se incorporan tras una búsqueda manual con coincidencia exacta del nombre del comercio y país Paraguay; los resultados se guardan localmente.
+
 *   **📱 Modal de Detalles:** Visualiza rápidamente la imagen de la promoción, sus bases, condiciones y fechas de disponibilidad sin salir de la página.
 *   **⚡ Generación Estática de Alto Rendimiento:** El frontend es un único archivo HTML (`index.html`) vitaminado con React y Tailwind CSS, ideal para hospedar de forma gratuita en GitHub Pages o cualquier servidor web.
 *   **🛠️ Arquitectura de Scraping por Capas:** Diseñado con estrategias de "Fallback" en cascada para asegurar la obtención de datos:
@@ -88,6 +91,12 @@ Al finalizar, el orquestador (`main.py`) generará:
 Abre `index.html` en tu navegador favorito para disfrutar del dashboard.
 
 ---
+
+### Calendario y mapa
+
+El calendario usa las fechas interpretables de vigencia y respeta los días de aplicación. Las promociones sin fecha identificable no se asignan a días arbitrarios.
+
+El mapa usa Leaflet y mosaicos estándar de OpenStreetMap. No se geocodifica automáticamente el catálogo completo: el usuario busca un nombre que exista exactamente como comercio en las promociones y sólo se muestran resultados identificados con ese mismo nombre dentro de Paraguay. La caché del navegador dura 30 días. Los mosaicos y las búsquedas están sujetos a las [condiciones de uso de OpenStreetMap](https://operations.osmfoundation.org/policies/tiles/) y [Nominatim](https://operations.osmfoundation.org/policies/nominatim/); la atribución se muestra dentro del mapa.
 
 ## 🏗️ Estructura del Proyecto
 
