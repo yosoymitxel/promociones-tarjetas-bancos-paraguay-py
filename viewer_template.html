@@ -930,7 +930,7 @@
     const MAP_CACHE_TTL = 30 * 86400000;
 
     const normalizeMallName = value => String(value||'')
-      .normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
+      .normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
     // Coordenadas verificadas de los centros comerciales que alimentan el directorio.
     // El marcador representa el shopping; el popup agrupa las promos de sus locales.
     const MALL_LOCATIONS = [
