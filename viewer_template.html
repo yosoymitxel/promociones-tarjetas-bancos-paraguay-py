@@ -155,8 +155,6 @@
     .section-eyebrow i { font-size:11px; }
     .calendar-section-header h2,.map-section-header h2 { font-family:var(--display); font-size:clamp(26px,3vw,36px); font-weight:800; line-height:1.05; letter-spacing:-.04em; }
     .calendar-section-header p,.map-section-header p { max-width:560px; margin-top:8px; color:var(--muted); font-size:13px; line-height:1.6; }
-    .calendar-filters { display:grid; grid-template-columns:repeat(2,minmax(160px,1fr)); gap:8px; width:min(430px,48%); }
-    .calendar-filter { width:100%; min-height:42px; padding:9px 12px; border:1px solid var(--border); border-radius:11px; background:var(--surface); color:var(--text); font-size:12px; }
     .calendar-layout { display:grid; grid-template-columns:minmax(0,1fr) 350px; align-items:start; gap:16px; }
     .calendar-main,.calendar-agenda { min-width:0; border:1px solid var(--border); border-radius:22px; background:var(--surface); }
     .calendar-main { padding:18px; }
@@ -210,11 +208,6 @@
     .map-suggestion:hover { border-color:var(--ac); }
     .map-suggestion small { color:var(--muted); font-size:10px; }
     .map-message { padding:10px 11px; border:1px solid var(--border); border-radius:10px; background:var(--s2); color:var(--muted); font-size:11px; line-height:1.55; }
-    .map-filter-head { display:flex; align-items:center; justify-content:space-between; gap:10px; padding-top:14px; border-top:1px solid var(--border); }
-    .map-filter-head .map-filter-title { margin:0; }
-    .map-filter-toggle { display:none; align-items:center; gap:6px; border:0; background:transparent; color:var(--ac); font-size:11px; font-weight:800; }
-    .map-filter-fields { display:grid; gap:8px; margin-top:10px; }
-    .map-filter-select { width:100%; min-height:41px; padding:9px 11px; border:1px solid var(--border); border-radius:10px; background:var(--input-bg); color:var(--text); font-size:11px; }
     .map-stats { display:grid; grid-template-columns:1fr 1fr; gap:8px; padding:12px; border:1px solid var(--border); border-radius:13px; background:var(--s2); }
     .map-stat { min-width:0; }
     .map-stat strong { display:block; font-family:var(--display); font-size:20px; font-weight:850; line-height:1; }
@@ -266,9 +259,6 @@
       .calendar-agenda-list { max-height:none; }
       .map-layout { grid-template-columns:1fr; }
       .map-controls { position:static; }
-      .map-filter-toggle { display:flex; }
-      .map-filter-fields { display:none; grid-template-columns:repeat(2,minmax(0,1fr)); }
-      .map-filter-fields.is-open { display:grid; }
       .map-search-row { grid-template-columns:minmax(0,1fr) auto; }
       .map-search-submit { width:48px; padding:0; }
       .map-search-submit span { display:none; }
@@ -281,8 +271,6 @@
       .calendar-section-header,.map-section-header { gap:14px; margin-bottom:15px; }
       .calendar-section-header h2,.map-section-header h2 { font-size:27px; }
       .calendar-section-header p,.map-section-header p { font-size:12px; }
-      .calendar-filters { grid-template-columns:1fr 1fr; gap:6px; }
-      .calendar-filter { min-width:0; min-height:42px; padding:8px; font-size:10px; }
       .calendar-main { padding:10px 8px 12px; border-radius:17px; }
       .calendar-month-bar { gap:8px; margin-bottom:9px; }
       .calendar-month-title strong { font-size:17px; }
@@ -305,8 +293,6 @@
       .map-search-row { grid-template-columns:minmax(0,1fr) 45px; gap:6px; }
       .map-search-input { min-height:44px; padding:9px; font-size:11px; }
       .map-search-submit { width:45px; min-height:44px; border-radius:10px; }
-      .map-filter-fields { gap:6px; }
-      .map-filter-select { min-height:40px; padding:8px; font-size:10px; }
       .map-stats { grid-template-columns:repeat(2,minmax(0,1fr)); padding:10px; }
       .map-stat strong { font-size:18px; }
       .map-visual { padding:5px; border-radius:17px; }
@@ -799,13 +785,10 @@
       today.setHours(0,0,0,0);
       const [month,setMonth] = useState(() => new Date(today.getFullYear(),today.getMonth(),1));
       const [selected,setSelected] = useState(() => new Date(today));
-      const [bank,setBank] = useState('');
-      const [category,setCategory] = useState('');
-
       const dated = useMemo(() => promos
         .map(p => ({promo:p,range:promoDateRange(p)}))
-        .filter(item => item.range && (!bank || item.promo.bankId===bank) && (!category || item.promo.category===category)),
-      [promos,bank,category]);
+        .filter(item => item.range),
+      [promos]);
 
       const offset = (month.getDay()+6)%7;
       const gridStart = new Date(month.getFullYear(),month.getMonth(),1-offset);
@@ -852,16 +835,7 @@
               <h2>Promociones por fecha</h2>
               <p>Consultá qué descuentos están vigentes cada día y abrí sus condiciones sin perder el contexto.</p>
             </div>
-            <div className="calendar-filters">
-              <select aria-label="Filtrar calendario por banco" className="calendar-filter" value={bank} onChange={e=>setBank(e.target.value)}>
-                <option value="">Todos los bancos</option>
-                {BANKS.map(b=><option key={b.id} value={b.id}>{b.name}</option>)}
-              </select>
-              <select aria-label="Filtrar calendario por categoría" className="calendar-filter" value={category} onChange={e=>setCategory(e.target.value)}>
-                <option value="">Todas las categorías</option>
-                {CATEGORIES.map(([c])=><option key={c} value={c}>{c}</option>)}
-              </select>
-            </div>
+
           </header>
 
           <div className="calendar-layout">
@@ -1049,14 +1023,9 @@
 
     function MapView({ promos,onOpen }) {
       const [query,setQuery] = useState('');
-      const [bank,setBank] = useState('');
-      const [category,setCategory] = useState('');
-      const [discount,setDiscount] = useState('');
-      const [validity,setValidity] = useState('active');
       const [cache,setCache] = useState(readMapCache);
       const [busy,setBusy] = useState(false);
       const [message,setMessage] = useState('');
-      const [filtersOpen,setFiltersOpen] = useState(false);
       const [selectedPlaceId,setSelectedPlaceId] = useState('');
 
       const key = normalizePlaceName(query);
@@ -1075,21 +1044,11 @@
       },[promos,key,exactMatches.length]);
 
       const visiblePlaces = useMemo(()=>cache.flatMap(entry=>{
-        const matches = promos.filter(p=>{
-          if(normalizePlaceName(p.title)!==entry.key) return false;
-          if(bank&&p.bankId!==bank) return false;
-          if(category&&p.category!==category) return false;
-          if(discount&&(!p.discount_percent||p.discount_percent<Number(discount))) return false;
-          const status = getValidityInfo(p.validity).status;
-          if(validity==='active'&&status==='expired') return false;
-          if(validity==='future'&&status!=='future') return false;
-          return true;
-        });
+        const matches = promos.filter(p=>normalizePlaceName(p.title)===entry.key);
         return matches.length?entry.items.map(item=>({...item,key:entry.key,query:entry.query,promos:matches})):[];
-      }),[cache,promos,bank,category,discount,validity]);
+      }),[cache,promos]);
 
       const relatedCount = visiblePlaces.reduce((count,place)=>count+place.promos.length,0);
-      const activeFilterCount = [bank,category,discount,validity!=='active'?'changed':''].filter(Boolean).length;
 
       const searchPlace = async event=>{
         event.preventDefault();
@@ -1150,15 +1109,13 @@
         try{localStorage.removeItem(MAP_CACHE_KEY);}catch{}
         setMessage('Se limpiaron las ubicaciones guardadas en este navegador.');
       };
-      const filterClass='map-filter-select';
-
       return (
         <section className="fade-up">
           <header className="map-section-header">
             <div>
               <div className="section-eyebrow"><i className="fa-solid fa-map-location-dot"></i> Comercios adheridos</div>
               <h2>Mapa de promociones</h2>
-              <p>Buscá un comercio del catálogo. Sólo se muestran puntos con nombre coincidente y ubicación identificada dentro de Paraguay.</p>
+              <p>{promos.length.toLocaleString('es-PY')} promociones coinciden con los filtros compartidos. Buscá un comercio de ese conjunto para ubicarlo en Paraguay.</p>
             </div>
           </header>
 
@@ -1183,35 +1140,11 @@
               )}
               {message&&<p className="map-message" role="status">{message}</p>}
 
-              <div>
-                <div className="map-filter-head">
-                  <span className="map-filter-title">Filtrar promociones</span>
-                  <button type="button" className="map-filter-toggle" onClick={()=>setFiltersOpen(v=>!v)} aria-expanded={filtersOpen}>
-                    {activeFilterCount?activeFilterCount+' activos':'Mostrar filtros'}
-                    <i className={'fa-solid fa-chevron-'+(filtersOpen?'up':'down')}></i>
-                  </button>
-                </div>
-                <div className={'map-filter-fields'+(filtersOpen?' is-open':'')}>
-                  <select aria-label="Filtrar mapa por banco" className={filterClass} value={bank} onChange={e=>setBank(e.target.value)}>
-                    <option value="">Todos los bancos</option>{BANKS.map(b=><option key={b.id} value={b.id}>{b.name}</option>)}
-                  </select>
-                  <select aria-label="Filtrar mapa por categoría" className={filterClass} value={category} onChange={e=>setCategory(e.target.value)}>
-                    <option value="">Todas las categorías</option>{CATEGORIES.map(([c])=><option key={c} value={c}>{c}</option>)}
-                  </select>
-                  <select aria-label="Filtrar mapa por descuento mínimo" className={filterClass} value={discount} onChange={e=>setDiscount(e.target.value)}>
-                    <option value="">Cualquier descuento</option><option value="10">10% o más</option><option value="20">20% o más</option><option value="30">30% o más</option><option value="50">50% o más</option>
-                  </select>
-                  <select aria-label="Filtrar mapa por vigencia" className={filterClass} value={validity} onChange={e=>setValidity(e.target.value)}>
-                    <option value="active">Excluir vencidas</option><option value="future">Sólo próximas</option><option value="all">Todas las vigencias</option>
-                  </select>
-                </div>
-              </div>
-
               <div className="map-stats">
                 <div className="map-stat"><strong>{visiblePlaces.length}</strong><span>Ubicaciones en el mapa</span></div>
                 <div className="map-stat"><strong>{relatedCount}</strong><span>Promociones relacionadas</span></div>
               </div>
-              <p className="map-help">La búsqueda se ejecuta sólo al pulsar Buscar. Se exige coincidencia exacta y el resultado se guarda durante 30 días para evitar consultas repetidas.</p>
+              <p className="map-help">La ubicación es independiente de los filtros: buscá un comercio del conjunto actual. Se exige coincidencia exacta y el resultado se guarda durante 30 días.</p>
               <div className="map-links">
                 <a href={'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(query.trim()+', Paraguay')} target="_blank" rel="noopener noreferrer">Abrir búsqueda en Google Maps ↗</a>
                 <button type="button" onClick={clearCache}>Limpiar búsquedas guardadas</button>
@@ -1458,8 +1391,6 @@
               <i className={'fa-solid '+icon}></i><span>{label}</span>
             </button>)}
           </nav>
-          {activeView === 'promos' && <>
-
           {/* FILTERS */}
           <section className="glass p-4 md:p-5 rounded-3xl mb-7 flex flex-col gap-3" data-more={moreFilters ? 1 : 0}>
             {/* Row 1 */}
@@ -1547,6 +1478,12 @@
             </div>
           </section>
 
+          <p className="mb-5 px-1 text-xs" style={{color:'var(--muted)'}} aria-live="polite">
+            {filteredPromos.length.toLocaleString('es-PY')} de {PROMOS.length.toLocaleString('es-PY')} promociones · los filtros se comparten entre Promociones, Calendario y Mapa
+          </p>
+
+          {activeView === 'promos' && <>
+
           {/* GRID */}
           <div>
             {filteredPromos.length === 0 && (
@@ -1560,9 +1497,6 @@
                   </button>
                 )}
               </div>
-            )}
-            {filteredPromos.length > 0 && activeFilters > 0 && (
-              <p className="text-sm mb-3" style={{ color: 'var(--muted)' }} aria-live="polite">{filteredPromos.length} resultados</p>
             )}
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
               {filteredPromos.slice(0, shown).map((p, i) => (
@@ -1579,8 +1513,8 @@
           </div>
 
           </>}
-          {activeView === "calendario" && <CalendarView promos={PROMOS} onOpen={setActivePromo} />}
-          {activeView === "mapa" && <MapView promos={PROMOS} onOpen={setActivePromo} />}
+          {activeView === "calendario" && <CalendarView promos={filteredPromos} onOpen={setActivePromo} />}
+          {activeView === "mapa" && <MapView promos={filteredPromos} onOpen={setActivePromo} />}
 
           {/* DETAIL MODAL */}
           {activePromo && (
