@@ -227,6 +227,7 @@
     .map-popup-promo { display:block; width:100%; margin:5px 0; padding:7px 8px; border:1px solid var(--border); border-radius:8px; color:var(--text); font-size:11px; text-align:left; }
     .map-popup-promo:hover { border-color:var(--ac); }
     .map-popup-link { display:inline-block; margin-top:8px; color:var(--ac); font-size:11px; font-weight:800; }
+    .map-popup-more { margin:7px 0; color:var(--muted); font-size:10px; line-height:1.45; }
     .map-empty { position:absolute; z-index:500; top:50%; left:50%; width:min(290px,calc(100% - 42px)); padding:15px 18px; border:1px solid var(--border); border-radius:14px; background:var(--surface); box-shadow:var(--shadow); color:var(--muted); text-align:center; pointer-events:none; transform:translate(-50%,-50%); }
     .map-empty i { display:block; margin-bottom:8px; color:var(--ac); font-size:18px; }
     .map-empty strong { display:block; color:var(--text); font-size:12px; }
@@ -1006,7 +1007,7 @@
           address.className='map-popup-address';
           address.textContent=place.display_name||'Ubicación verificada en OpenStreetMap';
           popup.appendChild(address);
-          place.promos.slice(0,8).forEach(p=>{
+          place.promos.slice(0,12).forEach(p=>{
             const button=document.createElement('button');
             button.type='button';
             button.className='map-popup-promo';
@@ -1014,6 +1015,12 @@
             button.addEventListener('click',()=>onOpen(p));
             popup.appendChild(button);
           });
+          if(place.promos.length>12){
+            const more=document.createElement('div');
+            more.className='map-popup-more';
+            more.textContent='Y '+(place.promos.length-12)+' promociones más. Aplicá más filtros para acotar la lista.';
+            popup.appendChild(more);
+          }
           const link=document.createElement('a');
           link.className='map-popup-link';
           link.href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(lat+','+lon);
@@ -1070,6 +1077,7 @@
           if(!matches.length) return [];
           return [{
             ...location,
+            display_name:location.address,
             key:normalizeMallName(mall.name),
             query:mall.name,
             name:mall.name,
