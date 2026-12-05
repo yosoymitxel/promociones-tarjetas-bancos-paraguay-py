@@ -929,6 +929,18 @@
     const MAP_LAST_REQUEST_KEY = 'promopy-osm-last-request';
     const MAP_CACHE_TTL = 30 * 86400000;
 
+    const normalizeMallName = value => String(value||'')
+      .normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
+    // Coordenadas verificadas de los centros comerciales que alimentan el directorio.
+    // El marcador representa el shopping; el popup agrupa las promos de sus locales.
+    const MALL_LOCATIONS = [
+      {name:'Pinedo Shopping',lat:-25.32298,lon:-57.51958,address:'Av. Mariscal López c/ Libertad, San Lorenzo, Paraguay'},
+      {name:'Multiplaza',lat:-25.316924,lon:-57.571368,address:'Av. Eusebio Ayala 4501, Asunción, Paraguay'},
+      {name:'Shopping del Sol',lat:-25.282591,lon:-57.566760,address:'Av. Aviadores del Chaco, Asunción, Paraguay'},
+      {name:'Paseo La Galería',lat:-25.284826,lon:-57.563378,address:'Av. Santa Teresa 1827, Asunción, Paraguay'},
+      {name:'Shopping Mariscal',lat:-25.294977,lon:-57.580408,address:'Quesada 5050, Asunción, Paraguay'}
+    ];
+
     function readMapCache() {
       try {
         const value = JSON.parse(localStorage.getItem(MAP_CACHE_KEY)||'[]');
@@ -986,7 +998,9 @@
           const popup=document.createElement('div');
           const title=document.createElement('strong');
           title.className='map-popup-title';
-          title.textContent=place.promos[0]?place.promos[0].title:place.query;
+          title.textContent=place.mallName
+            ?place.mallName+' · '+place.promos.length+' promociones'
+            :place.promos[0]?place.promos[0].title:place.query;
           popup.appendChild(title);
           const address=document.createElement('div');
           address.className='map-popup-address';
@@ -1023,7 +1037,7 @@
       return <div ref={node} className="promo-map" role="application" aria-label="Mapa de ubicaciones verificadas de promociones"></div>;
     }
 
-    function MapView({ promos,onOpen }) {
+    function MapView({ promos,malls,selectedMall,mallsReady,onOpen }) {
       const [query,setQuery] = useState('');
       const [cache,setCache] = useState(readMapCache);
       const [busy,setBusy] = useState(false);
@@ -1045,12 +1059,50 @@
         return [...found.values()].sort((a,b)=>b.count-a.count).slice(0,5);
       },[promos,key,exactMatches.length]);
 
-      const visiblePlaces = useMemo(()=>cache.flatMap(entry=>{
-        const matches = promos.filter(p=>normalizePlaceName(p.title)===entry.key);
-        return matches.length?entry.items.map(item=>({...item,key:entry.key,query:entry.query,promos:matches})):[];
+      const mallPlaces = useMemo(()=>{
+        const selected = selectedMall
+          ? malls.filter(mall=>normalizeMallName(mall.name)===normalizeMallName(selectedMall))
+          : malls;
+        return selected.flatMap(mall=>{
+          const location=MALL_LOCATIONS.find(item=>normalizeMallName(item.name)===normalizeMallName(mall.name));
+          if(!location) return [];
+          const matches=promos.filter(promo=>mall.set.has(normalizeMallName(promo.title)));
+          if(!matches.length) return [];
+          return [{
+            ...location,
+            key:normalizeMallName(mall.name),
+            query:mall.name,
+            name:mall.name,
+            mallName:mall.name,
+            osm_type:'mall',
+            osm_id:normalizeMallName(mall.name),
+            kind:'mall',
+            promos:matches
+          }];
+        });
+      },[promos,malls,selectedMall]);
+
+      const cachedStorePlaces = useMemo(()=>cache.flatMap(entry=>{
+        const matches=promos.filter(promo=>normalizePlaceName(promo.title)===entry.key);
+        return matches.length?entry.items.map(item=>({...item,key:entry.key,query:entry.query,promos:matches,kind:'store'})):[];
       }),[cache,promos]);
 
+      // Los filtros actualizan este conjunto automáticamente. No se requiere
+      // consultar Nominatim para cada promoción ni esperar geocodificaciones masivas.
+      const visiblePlaces = useMemo(()=>{
+        const places=[...mallPlaces,...(selectedMall?[]:cachedStorePlaces)];
+        const seen=new Set();
+        return places.filter(place=>{
+          const id=mapPlaceId(place);
+          if(seen.has(id)) return false;
+          seen.add(id);
+          return true;
+        });
+      },[mallPlaces,cachedStorePlaces,selectedMall]);
+
       const relatedCount = visiblePlaces.reduce((count,place)=>count+place.promos.length,0);
+      const mappedPromoCount = new Set(visiblePlaces.flatMap(place=>place.promos.map(promo=>promo.id))).size;
+      const unmappedPromoCount = Math.max(0,promos.length-mappedPromoCount);
 
       const runPlaceSearch = async rawQuery => {
         if(busy) return;
@@ -1151,7 +1203,7 @@
             <div>
               <div className="section-eyebrow"><i className="fa-solid fa-map-location-dot"></i> Comercios adheridos</div>
               <h2>Mapa de promociones</h2>
-              <p>{promos.length.toLocaleString('es-PY')} promociones coinciden con los filtros compartidos. Buscá un comercio de ese conjunto para ubicarlo en Paraguay.</p>
+              <p>{promos.length.toLocaleString('es-PY')} promociones coinciden con los filtros. El mapa se actualiza automáticamente y agrupa las promociones en los shoppings donde figuran sus comercios.</p>
             </div>
           </header>
 
@@ -1177,10 +1229,17 @@
               {message&&<p className="map-message" role="status">{message}</p>}
 
               <div className="map-stats">
-                <div className="map-stat"><strong>{visiblePlaces.length}</strong><span>Ubicaciones en el mapa</span></div>
-                <div className="map-stat"><strong>{relatedCount}</strong><span>Promociones relacionadas</span></div>
+                <div className="map-stat"><strong>{mallPlaces.length}</strong><span>Shoppings con promociones</span></div>
+                <div className="map-stat"><strong>{mappedPromoCount}</strong><span>Promociones ubicadas</span></div>
               </div>
-              <p className="map-help">La ubicación es independiente de los filtros. Las sugerencias ejecutan la búsqueda al seleccionarlas; sólo se guardan ubicaciones verificadas durante 30 días.</p>
+              <p className="map-help">
+                {mallsReady
+                  ? unmappedPromoCount
+                    ? mappedPromoCount+' de '+promos.length+' promociones están asociadas a los shoppings del directorio. Las restantes no tienen sucursal identificada.'
+                    : 'Todas las promociones visibles están asociadas a uno o más shoppings del directorio.'
+                  : 'Cargando el directorio de locales para actualizar el mapa…'}
+                {selectedMall?' Filtro activo: '+selectedMall+'.':' Cambiá cualquier filtro para recalcular los marcadores.'}
+              </p>
               <div className="map-links">
                 <a href={'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(query.trim()+', Paraguay')} target="_blank" rel="noopener noreferrer">Abrir búsqueda en Google Maps ↗</a>
                 <button type="button" onClick={clearCache}>Limpiar búsquedas guardadas</button>
@@ -1193,25 +1252,26 @@
                 {visiblePlaces.length===0&&(
                   <div className="map-empty">
                     <i className="fa-solid fa-location-dot"></i>
-                    <strong>Buscá un comercio para empezar</strong>
-                    <span>El mapa se completa sólo con ubicaciones verificadas; no se usan puntos aproximados.</span>
+                    <strong>{mallsReady?'No hay promociones ubicadas con estos filtros':'Cargando ubicaciones…'}</strong>
+                    <span>{mallsReady?'No se encontraron comercios del resultado dentro del directorio de shoppings. Probá otro filtro o buscá un comercio manualmente.':'Se está preparando el directorio de centros comerciales.'}</span>
                   </div>
                 )}
               </div>
               <div className="map-results">
-                <div className="map-results-heading"><span>Ubicaciones verificadas</span><span>{visiblePlaces.length} resultados</span></div>
+                <div className="map-results-heading"><span>Shoppings y comercios con promociones</span><span>{visiblePlaces.length} ubicaciones · {relatedCount} promos</span></div>
                 {visiblePlaces.length===0?(
-                  <div className="map-results-empty">Todavía no hay ubicaciones para mostrar. Buscá un nombre del catálogo para consultar OpenStreetMap.</div>
+                  <div className="map-results-empty">{mallsReady?'No hay locales del resultado asociados a los cinco shoppings del directorio.':'Cargando directorio de shoppings…'}</div>
                 ):(
                   <div className="map-results-grid">
                     {visiblePlaces.map(place=>{
                       const id=mapPlaceId(place);
-                      const address=(place.display_name||'Paraguay').split(',').slice(0,3).join(', ');
+                      const address=place.address||(place.display_name||'Paraguay').split(',').slice(0,3).join(', ');
+                      const label=place.mallName||place.promos[0]?.title||place.query;
                       return <button type="button" key={id} className={'map-result'+(selectedPlaceId===id?' selected':'')} onClick={()=>setSelectedPlaceId(id)}>
                         <span className="map-result-pin"><i className="fa-solid fa-location-dot"></i></span>
                         <span className="map-result-copy">
-                          <span className="map-result-address">{address}</span>
-                          <span className="map-result-meta">{place.promos.length} promociones · {place.promos[0]&&place.promos[0].title}</span>
+                          <span className="map-result-address">{label}</span>
+                          <span className="map-result-meta">{place.promos.length} promociones en esta ubicación · {address}</span>
                         </span>
                         <i className="fa-solid fa-chevron-right text-xs" style={{color:'var(--muted)'}}></i>
                       </button>;
@@ -1294,12 +1354,18 @@
       // Shoppings: listas de locales que junta el panel Web-scrapping
       const [selMall, setSelMall] = useState("");
       const [malls, setMalls] = useState([]);
+      const [mallsReady, setMallsReady] = useState(false);
       useEffect(() => {
-        const n = t => (t || '').toLowerCase().replace(/[^a-z0-9]/g, '');
-        fetch('https://yosoymitxel.github.io/Web-scrapping/data/shoppings.json').then(r => r.json())
-          .then(d => setMalls((d.items || []).map(m => ({ name: m.name, set: new Set(m.stores.map(n)) })))).catch(() => {});
+        fetch('https://yosoymitxel.github.io/Web-scrapping/data/shoppings.json')
+          .then(r => r.json())
+          .then(d => setMalls((d.items || []).map(m => ({ name: m.name, set: new Set(m.stores.map(normalizeMallName)) }))))
+          .catch(() => {})
+          .finally(() => setMallsReady(true));
       }, []);
-      const mallOf = p => { const k = (p.title || '').toLowerCase().replace(/[^a-z0-9]/g, ''); return malls.filter(m => m.set.has(k)).map(m => m.name); };
+      const mallOf = p => {
+        const key = normalizeMallName(p.title);
+        return malls.filter(mall => mall.set.has(key)).map(mall => mall.name);
+      };
       const [selDiscount, setSelDiscount] = useState("");
       const [selDay, setSelDay] = useState("");
       const [selInst, setSelInst] = useState("");
@@ -1631,7 +1697,7 @@
 
           </>}
           {activeView === "calendario" && <CalendarView promos={filteredPromos} onOpen={setActivePromo} />}
-          {activeView === "mapa" && <MapView promos={filteredPromos} onOpen={setActivePromo} />}
+          {activeView === "mapa" && <MapView promos={filteredPromos} malls={malls} selectedMall={selMall} mallsReady={mallsReady} onOpen={setActivePromo} />}
 
           {/* DETAIL MODAL */}
           {activePromo && (
