@@ -175,7 +175,7 @@
     .calendar-day-top { display:flex; align-items:center; justify-content:space-between; gap:3px; }
     .calendar-day-number { font-size:13px; font-weight:650; line-height:1; }
     .calendar-day-count { display:inline-flex; min-width:20px; height:20px; align-items:center; justify-content:center; padding:0 5px; border-radius:99px; background:var(--ac-soft); color:var(--ac); font-size:10px; font-weight:800; }
-    .calendar-day-dots { display:flex; min-height:7px; align-items:center; gap:4px; }
+    .calendar-day-dots { display:flex; min-height:14px; align-items:center; gap:4px; }
     .calendar-day-dot { width:6px; height:6px; flex:none; border-radius:50%; }
     .calendar-footnote { display:flex; align-items:center; gap:8px; margin-top:15px; color:var(--muted); font-size:11px; line-height:1.5; }
     .calendar-footnote i { color:var(--ac); }
@@ -353,13 +353,13 @@
       { id: 'personalpay', name: 'Personal Pay', short: 'PersonalPay', color: '#00b5e2', domain: 'personalpay.com.py', url: 'https://www.personalpay.com.py/beneficios' },
     ];
 
-    // Favicon real si existe (DuckDuckGo da 404 cuando no hay); si no, inicial sobre el color de marca.
+    // Favicon real si existe (gstatic da 404 cuando no hay); si no, inicial sobre el color de marca.
     function BankDot({ b, size = 16 }) {
       const [broken,setBroken] = useState(false);
       const color=(b&&b.color)||'#777';
       const box={ width:size, height:size, flex:'none', borderRadius:size/4 };
       if (!b || !b.domain || broken) return <span aria-hidden="true" style={{ ...box, display:'inline-grid', placeItems:'center', background:color, color:'#fff', fontSize:size*.6, fontWeight:800, lineHeight:1 }}>{(b&&b.short||'?')[0]}</span>;
-      return <img src={'https://icons.duckduckgo.com/ip3/'+b.domain+'.ico'} alt="" width={size} height={size} loading="lazy" onError={()=>setBroken(true)}
+      return <img src={'https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=64&url=https://www.'+b.domain} alt="" width={size} height={size} loading="lazy" onError={()=>setBroken(true)}
         onLoad={e=>{ if(e.currentTarget.naturalWidth<16) setBroken(true); }} style={{ ...box, background:'#fff' }}/>;
     }
 
@@ -869,7 +869,7 @@
                 {cells.map((date,index)=>{
                   const dayPromos = eventsFor(date);
                   const count = dayPromos.length;
-                  const colors = [...new Set(dayPromos.map(p=>(BANKS.find(b=>b.id===p.bankId)||{color:'#777'}).color))].slice(0,3);
+                  const dayBanks = [...new Set(dayPromos.map(p=>p.bankId))].map(id=>BANKS.find(b=>b.id===id)).filter(Boolean).slice(0,4);
                   const outside = date.getMonth()!==month.getMonth();
                   const isToday = sameDay(date,today);
                   const isSelected = sameDay(date,selected);
@@ -885,7 +885,7 @@
                         {count>0&&<span className="calendar-day-count">{count>99?'99+':count}</span>}
                       </span>
                       <span className="calendar-day-dots" aria-hidden="true">
-                        {colors.map((color,i)=><span key={i} className="calendar-day-dot" style={{background:color}}></span>)}
+                        {dayBanks.map(b=><BankDot key={b.id} b={b} size={14}/>)}
                       </span>
                     </button>
                   );
