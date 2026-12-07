@@ -2,19 +2,17 @@
   {
     "id": "basa-dab03cd7",
     "title": "Farmacenter",
-    "desc": "10% / 20% / 25% / 50% de reintegro\nTarjetas: 1. Participan de la promoción los clientes de Tarjetas de Crédito Afinidad Farmacenter, Mastercard Black y Visa Signature emitidas por Banco Basa que realicen sus compras los\nDías: Martes\nVigencia: y actualizada para",
+    "desc": null,
     "img": "https://www.bancontinental.com.py/uploads/small_farmacenter_01_43af23c7f0.jpeg",
     "href": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/noviembre%202026/Farmacenter.pdf",
     "bankId": "basa",
     "bankShort": "BASA",
     "bankColor": "#F59E0B",
     "category": "💊 Salud y belleza",
-    "validity": null,
-    "discount_percent": 10,
-    "days": [
-      "Martes"
-    ],
+    "discount_percent": null,
+    "days": [],
     "installments": null,
+    "validity": null,
     "expired": false
   },
   {
