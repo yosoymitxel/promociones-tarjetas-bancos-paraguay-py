@@ -353,11 +353,14 @@
       { id: 'personalpay', name: 'Personal Pay', short: 'PersonalPay', color: '#00b5e2', domain: 'personalpay.com.py', url: 'https://www.personalpay.com.py/beneficios' },
     ];
 
-    const bankLogo = b => b && b.domain ? 'https://www.google.com/s2/favicons?sz=64&domain='+b.domain : '';
-    function BankDot({ b }) {
+    // Favicon real si existe (DuckDuckGo da 404 cuando no hay); si no, inicial sobre el color de marca.
+    function BankDot({ b, size = 16 }) {
       const [broken,setBroken] = useState(false);
-      if (!b || !b.domain || broken) return <span className="dot" style={{ background: (b&&b.color)||'#777' }}></span>;
-      return <img src={bankLogo(b)} alt="" width="14" height="14" loading="lazy" onError={()=>setBroken(true)} style={{ borderRadius:4, boxShadow:'0 0 0 2px '+b.color, background:'#fff' }}/>;
+      const color=(b&&b.color)||'#777';
+      const box={ width:size, height:size, flex:'none', borderRadius:size/4 };
+      if (!b || !b.domain || broken) return <span aria-hidden="true" style={{ ...box, display:'inline-grid', placeItems:'center', background:color, color:'#fff', fontSize:size*.6, fontWeight:800, lineHeight:1 }}>{(b&&b.short||'?')[0]}</span>;
+      return <img src={'https://icons.duckduckgo.com/ip3/'+b.domain+'.ico'} alt="" width={size} height={size} loading="lazy" onError={()=>setBroken(true)}
+        onLoad={e=>{ if(e.currentTarget.naturalWidth<16) setBroken(true); }} style={{ ...box, background:'#fff' }}/>;
     }
 
     // Rubros presentes en los datos, de más a menos promos; "Otros" al final
@@ -915,7 +918,7 @@
                     const detail = [b.short,p.days&&p.days.length?(p.days.includes('Todos')?'Todos los días':p.days.join(' · ')):''].filter(Boolean).join(' · ');
                     return (
                       <button type="button" key={p.id} onClick={()=>onOpen(p)} className="calendar-agenda-item">
-                        <span className="calendar-agenda-bank" style={{color:b.color}}>{b.short}</span>
+                        <span className="calendar-agenda-bank"><BankDot b={b} size={22}/></span>
                         <span className="calendar-agenda-copy">
                           <span className="calendar-agenda-name">{p.title}</span>
                           <span className="calendar-agenda-meta">{detail} · {p.validity||'Ver condiciones'}</span>
@@ -994,7 +997,8 @@
     };
     const placeColor = place => (BANKS.find(b=>b.id===(place.promos[0]||{}).bankId)||{color:'#4f8a58'}).color;
 
-    function MapCanvas({ places,onOpen,selectedPlaceId,me }) {
+    function MapCanvas({ places,onOpen,selectedPlaceId,me,onPick }) {
+      const pickRef = useRef(onPick); pickRef.current = onPick;
       const node = useRef(null);
       const mapRef = useRef(null);
       const markersRef = useRef({});
@@ -1009,6 +1013,7 @@
           attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
         }).addTo(map);
         const markers = L.featureGroup().addTo(map);
+        map.on('click',e=>pickRef.current&&pickRef.current({lat:e.latlng.lat,lon:e.latlng.lng}));
         mapRef.current = map;
         layerRef.current = markers;
         const observer = typeof ResizeObserver!=='undefined'?new ResizeObserver(()=>map.invalidateSize()):null;
@@ -1173,12 +1178,11 @@
       useEffect(()=>{
         const mallLoc=selectedMall?MALL_LOCATIONS.find(item=>normalizeMallName(item.name)===normalizeMallName(selectedMall)):null;
         const suffix=mallLoc?'@'+normalizeMallName(mallLoc.name):'';
-        const mallStores=mallLoc?new Set():new Set(malls.flatMap(mall=>[...mall.set]));
-        const known=new Set(cache.map(item=>item.key));
+                const known=new Set(cache.map(item=>item.key));
         const counts=new Map();
         promos.forEach(promo=>{
           const k=normalizePlaceName(promo.title);
-          if(k.length<3||known.has(k+suffix)||mallStores.has(k)) return;
+          if(k.length<3||known.has(k+suffix)) return;
           const item=counts.get(k)||{key:k,title:promo.title,count:0};
           item.count++; counts.set(k,item);
         });
@@ -1275,7 +1279,7 @@
             <div>
               <div className="section-eyebrow"><i className="fa-solid fa-map-location-dot"></i> Comercios adheridos</div>
               <h2>¿Qué promos hay cerca?</h2>
-              <p>{promos.length.toLocaleString('es-PY')} promociones coinciden con los filtros. El mapa se actualiza automáticamente y agrupa las promociones en los shoppings donde figuran sus comercios.</p>
+              <p>{promos.length.toLocaleString('es-PY')} promociones con tus filtros. Usá tu ubicación o tocá el mapa para marcar dónde estás.</p>
             </div>
           </header>
 
@@ -1329,7 +1333,7 @@
 
             <div className="map-visual">
               <div style={{position:'relative'}}>
-                <MapCanvas places={visiblePlaces} onOpen={onOpen} selectedPlaceId={selectedPlaceId} me={me}/>
+                <MapCanvas places={visiblePlaces} onOpen={onOpen} selectedPlaceId={selectedPlaceId} me={me} onPick={pt=>{setMe(pt);setMessage('Ubicación marcada a mano. Tocá el mapa para moverla.');}}/>
                 {visiblePlaces.length===0&&(
                   <div className="map-empty">
                     <i className="fa-solid fa-location-dot"></i>
