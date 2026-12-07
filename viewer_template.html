@@ -345,13 +345,20 @@
     const GENERATED_TIME = "__TIMESTAMP__";
 
     const BANKS = [
-      { id: 'basa', name: 'Banco BASA', short: 'BASA', color: '#c99a3e', url: 'https://www.bancobasa.com.py/promociones-personas' },
-      { id: 'eclub', name: 'eClub', short: 'eClub', color: '#c46a8f', url: 'https://eclub.com.py/promociones/' },
-      { id: 'gnb', name: 'Banco GNB', short: 'GNB', color: '#4f9c7d', url: 'https://www.beneficiosbancognb.com.py/v2/beneficios/categorias' },
-      { id: 'itau', name: 'Itaú Paraguay', short: 'Itaú', color: '#cf7a45', url: 'https://www.itau.com.py/beneficios' },
-      { id: 'continental', name: 'Banco Continental', short: 'Continental', color: '#5b84c4', url: 'https://www.bancontinental.com.py/#/club-continental/comercios' },
-      { id: 'personalpay', name: 'Personal Pay', short: 'PersonalPay', color: '#8c76c2', url: 'https://www.personalpay.com.py/beneficios' },
+      { id: 'basa', name: 'Banco BASA', short: 'BASA', color: '#0a4a9c', domain: 'bancobasa.com.py', url: 'https://www.bancobasa.com.py/promociones-personas' },
+      { id: 'eclub', name: 'eClub', short: 'eClub', color: '#e4007c', domain: 'eclub.com.py', url: 'https://eclub.com.py/promociones/' },
+      { id: 'gnb', name: 'Banco GNB', short: 'GNB', color: '#00a651', domain: 'bancognb.com.py', url: 'https://www.beneficiosbancognb.com.py/v2/beneficios/categorias' },
+      { id: 'itau', name: 'Itaú Paraguay', short: 'Itaú', color: '#ec7000', domain: 'itau.com.py', url: 'https://www.itau.com.py/beneficios' },
+      { id: 'continental', name: 'Banco Continental', short: 'Continental', color: '#e30613', domain: 'bancontinental.com.py', url: 'https://www.bancontinental.com.py/#/club-continental/comercios' },
+      { id: 'personalpay', name: 'Personal Pay', short: 'PersonalPay', color: '#00b5e2', domain: 'personalpay.com.py', url: 'https://www.personalpay.com.py/beneficios' },
     ];
+
+    const bankLogo = b => b && b.domain ? 'https://www.google.com/s2/favicons?sz=64&domain='+b.domain : '';
+    function BankDot({ b }) {
+      const [broken,setBroken] = useState(false);
+      if (!b || !b.domain || broken) return <span className="dot" style={{ background: (b&&b.color)||'#777' }}></span>;
+      return <img src={bankLogo(b)} alt="" width="14" height="14" loading="lazy" onError={()=>setBroken(true)} style={{ borderRadius:4, boxShadow:'0 0 0 2px '+b.color, background:'#fff' }}/>;
+    }
 
     // Rubros presentes en los datos, de más a menos promos; "Otros" al final
     const CATEGORIES = (() => {
@@ -581,7 +588,7 @@
 
           <div className="p-4 flex-1 flex flex-col gap-3">
             <div className="flex items-center justify-between gap-2 text-xs" style={{ color: 'var(--muted)' }}>
-              <span className="flex items-center gap-1.5 font-semibold"><span className="dot" style={{ background: bank.color }}></span>{bank.short}</span>
+              <span className="flex items-center gap-1.5 font-semibold"><BankDot b={bank}/>{bank.short}</span>
               {isToday && <span className="flex items-center gap-1.5 font-semibold" style={{ color: 'var(--ac)' }}><span className="dot" style={{ background: 'var(--ac)' }}></span>Hoy</span>}
             </div>
 
@@ -646,7 +653,7 @@
             {/* Body */}
             <div className="p-6 overflow-y-auto flex-1">
               <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs font-semibold mb-3 pr-10 whitespace-nowrap" style={{ color: 'var(--muted)' }}>
-                <span className="flex items-center gap-1.5"><span className="dot" style={{ background: bank.color }}></span>{bank.name || bank.short}</span>
+                <span className="flex items-center gap-1.5"><BankDot b={bank}/>{bank.name || bank.short}</span>
                 {promo.category && <span>{promo.category.replace(/^\W+\s*/, '')}</span>}
                 {isToday && <span className="flex items-center gap-1.5" style={{ color: 'var(--ac)' }}><span className="dot" style={{ background: 'var(--ac)' }}></span>Disponible hoy</span>}
               </div>
@@ -737,7 +744,7 @@
                         <div key={s.id}
                           onClick={() => onOpen(s)}
                           className="flex items-center gap-3 p-2.5 bg-slate-900/60 rounded-xl border border-slate-800/40 cursor-pointer hover:border-slate-700 transition-all">
-                          <span className="text-xs font-semibold flex items-center gap-1.5 shrink-0" style={{ color: 'var(--muted)' }}><span className="dot" style={{ background: sb.color }}></span>{sb.short}</span>
+                          <span className="text-xs font-semibold flex items-center gap-1.5 shrink-0" style={{ color: 'var(--muted)' }}><BankDot b={sb}/>{sb.short}</span>
                           <span className="text-xs text-slate-300 flex-1 line-clamp-1">{s.title}</span>
                           {s.discount_percent > 0 && <span className="text-[10px] text-amber-400 font-bold">{s.discount_percent}%</span>}
                           <ValidityBadge info={svi} />
@@ -956,7 +963,36 @@
       return String(place.osm_type||'osm')+':'+String(place.osm_id||String(place.lat)+','+String(place.lon));
     }
 
-    function MapCanvas({ places,onOpen,selectedPlaceId }) {
+    async function geocodeStore(searchTitle,searchKey) {
+      const lastRequest=Number(localStorage.getItem(MAP_LAST_REQUEST_KEY)||0);
+      const wait=Math.max(0,1100-(Date.now()-lastRequest));
+      if(wait) await new Promise(resolve=>setTimeout(resolve,wait));
+      localStorage.setItem(MAP_LAST_REQUEST_KEY,String(Date.now()));
+      const url='https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&namedetails=1&countrycodes=py&limit=30&q='+encodeURIComponent(searchTitle+', Paraguay');
+      const response=await fetch(url,{headers:{'Accept-Language':'es'}});
+      if(!response.ok) throw new Error('OpenStreetMap respondió '+response.status);
+      const results=await response.json();
+      const unique=[],ids=new Set();
+      results.forEach(result=>{
+        const names=[result.name,...(result.namedetails?Object.values(result.namedetails):[]),(result.display_name||'').split(',')[0]].map(normalizePlaceName).filter(Boolean);
+        const named=names.some(name=>name===searchKey||name.includes(searchKey)||(name.length>=7&&searchKey.startsWith(name+' ')));
+        const country=String(result.address&&result.address.country_code||'').toLowerCase();
+        const id=String(result.osm_type||'')+':'+String(result.osm_id||result.place_id);
+        if(!named||country!=='py'||ids.has(id)||!Number.isFinite(Number(result.lat))) return;
+        ids.add(id);
+        unique.push({lat:Number(result.lat),lon:Number(result.lon),display_name:result.display_name||'',osm_type:result.osm_type||'',osm_id:result.osm_id||null});
+      });
+      return unique;
+    }
+
+    const distanceKm = (a,b) => {
+      const r=Math.PI/180, dLat=(b.lat-a.lat)*r, dLon=(b.lon-a.lon)*r;
+      const h=Math.sin(dLat/2)**2+Math.cos(a.lat*r)*Math.cos(b.lat*r)*Math.sin(dLon/2)**2;
+      return 12742*Math.asin(Math.sqrt(h));
+    };
+    const placeColor = place => (BANKS.find(b=>b.id===(place.promos[0]||{}).bankId)||{color:'#4f8a58'}).color;
+
+    function MapCanvas({ places,onOpen,selectedPlaceId,me }) {
       const node = useRef(null);
       const mapRef = useRef(null);
       const markersRef = useRef({});
@@ -992,7 +1028,7 @@
         places.forEach(place=>{
           const lat=Number(place.lat), lon=Number(place.lon);
           if(!Number.isFinite(lat)||!Number.isFinite(lon)) return;
-          const icon=L.divIcon({className:'promo-map-pin',html:'<span></span>',iconSize:[27,27],iconAnchor:[13,25]});
+          const icon=L.divIcon({className:'promo-map-pin',html:'<span style="background:'+(place.kind==='mall'?'#4f8a58':placeColor(place))+'"></span>',iconSize:[27,27],iconAnchor:[13,25]});
           const marker=L.marker([lat,lon],{icon}).addTo(group);
           markersRef.current[mapPlaceId(place)] = marker;
 
@@ -1030,9 +1066,11 @@
           popup.appendChild(link);
           marker.bindPopup(popup);
         });
-        if(group.getLayers().length) map.fitBounds(group.getBounds().pad(0.18),{maxZoom:15});
+        if(me) L.circleMarker([me.lat,me.lon],{radius:9,color:'#fff',weight:3,fillColor:'#2563eb',fillOpacity:1}).addTo(group).bindPopup('Estás acá');
+        if(me) map.setView([me.lat,me.lon],13);
+        else if(group.getLayers().length) map.fitBounds(group.getBounds().pad(0.18),{maxZoom:15});
         else map.setView([-25.2867,-57.647],6);
-      },[places,onOpen]);
+      },[places,onOpen,me]);
 
       useEffect(()=>{
         const marker=selectedPlaceId?markersRef.current[selectedPlaceId]:null;
@@ -1050,6 +1088,18 @@
       const [busy,setBusy] = useState(false);
       const [message,setMessage] = useState('');
       const [selectedPlaceId,setSelectedPlaceId] = useState('');
+      const [me,setMe] = useState(null);
+      const [autoBusy,setAutoBusy] = useState(false);
+
+      const locateMe = () => {
+        if(!navigator.geolocation){ setMessage('Tu navegador no permite ubicarte.'); return; }
+        setMessage('Buscando tu ubicación…');
+        navigator.geolocation.getCurrentPosition(
+          pos=>{ setMe({lat:pos.coords.latitude,lon:pos.coords.longitude}); setMessage('Ordenado por cercanía a vos.'); },
+          ()=>setMessage('No pude acceder a tu ubicación. Revisá el permiso del navegador.'),
+          {enableHighAccuracy:true,timeout:10000}
+        );
+      };
 
       const key = normalizePlaceName(query);
       const exactMatches = useMemo(()=>promos.filter(p=>normalizePlaceName(p.title)===key),[promos,key]);
@@ -1100,17 +1150,55 @@
       const visiblePlaces = useMemo(()=>{
         const places=[...mallPlaces,...(selectedMall?[]:cachedStorePlaces)];
         const seen=new Set();
-        return places.filter(place=>{
+        const unique=places.filter(place=>{
           const id=mapPlaceId(place);
           if(seen.has(id)) return false;
           seen.add(id);
           return true;
         });
-      },[mallPlaces,cachedStorePlaces,selectedMall]);
+        if(!me) return unique;
+        return unique.map(place=>({...place,km:distanceKm(me,{lat:Number(place.lat),lon:Number(place.lon)})}))
+          .sort((x,y)=>x.km-y.km).slice(0,40);
+      },[mallPlaces,cachedStorePlaces,selectedMall,me]);
 
       const relatedCount = visiblePlaces.reduce((count,place)=>count+place.promos.length,0);
       const mappedPromoCount = new Set(visiblePlaces.flatMap(place=>place.promos.map(promo=>promo.id))).size;
       const unmappedPromoCount = Math.max(0,promos.length-mappedPromoCount);
+
+      // Los filtros mandan: geolocaliza en segundo plano los comercios más
+      // frecuentes del resultado (máx. 15 por cambio, 1 req/s por Nominatim).
+      useEffect(()=>{
+        const mallStores=new Set(malls.flatMap(mall=>[...mall.set]));
+        const known=new Set(cache.map(item=>item.key));
+        const counts=new Map();
+        promos.forEach(promo=>{
+          const k=normalizePlaceName(promo.title);
+          if(k.length<3||known.has(k)||mallStores.has(k)) return;
+          const item=counts.get(k)||{key:k,title:promo.title,count:0};
+          item.count++; counts.set(k,item);
+        });
+        const queue=[...counts.values()].sort((a,b)=>b.count-a.count).slice(0,15);
+        if(!queue.length) return;
+        let cancelled=false;
+        (async()=>{
+          setAutoBusy(true);
+          for(const item of queue){
+            if(cancelled) break;
+            try{
+              const items=await geocodeStore(item.title,item.key);
+              if(cancelled||!items.length) continue;
+              setCache(prev=>{
+                const next=[...prev.filter(row=>row.key!==item.key),{key:item.key,query:item.title,searchedAt:Date.now(),items}].slice(-200);
+                try{localStorage.setItem(MAP_CACHE_KEY,JSON.stringify(next));}catch{}
+                return next;
+              });
+            }catch{ break; }
+          }
+          if(!cancelled) setAutoBusy(false);
+        })();
+        return ()=>{ cancelled=true; setAutoBusy(false); };
+      // eslint-disable-next-line
+      },[promos,malls]);
 
       const runPlaceSearch = async rawQuery => {
         if(busy) return;
@@ -1151,36 +1239,7 @@
         setSelectedPlaceId('');
         setMessage('Buscando ubicaciones de «'+searchTitle+'» en Paraguay…');
         try{
-          // Respetar el intervalo de Nominatim sin cancelar la primera consulta.
-          const lastRequest=Number(localStorage.getItem(MAP_LAST_REQUEST_KEY)||0);
-          const wait=Math.max(0,1100-(Date.now()-lastRequest));
-          if(wait) await new Promise(resolve=>setTimeout(resolve,wait));
-          localStorage.setItem(MAP_LAST_REQUEST_KEY,String(Date.now()));
-          const url='https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&namedetails=1&countrycodes=py&limit=30&q='+encodeURIComponent(searchTitle+', Paraguay');
-          const response=await fetch(url,{headers:{'Accept-Language':'es'}});
-          if(!response.ok) throw new Error('OpenStreetMap respondió '+response.status);
-          const results=await response.json();
-          const matches=results.filter(result=>{
-            const names=[
-              result.name,
-              result.namedetails&&result.namedetails.name,
-              ...(result.namedetails?Object.values(result.namedetails):[]),
-              (result.display_name||'').split(',')[0]
-            ].map(normalizePlaceName).filter(Boolean);
-            const namedMatch=names.some(name=>
-              name===searchKey||name.startsWith(searchKey+' ')||name.includes(searchKey)||
-              (name.length>=7&&searchKey.startsWith(name+' '))
-            );
-            const country=String(result.address&&result.address.country_code||'').toLowerCase();
-            return namedMatch&&country==='py'&&Number.isFinite(Number(result.lat))&&Number.isFinite(Number(result.lon));
-          });
-          const unique=[],ids=new Set();
-          matches.forEach(result=>{
-            const id=String(result.osm_type||'')+':'+String(result.osm_id||result.place_id);
-            if(ids.has(id)) return;
-            ids.add(id);
-            unique.push({lat:Number(result.lat),lon:Number(result.lon),display_name:result.display_name||'',osm_type:result.osm_type||'',osm_id:result.osm_id||null});
-          });
+          const unique=await geocodeStore(searchTitle,searchKey);
           // Una respuesta vacía no se almacena: puede ser una omisión temporal de OSM.
           const next=[...cache.filter(item=>item.key!==searchKey),...(unique.length?[{key:searchKey,query:searchTitle,searchedAt:Date.now(),items:unique}]:[])].slice(-80);
           setCache(next);
@@ -1210,7 +1269,7 @@
           <header className="map-section-header">
             <div>
               <div className="section-eyebrow"><i className="fa-solid fa-map-location-dot"></i> Comercios adheridos</div>
-              <h2>Mapa de promociones</h2>
+              <h2>¿Qué promos hay cerca?</h2>
               <p>{promos.length.toLocaleString('es-PY')} promociones coinciden con los filtros. El mapa se actualiza automáticamente y agrupa las promociones en los shoppings donde figuran sus comercios.</p>
             </div>
           </header>
@@ -1226,6 +1285,11 @@
                   </button>
                 </div>
               </form>
+
+              <button type="button" className="map-search-submit" style={{width:'100%',marginTop:10}} onClick={locateMe}>
+                <i className="fa-solid fa-location-crosshairs"></i><span>{me?'Actualizar mi ubicación':'¿Qué hay cerca de mí?'}</span>
+              </button>
+              {autoBusy&&<p className="map-message" role="status"><i className="fa-solid fa-spinner fa-spin"></i> Ubicando comercios del resultado…</p>}
 
               {suggestions.length>0&&(
                 <div className="map-suggestions" aria-label="Comercios coincidentes">
@@ -1256,7 +1320,7 @@
 
             <div className="map-visual">
               <div style={{position:'relative'}}>
-                <MapCanvas places={visiblePlaces} onOpen={onOpen} selectedPlaceId={selectedPlaceId}/>
+                <MapCanvas places={visiblePlaces} onOpen={onOpen} selectedPlaceId={selectedPlaceId} me={me}/>
                 {visiblePlaces.length===0&&(
                   <div className="map-empty">
                     <i className="fa-solid fa-location-dot"></i>
@@ -1279,7 +1343,7 @@
                         <span className="map-result-pin"><i className="fa-solid fa-location-dot"></i></span>
                         <span className="map-result-copy">
                           <span className="map-result-address">{label}</span>
-                          <span className="map-result-meta">{place.promos.length} promociones en esta ubicación · {address}</span>
+                          <span className="map-result-meta">{place.km!=null?(place.km<1?Math.round(place.km*1000)+' m':place.km.toFixed(1)+' km')+' · ':''}{place.promos.length} promociones · {address}</span>
                         </span>
                         <i className="fa-solid fa-chevron-right text-xs" style={{color:'var(--muted)'}}></i>
                       </button>;
@@ -1538,7 +1602,7 @@
                   <a key={b.id} href={b.url} target="_blank" rel="noreferrer"
                     className="text-xs flex items-center gap-1.5 px-2 py-1 rounded-lg hover:underline underline-offset-4"
                     style={{ color: 'var(--muted)' }}>
-                    <span className="dot" style={{ background: b.color }}></span>{b.short}
+                    <BankDot b={b}/>{b.short}
                   </a>
                 ))}
               </div>
