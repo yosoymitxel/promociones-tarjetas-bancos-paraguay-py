@@ -219,7 +219,8 @@
     .map-visual { position:relative; min-width:0; overflow:hidden; padding:8px; border:1px solid var(--border); border-radius:22px; background:var(--surface); }
     .promo-map { width:100%; height:min(68vh,720px); min-height:560px; overflow:hidden; border-radius:15px; background:var(--s2); }
     .promo-map-pin { border:0; background:transparent; }
-    .promo-map-pin span { display:block; width:27px; height:27px; border:3px solid #fff; border-radius:50% 50% 50% 0; background:#4f8a58; box-shadow:0 2px 8px #0006; transform:rotate(-45deg); }
+    .promo-map-pin span b { display:block; transform:rotate(45deg); color:#fff; font:800 10px/24px system-ui; text-align:center; }
+    .promo-map-pin span { display:block; width:30px; height:30px; border:3px solid #fff; border-radius:50% 50% 50% 0; background:#4f8a58; box-shadow:0 2px 8px #0006; transform:rotate(-45deg); }
     .leaflet-popup-content-wrapper,.leaflet-popup-tip { background:var(--surface); color:var(--text); }
     .leaflet-popup-content { min-width:190px; margin:12px 14px; }
     .map-popup-title { display:block; margin-bottom:4px; font-weight:850; }
@@ -939,438 +940,181 @@
     }
 
     // ─── Mapa de promociones: geocodificación explícita y exacta ───────
-    const MAP_CACHE_KEY = 'promopy-osm-cache-v2';
-    const MAP_LAST_REQUEST_KEY = 'promopy-osm-last-request';
-    const MAP_CACHE_TTL = 30 * 86400000;
-
+    // Ubicaciones precalculadas en CI por geocode.py (OpenStreetMap). El
+    // navegador no geocodifica: cada promo filtrada con local conocido es un pin.
+    const LOCATIONS = __LOCATIONS_JSON__;
+    const storeKey = title => String(title||'').split(/\s+[-–—|:]\s+|\s*\(/)[0]
+      .normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
     const normalizeMallName = value => String(value||'')
-      .normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
-    // Coordenadas verificadas de los centros comerciales que alimentan el directorio.
-    // El marcador representa el shopping; el popup agrupa las promos de sus locales.
+      .normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
     const MALL_LOCATIONS = [
-      {name:'Pinedo Shopping',lat:-25.32298,lon:-57.51958,address:'Av. Mariscal López c/ Libertad, San Lorenzo, Paraguay'},
-      {name:'Multiplaza',lat:-25.316924,lon:-57.571368,address:'Av. Eusebio Ayala 4501, Asunción, Paraguay'},
-      {name:'Shopping del Sol',lat:-25.282591,lon:-57.566760,address:'Av. Aviadores del Chaco, Asunción, Paraguay'},
-      {name:'Paseo La Galería',lat:-25.284826,lon:-57.563378,address:'Av. Santa Teresa 1827, Asunción, Paraguay'},
-      {name:'Shopping Mariscal',lat:-25.294977,lon:-57.580408,address:'Quesada 5050, Asunción, Paraguay'}
+      {name:'Pinedo Shopping',lat:-25.32298,lon:-57.51958,addr:'Av. Mariscal López c/ Libertad, San Lorenzo'},
+      {name:'Multiplaza',lat:-25.316924,lon:-57.571368,addr:'Av. Eusebio Ayala 4501, Asunción'},
+      {name:'Shopping del Sol',lat:-25.282591,lon:-57.566760,addr:'Av. Aviadores del Chaco, Asunción'},
+      {name:'Paseo La Galería',lat:-25.284826,lon:-57.563378,addr:'Av. Santa Teresa 1827, Asunción'},
+      {name:'Shopping Mariscal',lat:-25.294977,lon:-57.580408,addr:'Quesada 5050, Asunción'}
     ];
-
-    function readMapCache() {
-      try {
-        const value = JSON.parse(localStorage.getItem(MAP_CACHE_KEY)||'[]');
-        if (!Array.isArray(value)) return [];
-        // Sólo persistimos resultados positivos: una respuesta vacía de Nominatim
-        // no debe bloquear nuevas búsquedas durante 30 días.
-        return value.filter(row=>row&&typeof row.key==='string'&&Number.isFinite(row.searchedAt)&&Date.now()-row.searchedAt<MAP_CACHE_TTL&&Array.isArray(row.items)&&row.items.length>0);
-      } catch { return []; }
-    }
-
-    function mapPlaceId(place) {
-      return String(place.osm_type||'osm')+':'+String(place.osm_id||String(place.lat)+','+String(place.lon));
-    }
-
-    async function geocodeStore(searchTitle,searchKey,near) {
-      const lastRequest=Number(localStorage.getItem(MAP_LAST_REQUEST_KEY)||0);
-      const wait=Math.max(0,1100-(Date.now()-lastRequest));
-      if(wait) await new Promise(resolve=>setTimeout(resolve,wait));
-      localStorage.setItem(MAP_LAST_REQUEST_KEY,String(Date.now()));
-      const url='https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&namedetails=1&countrycodes=py&limit=30&q='+encodeURIComponent(searchTitle+(near?' '+near.name:'')+', Paraguay');
-      const response=await fetch(url,{headers:{'Accept-Language':'es'}});
-      if(!response.ok) throw new Error('OpenStreetMap respondió '+response.status);
-      const results=await response.json();
-      if(near&&!results.length) return [];
-      const unique=[],ids=new Set();
-      results.forEach(result=>{
-        const names=[result.name,...(result.namedetails?Object.values(result.namedetails):[]),(result.display_name||'').split(',')[0]].map(normalizePlaceName).filter(Boolean);
-        const named=names.some(name=>name===searchKey||name.includes(searchKey)||(name.length>=7&&searchKey.startsWith(name+' ')));
-        const country=String(result.address&&result.address.country_code||'').toLowerCase();
-        const id=String(result.osm_type||'')+':'+String(result.osm_id||result.place_id);
-        if(!named||country!=='py'||ids.has(id)||!Number.isFinite(Number(result.lat))) return;
-        if(near&&distanceKm(near,{lat:Number(result.lat),lon:Number(result.lon)})>0.6) return;
-        ids.add(id);
-        unique.push({lat:Number(result.lat),lon:Number(result.lon),display_name:result.display_name||'',osm_type:result.osm_type||'',osm_id:result.osm_id||null});
-      });
-      return unique;
-    }
-
     const distanceKm = (a,b) => {
       const r=Math.PI/180, dLat=(b.lat-a.lat)*r, dLon=(b.lon-a.lon)*r;
       const h=Math.sin(dLat/2)**2+Math.cos(a.lat*r)*Math.cos(b.lat*r)*Math.sin(dLon/2)**2;
       return 12742*Math.asin(Math.sqrt(h));
     };
-    const placeColor = place => (BANKS.find(b=>b.id===(place.promos[0]||{}).bankId)||{color:'#4f8a58'}).color;
+    const bestPromo = place => place.promos.reduce((a,b)=>(b.discount_percent||0)>(a.discount_percent||0)?b:a,place.promos[0]);
+    const fmtKm = km => km<1?Math.round(km*1000)+' m':km.toFixed(1)+' km';
+    const MAX_PINS = 400;
 
-    function MapCanvas({ places,onOpen,selectedPlaceId,me,onPick }) {
-      const pickRef = useRef(onPick); pickRef.current = onPick;
-      const node = useRef(null);
-      const mapRef = useRef(null);
-      const markersRef = useRef({});
-      const layerRef = useRef(null);
+    function MapCanvas({ places,onOpen,selectedId,onSelect,me,onPick }) {
+      const node=useRef(null), mapRef=useRef(null), pinsRef=useRef(null), meRef=useRef(null), markers=useRef({});
+      const cb=useRef({}); cb.current={onOpen,onSelect,onPick};
 
       useEffect(()=>{
         if(!node.current||!window.L) return;
-        const L = window.L;
-        const map = L.map(node.current,{scrollWheelZoom:true}).setView([-25.2867,-57.647],6);
-        L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
-          maxZoom:19,
-          attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-        }).addTo(map);
-        const markers = L.featureGroup().addTo(map);
-        map.on('click',e=>pickRef.current&&pickRef.current({lat:e.latlng.lat,lon:e.latlng.lng}));
-        mapRef.current = map;
-        layerRef.current = markers;
-        const observer = typeof ResizeObserver!=='undefined'?new ResizeObserver(()=>map.invalidateSize()):null;
-        if(observer) observer.observe(node.current);
-        return ()=>{
-          if(observer) observer.disconnect();
-          map.remove();
-          mapRef.current = null;
-          layerRef.current = null;
-          markersRef.current = {};
-        };
+        const L=window.L;
+        const map=L.map(node.current,{scrollWheelZoom:true}).setView([-25.30,-57.58],11);
+        L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; OpenStreetMap'}).addTo(map);
+        pinsRef.current=L.featureGroup().addTo(map);
+        meRef.current=L.layerGroup().addTo(map);
+        map.on('click',e=>cb.current.onPick({lat:e.latlng.lat,lon:e.latlng.lng}));
+        mapRef.current=map;
+        const ro=typeof ResizeObserver!=='undefined'?new ResizeObserver(()=>map.invalidateSize()):null;
+        if(ro) ro.observe(node.current);
+        return ()=>{ if(ro) ro.disconnect(); map.remove(); mapRef.current=null; };
       },[]);
 
       useEffect(()=>{
-        const map = mapRef.current, group = layerRef.current, L = window.L;
-        if(!map||!group||!L) return;
-        group.clearLayers();
-        markersRef.current = {};
+        const map=mapRef.current, group=pinsRef.current, L=window.L;
+        if(!map) return;
+        group.clearLayers(); markers.current={};
         places.forEach(place=>{
-          const lat=Number(place.lat), lon=Number(place.lon);
-          if(!Number.isFinite(lat)||!Number.isFinite(lon)) return;
-          const icon=L.divIcon({className:'promo-map-pin',html:'<span style="background:'+(place.kind==='mall'?'#4f8a58':placeColor(place))+'"></span>',iconSize:[27,27],iconAnchor:[13,25]});
-          const marker=L.marker([lat,lon],{icon}).addTo(group);
-          markersRef.current[mapPlaceId(place)] = marker;
-
-          const popup=document.createElement('div');
-          const title=document.createElement('strong');
-          title.className='map-popup-title';
-          title.textContent=place.mallName
-            ?place.mallName+' · '+place.promos.length+' promociones'
-            :place.promos[0]?place.promos[0].title:place.query;
-          popup.appendChild(title);
-          const address=document.createElement('div');
-          address.className='map-popup-address';
-          address.textContent=place.display_name||'Ubicación verificada en OpenStreetMap';
-          popup.appendChild(address);
-          place.promos.slice(0,12).forEach(p=>{
-            const button=document.createElement('button');
-            button.type='button';
-            button.className='map-popup-promo';
-            button.textContent=(p.bankShort||p.bankId||'Promo')+(p.discount_percent>0?' · '+p.discount_percent+'%':'')+' — '+p.title;
-            button.addEventListener('click',()=>onOpen(p));
-            popup.appendChild(button);
+          const top=bestPromo(place), bank=BANKS.find(b=>b.id===top.bankId)||{color:'#4f8a58'};
+          const label=top.discount_percent>0?top.discount_percent+'%':place.promos.length;
+          const icon=L.divIcon({className:'promo-map-pin',html:'<span style="background:'+(place.mall?'#33302b':bank.color)+'"><b>'+label+'</b></span>',iconSize:[30,30],iconAnchor:[15,28],popupAnchor:[0,-26]});
+          const marker=L.marker([place.lat,place.lon],{icon}).addTo(group);
+          marker.on('click',()=>cb.current.onSelect(place.id));
+          markers.current[place.id]=marker;
+          const box=document.createElement('div');
+          const title=document.createElement('strong'); title.className='map-popup-title'; title.textContent=place.name; box.appendChild(title);
+          const addr=document.createElement('div'); addr.className='map-popup-address'; addr.textContent=(place.km!=null?fmtKm(place.km)+' · ':'')+(place.addr||''); box.appendChild(addr);
+          place.promos.slice(0,8).forEach(p=>{
+            const b=document.createElement('button'); b.type='button'; b.className='map-popup-promo';
+            b.textContent=(p.bankShort||p.bankId)+(p.discount_percent>0?' · '+p.discount_percent+'%':'')+' — '+p.title;
+            b.addEventListener('click',()=>cb.current.onOpen(p)); box.appendChild(b);
           });
-          if(place.promos.length>12){
-            const more=document.createElement('div');
-            more.className='map-popup-more';
-            more.textContent='Y '+(place.promos.length-12)+' promociones más. Aplicá más filtros para acotar la lista.';
-            popup.appendChild(more);
-          }
-          const link=document.createElement('a');
-          link.className='map-popup-link';
-          link.href='https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(lat+','+lon);
-          link.target='_blank';
-          link.rel='noopener noreferrer';
-          link.textContent='Cómo llegar ↗';
-          popup.appendChild(link);
-          marker.bindPopup(popup);
+          if(place.promos.length>8){ const m=document.createElement('div'); m.className='map-popup-more'; m.textContent='+'+(place.promos.length-8)+' promociones más'; box.appendChild(m); }
+          const a=document.createElement('a'); a.className='map-popup-link'; a.target='_blank'; a.rel='noopener noreferrer';
+          a.href='https://www.google.com/maps/dir/?api=1'+(me?'&origin='+me.lat+','+me.lon:'')+'&destination='+place.lat+','+place.lon;
+          a.textContent='Cómo llegar ↗'; box.appendChild(a);
+          marker.bindPopup(box);
         });
-        if(me) L.circleMarker([me.lat,me.lon],{radius:9,color:'#fff',weight:3,fillColor:'#2563eb',fillOpacity:1}).addTo(group).bindPopup('Estás acá');
-        if(me) map.setView([me.lat,me.lon],13);
-        else if(group.getLayers().length) map.fitBounds(group.getBounds().pad(0.18),{maxZoom:15});
-        else map.setView([-25.2867,-57.647],6);
-      },[places,onOpen,me]);
+        const pts=places.slice(0,me?12:places.length).map(p=>[p.lat,p.lon]);
+        if(me) pts.push([me.lat,me.lon]);
+        if(pts.length) map.fitBounds(L.latLngBounds(pts).pad(0.15),{maxZoom:15});
+      },[places,me]);
 
       useEffect(()=>{
-        const marker=selectedPlaceId?markersRef.current[selectedPlaceId]:null;
-        if(!marker||!mapRef.current) return;
-        mapRef.current.setView(marker.getLatLng(),Math.max(mapRef.current.getZoom(),14),{animate:true});
-        marker.openPopup();
-      },[selectedPlaceId,places]);
+        const layer=meRef.current, L=window.L;
+        if(!layer) return;
+        layer.clearLayers();
+        if(me) L.circleMarker([me.lat,me.lon],{radius:9,color:'#fff',weight:3,fillColor:'#2563eb',fillOpacity:1}).addTo(layer).bindTooltip('Vos');
+      },[me]);
 
-      return <div ref={node} className="promo-map" role="application" aria-label="Mapa de ubicaciones verificadas de promociones"></div>;
+      useEffect(()=>{
+        const marker=markers.current[selectedId];
+        if(!marker||!mapRef.current) return;
+        mapRef.current.setView(marker.getLatLng(),Math.max(mapRef.current.getZoom(),15),{animate:true});
+        marker.openPopup();
+      },[selectedId]);
+
+      return <div ref={node} className="promo-map" role="application" aria-label="Mapa de locales con promociones. Tocá para marcar tu ubicación."></div>;
     }
 
     function MapView({ promos,malls,selectedMall,mallsReady,onOpen }) {
-      const [query,setQuery] = useState('');
-      const [cache,setCache] = useState(readMapCache);
-      const [busy,setBusy] = useState(false);
-      const [message,setMessage] = useState('');
-      const [selectedPlaceId,setSelectedPlaceId] = useState('');
-      const [me,setMe] = useState(null);
-      const [autoBusy,setAutoBusy] = useState(false);
+      const [me,setMe]=useState(null);
+      const [message,setMessage]=useState('');
+      const [selectedId,setSelectedId]=useState('');
 
-      const locateMe = () => {
-        if(!navigator.geolocation){ setMessage('Tu navegador no permite ubicarte.'); return; }
+      const locateMe=()=>{
+        if(!navigator.geolocation){ setMessage('Tu navegador no permite ubicarte. Tocá el mapa para marcar dónde estás.'); return; }
         setMessage('Buscando tu ubicación…');
         navigator.geolocation.getCurrentPosition(
-          pos=>{ setMe({lat:pos.coords.latitude,lon:pos.coords.longitude}); setMessage('Ordenado por cercanía a vos.'); },
-          ()=>setMessage('No pude acceder a tu ubicación. Revisá el permiso del navegador.'),
+          pos=>{ setMe({lat:pos.coords.latitude,lon:pos.coords.longitude}); setMessage(''); },
+          ()=>setMessage('Sin permiso de ubicación. Tocá el mapa para marcar dónde estás.'),
           {enableHighAccuracy:true,timeout:10000}
         );
       };
 
-      const key = normalizePlaceName(query);
-      const exactMatches = useMemo(()=>promos.filter(p=>normalizePlaceName(p.title)===key),[promos,key]);
-      const suggestions = useMemo(()=>{
-        if(key.length<2||exactMatches.length) return [];
-        const found = new Map();
-        for(const p of promos){
-          const normalized = normalizePlaceName(p.title);
-          if(!normalized||!normalized.includes(key)) continue;
-          const item = found.get(normalized)||{title:p.title,count:0};
-          item.count++;
-          found.set(normalized,item);
-        }
-        return [...found.values()].sort((a,b)=>b.count-a.count).slice(0,5);
-      },[promos,key,exactMatches.length]);
-
-      const mallPlaces = useMemo(()=>{
-        const selected = selectedMall
-          ? malls.filter(mall=>normalizeMallName(mall.name)===normalizeMallName(selectedMall))
-          : malls;
-        return selected.flatMap(mall=>{
-          const location=MALL_LOCATIONS.find(item=>normalizeMallName(item.name)===normalizeMallName(mall.name));
-          if(!location) return [];
-          const matches=promos.filter(promo=>mall.set.has(normalizeMallName(promo.title)));
-          if(!matches.length) return [];
-          return [{
-            ...location,
-            display_name:location.address,
-            key:normalizeMallName(mall.name),
-            query:mall.name,
-            name:mall.name,
-            mallName:mall.name,
-            osm_type:'mall',
-            osm_id:normalizeMallName(mall.name),
-            kind:'mall',
-            promos:matches
-          }];
-        });
-      },[promos,malls,selectedMall]);
-
-      const cachedStorePlaces = useMemo(()=>cache.flatMap(entry=>{
-        const matches=promos.filter(promo=>normalizePlaceName(promo.title)===(entry.store||entry.key));
-        return matches.length?entry.items.map(item=>({...item,mall:entry.mall||'',key:entry.key,query:entry.query,promos:matches,kind:'store'})):[];
-      }),[cache,promos]);
-
-      // Los filtros actualizan este conjunto automáticamente. No se requiere
-      // consultar Nominatim para cada promoción ni esperar geocodificaciones masivas.
-      const visiblePlaces = useMemo(()=>{
-        const mallKey=normalizeMallName(selectedMall);
-        const places=[...mallPlaces,...cachedStorePlaces.filter(place=>selectedMall?normalizeMallName(place.mall)===mallKey:!place.mall)];
-        const seen=new Set();
-        const unique=places.filter(place=>{
-          const id=mapPlaceId(place);
-          if(seen.has(id)) return false;
-          seen.add(id);
-          return true;
-        });
-        if(!me) return unique;
-        return unique.map(place=>({...place,km:distanceKm(me,{lat:Number(place.lat),lon:Number(place.lon)})}))
-          .sort((x,y)=>x.km-y.km).slice(0,40);
-      },[mallPlaces,cachedStorePlaces,selectedMall,me]);
-
-      const relatedCount = visiblePlaces.reduce((count,place)=>count+place.promos.length,0);
-      const mappedPromoCount = new Set(visiblePlaces.flatMap(place=>place.promos.map(promo=>promo.id))).size;
-      const unmappedPromoCount = Math.max(0,promos.length-mappedPromoCount);
-
-      // Los filtros mandan: geolocaliza en segundo plano los comercios más
-      // frecuentes del resultado (máx. 15 por cambio, 1 req/s por Nominatim).
-      useEffect(()=>{
-        const mallLoc=selectedMall?MALL_LOCATIONS.find(item=>normalizeMallName(item.name)===normalizeMallName(selectedMall)):null;
-        const suffix=mallLoc?'@'+normalizeMallName(mallLoc.name):'';
-                const known=new Set(cache.map(item=>item.key));
-        const counts=new Map();
+      // Un pin por local. Con shopping elegido: el shopping + los locales OSM dentro de él.
+      const {places,located} = useMemo(()=>{
+        const mallLoc=selectedMall?MALL_LOCATIONS.find(m=>normalizeMallName(m.name)===normalizeMallName(selectedMall)):null;
+        const byId=new Map(), found=new Set();
+        const add=(id,base,promo)=>{
+          const place=byId.get(id)||{...base,id,promos:[]};
+          if(!place.promos.includes(promo)) place.promos.push(promo);
+          byId.set(id,place); found.add(promo.id);
+        };
         promos.forEach(promo=>{
-          const k=normalizePlaceName(promo.title);
-          if(k.length<3||known.has(k+suffix)) return;
-          const item=counts.get(k)||{key:k,title:promo.title,count:0};
-          item.count++; counts.set(k,item);
+          const loc=LOCATIONS[storeKey(promo.title)];
+          (loc?loc.items:[]).forEach(it=>{
+            if(mallLoc&&distanceKm(mallLoc,it)>0.6) return;
+            add(it.lat+','+it.lon,{lat:it.lat,lon:it.lon,name:it.name||loc.q,addr:it.addr},promo);
+          });
+          const k=normalizeMallName(promo.title);
+          malls.forEach(mall=>{
+            if(!mall.set.has(k)) return;
+            const m=MALL_LOCATIONS.find(x=>normalizeMallName(x.name)===normalizeMallName(mall.name));
+            if(m&&(!mallLoc||m===mallLoc)) add('mall:'+m.name,{lat:m.lat,lon:m.lon,name:m.name,addr:m.addr,mall:true},promo);
+          });
         });
-        const queue=[...counts.values()].sort((a,b)=>b.count-a.count).slice(0,15);
-        if(!queue.length) return;
-        let cancelled=false;
-        (async()=>{
-          setAutoBusy(true);
-          for(const item of queue){
-            if(cancelled) break;
-            try{
-              const items=await geocodeStore(item.title,item.key,mallLoc);
-              if(cancelled||!items.length) continue;
-              setCache(prev=>{
-                const next=[...prev.filter(row=>row.key!==item.key+suffix),{key:item.key+suffix,store:item.key,mall:mallLoc?mallLoc.name:'',query:item.title,searchedAt:Date.now(),items}].slice(-300);
-                try{localStorage.setItem(MAP_CACHE_KEY,JSON.stringify(next));}catch{}
-                return next;
-              });
-            }catch{ break; }
-          }
-          if(!cancelled) setAutoBusy(false);
-        })();
-        return ()=>{ cancelled=true; setAutoBusy(false); };
-      // eslint-disable-next-line
-      },[promos,malls,selectedMall]);
+        let list=[...byId.values()];
+        if(me) list=list.map(p=>({...p,km:distanceKm(me,p)})).sort((a,b)=>a.km-b.km);
+        else list.sort((a,b)=>b.promos.length-a.promos.length);
+        return {places:list.slice(0,MAX_PINS),located:found.size};
+      },[promos,malls,selectedMall,me]);
 
-      const runPlaceSearch = async rawQuery => {
-        if(busy) return;
-        const requested=String(rawQuery||'').trim();
-        const requestedKey=normalizePlaceName(requested);
-        if(requestedKey.length<2){
-          setMessage('Escribí al menos dos letras del nombre del comercio.');
-          return;
-        }
-        // Resolver un nombre parcial y consultar el mapa en el primer envío.
-        const candidates=new Map();
-        for(const promo of promos){
-          const normalized=normalizePlaceName(promo.title);
-          if(!normalized||!(normalized===requestedKey||normalized.includes(requestedKey))) continue;
-          const item=candidates.get(normalized)||{title:promo.title,key:normalized,count:0};
-          item.count++;
-          candidates.set(normalized,item);
-        }
-        const resolved=[...candidates.values()].sort((a,b)=>
-          Number(b.key===requestedKey)-Number(a.key===requestedKey)||
-          Number(b.key.startsWith(requestedKey))-Number(a.key.startsWith(requestedKey))||
-          a.key.length-b.key.length||b.count-a.count
-        )[0];
-        if(!resolved){
-          setMessage('No encontré ese comercio entre las promociones visibles. Probá con el nombre que aparece en una tarjeta.');
-          return;
-        }
-        const searchTitle=resolved.title;
-        const searchKey=resolved.key;
-        if(requestedKey===searchKey) setQuery(searchTitle);
-        const cached=cache.find(item=>item.key===searchKey&&Date.now()-item.searchedAt<MAP_CACHE_TTL);
-        if(cached){
-          setMessage('Ubicaciones recuperadas de esta búsqueda guardada.');
-          setSelectedPlaceId(mapPlaceId(cached.items[0]));
-          return;
-        }
-        setBusy(true);
-        setSelectedPlaceId('');
-        setMessage('Buscando ubicaciones de «'+searchTitle+'» en Paraguay…');
-        try{
-          const unique=await geocodeStore(searchTitle,searchKey);
-          // Una respuesta vacía no se almacena: puede ser una omisión temporal de OSM.
-          const next=[...cache.filter(item=>item.key!==searchKey),...(unique.length?[{key:searchKey,query:searchTitle,searchedAt:Date.now(),items:unique}]:[])].slice(-80);
-          setCache(next);
-          try{localStorage.setItem(MAP_CACHE_KEY,JSON.stringify(next));}catch{}
-          setSelectedPlaceId(unique.length?mapPlaceId(unique[0]):'');
-          setMessage(unique.length
-            ?'Se encontraron '+unique.length+' ubicaciones para «'+searchTitle+'».'
-            :'OpenStreetMap no devolvió ubicaciones verificables para «'+searchTitle+'». Podés probar otra sugerencia o volver a intentarlo.');
-        }catch(error){
-          setMessage('No se pudo consultar OpenStreetMap: '+(error.message||'error de red')+'.');
-        }finally{setBusy(false);}
-      };
+      const stops=places.slice(0,9);
+      const routeUrl=stops.length?'https://www.google.com/maps/dir/?api=1'+(me?'&origin='+me.lat+','+me.lon:'')
+        +'&destination='+stops[stops.length-1].lat+','+stops[stops.length-1].lon
+        +(stops.length>1?'&waypoints='+encodeURIComponent(stops.slice(0,-1).map(p=>p.lat+','+p.lon).join('|')):''):'';
 
-      const searchPlace = event => {
-        event.preventDefault();
-        runPlaceSearch(query);
-      };
-
-      const clearCache=()=>{
-        setCache([]);
-        setSelectedPlaceId('');
-        try{localStorage.removeItem(MAP_CACHE_KEY);}catch{}
-        setMessage('Se limpiaron las ubicaciones guardadas en este navegador.');
-      };
       return (
         <section className="fade-up">
           <header className="map-section-header">
             <div>
-              <div className="section-eyebrow"><i className="fa-solid fa-map-location-dot"></i> Comercios adheridos</div>
+              <div className="section-eyebrow"><i className="fa-solid fa-map-location-dot"></i> Mapa</div>
               <h2>¿Qué promos hay cerca?</h2>
-              <p>{promos.length.toLocaleString('es-PY')} promociones con tus filtros. Usá tu ubicación o tocá el mapa para marcar dónde estás.</p>
+              <p>{located.toLocaleString('es-PY')} de {promos.length.toLocaleString('es-PY')} promos de tu búsqueda tienen local ubicado. Los filtros de arriba mandan; el número del pin es el mejor descuento.</p>
             </div>
           </header>
-
           <div className="map-layout">
             <aside className="map-controls">
-              <form onSubmit={searchPlace}>
-                <label className="map-search-label" htmlFor="map-store-search">Nombre del comercio</label>
-                <div className="map-search-row">
-                  <input id="map-store-search" className="map-search-input" value={query} onChange={e=>setQuery(e.target.value)} placeholder="Ej. Farmacenter" autoComplete="off"/>
-                  <button type="submit" className="map-search-submit" disabled={busy} aria-label={busy?'Buscando':'Buscar comercio'}>
-                    <i className={'fa-solid '+(busy?'fa-spinner fa-spin':'fa-magnifying-glass')}></i><span>{busy?'Buscando…':'Buscar'}</span>
-                  </button>
-                </div>
-              </form>
-
-              <button type="button" className="map-search-submit" style={{width:'100%',marginTop:10}} onClick={locateMe}>
-                <i className="fa-solid fa-location-crosshairs"></i><span>{me?'Actualizar mi ubicación':'¿Qué hay cerca de mí?'}</span>
+              <button type="button" className="map-search-submit" style={{width:'100%'}} onClick={locateMe}>
+                <i className="fa-solid fa-location-crosshairs"></i><span>{me?'Actualizar mi ubicación':'Usar mi ubicación'}</span>
               </button>
-              {visiblePlaces.length>0&&<a className="map-search-submit" style={{width:'100%',marginTop:8,textDecoration:'none'}} target="_blank" rel="noopener noreferrer"
-                href={'https://www.google.com/maps/dir/?api=1'+(me?'&origin='+me.lat+','+me.lon:'')+'&destination='+visiblePlaces[Math.min(visiblePlaces.length,9)-1].lat+','+visiblePlaces[Math.min(visiblePlaces.length,9)-1].lon+(visiblePlaces.length>1?'&waypoints='+encodeURIComponent(visiblePlaces.slice(0,Math.min(visiblePlaces.length,9)-1).map(pl=>pl.lat+','+pl.lon).join('|')):'')}>
-                <i className="fa-solid fa-route"></i><span>Armar ruta ({Math.min(visiblePlaces.length,9)} paradas)</span>
+              <p className="map-help" style={{marginTop:8}}>O tocá el mapa para marcar dónde estás.</p>
+              {routeUrl&&<a className="map-search-submit" style={{width:'100%',marginTop:10,textDecoration:'none'}} href={routeUrl} target="_blank" rel="noopener noreferrer">
+                <i className="fa-solid fa-route"></i><span>Ruta por {stops.length} {me?'más cercanos':'locales'}</span>
               </a>}
-              {autoBusy&&<p className="map-message" role="status"><i className="fa-solid fa-spinner fa-spin"></i> Ubicando comercios del resultado…</p>}
-
-              {suggestions.length>0&&(
-                <div className="map-suggestions" aria-label="Comercios coincidentes">
-                  {suggestions.map(item=><button type="button" key={normalizePlaceName(item.title)} className="map-suggestion" disabled={busy} onClick={()=>runPlaceSearch(item.title)}>
-                    <span>{item.title}</span><small>{item.count} promos</small>
-                  </button>)}
-                </div>
-              )}
               {message&&<p className="map-message" role="status">{message}</p>}
-
-              <div className="map-stats">
-                <div className="map-stat"><strong>{mallPlaces.length}</strong><span>Shoppings con promociones</span></div>
-                <div className="map-stat"><strong>{mappedPromoCount}</strong><span>Promociones ubicadas</span></div>
-              </div>
-              <p className="map-help">
-                {mallsReady
-                  ? unmappedPromoCount
-                    ? mappedPromoCount+' de '+promos.length+' promociones están asociadas a los shoppings del directorio. Las restantes no tienen sucursal identificada.'
-                    : 'Todas las promociones visibles están asociadas a uno o más shoppings del directorio.'
-                  : 'Cargando el directorio de locales para actualizar el mapa…'}
-                {selectedMall?' Filtro activo: '+selectedMall+'.':' Cambiá cualquier filtro para recalcular los marcadores.'}
-              </p>
-              <div className="map-links">
-                <a href={'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(query.trim()+', Paraguay')} target="_blank" rel="noopener noreferrer">Abrir búsqueda en Google Maps ↗</a>
-                <button type="button" onClick={clearCache}>Limpiar búsquedas guardadas</button>
+              {selectedMall&&<p className="map-help" style={{marginTop:10}}>Mostrando solo {selectedMall}.</p>}
+              <div className="map-results" style={{marginTop:12}}>
+                <div className="map-results-heading"><span>{me?'Más cercanos':'Con más promos'}</span><span>{places.length} locales</span></div>
+                {places.length===0
+                  ? <div className="map-results-empty">{mallsReady?'Ninguna promo de esta búsqueda tiene local ubicado. Probá otro filtro.':'Cargando…'}</div>
+                  : <div className="map-results-grid" style={{gridTemplateColumns:"1fr",maxHeight:420,overflow:"auto"}}>{places.slice(0,60).map(place=>{
+                      const top=bestPromo(place), bank=BANKS.find(b=>b.id===top.bankId);
+                      return <button type="button" key={place.id} className={'map-result'+(selectedId===place.id?' selected':'')} onClick={()=>setSelectedId(place.id)}>
+                        <span className="map-result-pin">{place.mall?<i className="fa-solid fa-bag-shopping"></i>:<BankDot b={bank} size={20}/>}</span>
+                        <span className="map-result-copy">
+                          <span className="map-result-address">{place.name}</span>
+                          <span className="map-result-meta">{place.km!=null?fmtKm(place.km)+' · ':''}{place.promos.length} promo{place.promos.length>1?'s':''}{top.discount_percent>0?' · hasta '+top.discount_percent+'%':''}</span>
+                        </span>
+                      </button>;
+                    })}</div>}
               </div>
             </aside>
-
             <div className="map-visual">
-              <div style={{position:'relative'}}>
-                <MapCanvas places={visiblePlaces} onOpen={onOpen} selectedPlaceId={selectedPlaceId} me={me} onPick={pt=>{setMe(pt);setMessage('Ubicación marcada a mano. Tocá el mapa para moverla.');}}/>
-                {visiblePlaces.length===0&&(
-                  <div className="map-empty">
-                    <i className="fa-solid fa-location-dot"></i>
-                    <strong>{mallsReady?'No hay promociones ubicadas con estos filtros':'Cargando ubicaciones…'}</strong>
-                    <span>{mallsReady?'No se encontraron comercios del resultado dentro del directorio de shoppings. Probá otro filtro o buscá un comercio manualmente.':'Se está preparando el directorio de centros comerciales.'}</span>
-                  </div>
-                )}
-              </div>
-              <div className="map-results">
-                <div className="map-results-heading"><span>Shoppings y comercios con promociones</span><span>{visiblePlaces.length} ubicaciones · {relatedCount} promos</span></div>
-                {visiblePlaces.length===0?(
-                  <div className="map-results-empty">{mallsReady?'No hay locales del resultado asociados a los cinco shoppings del directorio.':'Cargando directorio de shoppings…'}</div>
-                ):(
-                  <div className="map-results-grid">
-                    {visiblePlaces.map(place=>{
-                      const id=mapPlaceId(place);
-                      const address=place.address||(place.display_name||'Paraguay').split(',').slice(0,3).join(', ');
-                      const label=place.mallName||place.promos[0]?.title||place.query;
-                      return <button type="button" key={id} className={'map-result'+(selectedPlaceId===id?' selected':'')} onClick={()=>setSelectedPlaceId(id)}>
-                        <span className="map-result-pin"><i className="fa-solid fa-location-dot"></i></span>
-                        <span className="map-result-copy">
-                          <span className="map-result-address">{label}</span>
-                          <span className="map-result-meta">{place.km!=null?(place.km<1?Math.round(place.km*1000)+' m':place.km.toFixed(1)+' km')+' · ':''}{place.promos.length} promociones · {address}</span>
-                        </span>
-                        <i className="fa-solid fa-chevron-right text-xs" style={{color:'var(--muted)'}}></i>
-                      </button>;
-                    })}
-                  </div>
-                )}
-              </div>
-              <div className="px-2 pt-3 flex items-center justify-between gap-3 text-[10px]" style={{color:'var(--muted)'}}>
-                <span>© OpenStreetMap contributors</span>
-                <a href="https://www.openstreetmap.org/fixthemap" target="_blank" rel="noopener noreferrer">Reportar un problema</a>
-              </div>
+              <MapCanvas places={places} onOpen={onOpen} selectedId={selectedId} onSelect={setSelectedId} me={me} onPick={pt=>{setMe(pt);setMessage('');}}/>
+              <div className="px-2 pt-3 text-[10px]" style={{color:'var(--muted)'}}>Ubicaciones de OpenStreetMap; pueden faltar sucursales. <a href="https://www.openstreetmap.org/fixthemap" target="_blank" rel="noopener noreferrer">Reportar</a></div>
             </div>
           </div>
         </section>
