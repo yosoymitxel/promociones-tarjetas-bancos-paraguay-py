@@ -11,6 +11,7 @@ import httpx
 PATH = Path("locations.json")
 MAX_NEW = int(sys.argv[1]) if len(sys.argv) > 1 else 400
 RETRY_EMPTY = 30 * 86400
+MAX_BRANCHES = 60  # tope por cadena: acota el JSON y los pines
 GENERIC = {"hipermercado", "hipermercados", "supermercado", "supermercados", "farmacia", "farmacias",
            "restaurant", "restaurante", "cafe", "tienda", "shop", "sa", "srl", "py", "paraguay"}
 SKIP_CLASS = {"highway", "boundary", "place", "railway", "waterway", "natural"}
@@ -50,9 +51,8 @@ def lookup(client: httpx.Client, name: str) -> list[dict]:
         if pt in seen:
             continue
         seen.add(pt)
-        out.append({"lat": pt[0], "lon": pt[1], "name": x.get("name", ""),
-                    "addr": ", ".join(x.get("display_name", "").split(", ")[1:4])})
-    return out
+        out.append([pt[0], pt[1], x.get("name", ""), ", ".join(x.get("display_name", "").split(", ")[2:4])])
+    return out[:MAX_BRANCHES]
 
 
 def main() -> None:
@@ -75,6 +75,10 @@ def main() -> None:
                 break
             time.sleep(1.1)
     PATH.write_text(json.dumps(cache, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    # Lo que baja el navegador (solo al abrir el mapa): {clave: [nombre, [[lat,lon,nombre,zona],...]]}
+    Path("locations.min.json").write_text(json.dumps(
+        {k: [v["q"], v["items"]] for k, v in cache.items() if v["items"] and k in names},
+        ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     hit = sum(1 for k in names if cache.get(k, {}).get("items"))
     print(f"[geocode] {done} nuevas · {hit}/{len(names)} comercios ubicados")
 

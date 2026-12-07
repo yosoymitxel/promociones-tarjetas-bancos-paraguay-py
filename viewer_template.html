@@ -940,9 +940,10 @@
     }
 
     // ─── Mapa de promociones: geocodificación explícita y exacta ───────
-    // Ubicaciones precalculadas en CI por geocode.py (OpenStreetMap). El
-    // navegador no geocodifica: cada promo filtrada con local conocido es un pin.
-    const LOCATIONS = __LOCATIONS_JSON__;
+    // Ubicaciones precalculadas en CI por geocode.py (OpenStreetMap), bajadas
+    // una sola vez al abrir el mapa: quien no lo abre no paga el peso.
+    let locationsPromise=null;
+    const loadLocations=()=>locationsPromise||(locationsPromise=fetch('locations.min.json').then(r=>r.ok?r.json():{}).catch(()=>({}))); 
     const storeKey = title => String(title||'').split(/\s+[-–—|:]\s+|\s*\(/)[0]
       .normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
     const normalizeMallName = value => String(value||'')
@@ -1032,6 +1033,8 @@
       const [me,setMe]=useState(null);
       const [message,setMessage]=useState('');
       const [selectedId,setSelectedId]=useState('');
+      const [LOCATIONS,setLocations]=useState(null);
+      useEffect(()=>{ loadLocations().then(setLocations); },[]);
 
       const locateMe=()=>{
         if(!navigator.geolocation){ setMessage('Tu navegador no permite ubicarte. Tocá el mapa para marcar dónde estás.'); return; }
@@ -1045,6 +1048,7 @@
 
       // Un pin por local. Con shopping elegido: el shopping + los locales OSM dentro de él.
       const {places,located} = useMemo(()=>{
+        if(!LOCATIONS) return {places:[],located:0};
         const mallLoc=selectedMall?MALL_LOCATIONS.find(m=>normalizeMallName(m.name)===normalizeMallName(selectedMall)):null;
         const byId=new Map(), found=new Set();
         const add=(id,base,promo)=>{
@@ -1054,9 +1058,9 @@
         };
         promos.forEach(promo=>{
           const loc=LOCATIONS[storeKey(promo.title)];
-          (loc?loc.items:[]).forEach(it=>{
-            if(mallLoc&&distanceKm(mallLoc,it)>0.6) return;
-            add(it.lat+','+it.lon,{lat:it.lat,lon:it.lon,name:it.name||loc.q,addr:it.addr},promo);
+          (loc?loc[1]:[]).forEach(([lat,lon,name,addr])=>{
+            if(mallLoc&&distanceKm(mallLoc,{lat,lon})>0.6) return;
+            add(lat+','+lon,{lat,lon,name:name||loc[0],addr},promo);
           });
           const k=normalizeMallName(promo.title);
           malls.forEach(mall=>{
@@ -1069,7 +1073,7 @@
         if(me) list=list.map(p=>({...p,km:distanceKm(me,p)})).sort((a,b)=>a.km-b.km);
         else list.sort((a,b)=>b.promos.length-a.promos.length);
         return {places:list.slice(0,MAX_PINS),located:found.size};
-      },[promos,malls,selectedMall,me]);
+      },[promos,malls,selectedMall,me,LOCATIONS]);
 
       const stops=places.slice(0,9);
       const routeUrl=stops.length?'https://www.google.com/maps/dir/?api=1'+(me?'&origin='+me.lat+','+me.lon:'')
@@ -1099,7 +1103,7 @@
               <div className="map-results" style={{marginTop:12}}>
                 <div className="map-results-heading"><span>{me?'Más cercanos':'Con más promos'}</span><span>{places.length} locales</span></div>
                 {places.length===0
-                  ? <div className="map-results-empty">{mallsReady?'Ninguna promo de esta búsqueda tiene local ubicado. Probá otro filtro.':'Cargando…'}</div>
+                  ? <div className="map-results-empty">{!LOCATIONS?'Cargando ubicaciones…':mallsReady?'Ninguna promo de esta búsqueda tiene local ubicado. Probá otro filtro.':'Cargando…'}</div>
                   : <div className="map-results-grid" style={{gridTemplateColumns:"1fr",maxHeight:420,overflow:"auto"}}>{places.slice(0,60).map(place=>{
                       const top=bestPromo(place), bank=BANKS.find(b=>b.id===top.bankId);
                       return <button type="button" key={place.id} className={'map-result'+(selectedId===place.id?' selected':'')} onClick={()=>setSelectedId(place.id)}>

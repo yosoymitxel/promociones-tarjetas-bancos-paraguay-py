@@ -40,9 +40,6 @@ def generate_html(all_promos: list[dict], run_stats: dict) -> str:
     template = template_path.read_text()
     all_promos = [p for p in all_promos if not p.get("expired")]
     html = template.replace("__PROMOS_JSON__", json.dumps(all_promos, ensure_ascii=False))
-    loc_path = Path("locations.json")
-    locs = json.loads(loc_path.read_text(encoding="utf-8")) if loc_path.exists() else {}
-    html = html.replace("__LOCATIONS_JSON__", json.dumps({k: v for k, v in locs.items() if v.get("items")}, ensure_ascii=False, separators=(",", ":")))
     html = html.replace("__STATS_JSON__",  json.dumps(run_stats,   ensure_ascii=False))
     html = html.replace("__TIMESTAMP__",   datetime.now(ZoneInfo("America/Asuncion")).strftime("%d/%m/%Y %H:%M") + " (hora PY)")
     return optimize_html(html)
