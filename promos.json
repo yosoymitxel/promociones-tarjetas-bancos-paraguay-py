@@ -15636,7 +15636,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "🏠 Hogar",
+    "category": "Otros",
     "discount_percent": 25,
     "days": [
       "Todos"
@@ -15798,7 +15798,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "👗 Moda",
+    "category": "Otros",
     "discount_percent": 30,
     "days": [
       "Todos"
