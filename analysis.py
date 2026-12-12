@@ -138,6 +138,7 @@ _CATEGORY_RULES: list[tuple[str, str]] = [
     ("🏨 Viajes", r"hotel|viaje|travel|turismo|resort|aerol[ií]n|vuelo|pasaje|posada|caba[ñn]a"),
     ("🎬 Entretenimiento", r"cine|cinemark|entrada|\bshow|teatro|evento|concierto|mplay|juego|parque"),
     ("🐾 Mascotas y agro", r"veterinar|mascot|pet\b|agro|balancead|ganad|semilla|huerta|vivero"),
+    ("🛍️ Compras", r"shopping|centro comercial|shoppings adheridos"),
     ("💳 Servicios", r"seguro|pr[eé]stamo|billetera|megas|recarga|packs? de|pospago|whatsapp|compras en el exterior|fotograf|lavander|adelanto de efectivo|pago de servicios|ande\b|essap"),
 ]
 _RE_RULES = [(c, re.compile(rx, re.I)) for c, rx in _CATEGORY_RULES]
@@ -240,7 +241,9 @@ def analyze_promo(promo: dict, today: date | None = None) -> dict:
     promo["discount_percent"] = extract_discount(title, desc)
     promo["days"] = extract_days(title, desc)
     promo["installments"] = extract_installments(title, desc)
-    promo["validity"] = extract_validity(title, desc)
+    # Preferir la vigencia normalizada por el parser del PDF si el analizador
+    # de texto no reconoce un formato abreviado (p. ej. "del 11 al 13 de ...").
+    promo["validity"] = extract_validity(title, desc) or promo.get("validity")
     promo["category"] = extract_category(title, desc, promo.get("category"))
 
     if not promo["days"] and promo["validity"]:

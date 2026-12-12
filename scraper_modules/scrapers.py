@@ -150,6 +150,12 @@ class BASAScraper(ScraperBase):
                         if parsed.get("installments") is not None and promo.get("installments") is None:
                             promo["installments"] = parsed["installments"]
 
+                        # Campos específicos que el modal necesita para mostrar la letra chica.
+                        for field in ("affiliated_stores", "card_limits", "conditions", "reimbursement_time"):
+                            value = parsed.get(field)
+                            if value:
+                                promo[field] = value
+
                     print(f"      [{status}] {title[:50]}")
 
                 except Exception as exc:
@@ -199,6 +205,8 @@ class BASAScraper(ScraperBase):
         # No image here — see the comment in the previous version for why.
         for a_tag in soup.select('a[href*="/storage/app/media/pdf/bases-condiciones/"]'):
             title = a_tag.get_text(strip=True)
+            # BASA publica el título con una errata en el HTML; conservar el nombre oficial.
+            title = re.sub(r"\bSHOPPPING\b", "SHOPPING", title, flags=re.IGNORECASE)
             href  = a_tag.get("href", "")
             _add(title, img_url="", href=href)
 

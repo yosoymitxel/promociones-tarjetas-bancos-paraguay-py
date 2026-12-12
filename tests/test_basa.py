@@ -6,6 +6,19 @@ from scraper_modules.scrapers import BASAScraper
 
 
 class BASAFallbackTests(unittest.TestCase):
+    def test_pdf_promo_title_is_normalized(self):
+        from bs4 import BeautifulSoup
+
+        scraper = BASAScraper()
+        soup = BeautifulSoup(
+            '<a href="/storage/app/media/pdf/bases-condiciones/diciembre%202026/BASA%20SHOPPING%20FEST.pdf">BASA SHOPPPING FEST</a>',
+            "html.parser",
+        )
+        promos = scraper._parse_basa(soup)
+
+        self.assertEqual(len(promos), 1)
+        self.assertEqual(promos[0]["title"], "BASA SHOPPING FEST")
+
     def test_pdf_enrichment_timeout_keeps_html_promotions(self):
         scraper = BASAScraper()
         html_promos = [{"title": "Promo HTML", "bankId": "basa"}]

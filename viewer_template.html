@@ -709,6 +709,38 @@
                 </div>
               )}
 
+              {/* Card-specific caps */}
+              {Array.isArray(promo.card_limits) && promo.card_limits.length > 0 && (
+                <section className="mb-4 border-t border-slate-800/60 pt-4">
+                  <p className="text-xs font-bold text-slate-400 mb-2">Topes de compra por tarjeta (mes de promoción)</p>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                    {promo.card_limits.map(item => (
+                      <div key={item.card} className="flex items-center justify-between gap-3 rounded-xl border border-slate-700/50 bg-slate-900/40 px-3 py-2">
+                        <span className="text-xs text-slate-300">{item.card}</span>
+                        <strong className="text-sm tabular-nums text-white">₲ {new Intl.NumberFormat('es-PY').format(Number(item.limit) || 0)}</strong>
+                      </div>
+                    ))}
+                  </div>
+                </section>
+              )}
+
+              {/* Operational conditions */}
+              {Array.isArray(promo.conditions) && promo.conditions.length > 0 && (
+                <section className="mb-4 border-t border-slate-800/60 pt-4">
+                  <p className="text-xs font-bold text-slate-400 mb-2">Condiciones y restricciones</p>
+                  <ul className="list-disc pl-5 space-y-1.5 text-sm leading-relaxed text-slate-300">
+                    {promo.conditions.map((condition, index) => <li key={index}>{condition}</li>)}
+                  </ul>
+                </section>
+              )}
+
+              {promo.reimbursement_time && (
+                <div className="flex items-start gap-2 text-xs mb-4 rounded-xl bg-slate-900/40 border border-slate-700/40 px-3 py-2.5" style={{color:'var(--muted)'}}>
+                  <i className="fa-regular fa-clock mt-0.5" aria-hidden="true"></i>
+                  <span><strong className="text-slate-200">Acreditación del reintegro:</strong> {promo.reimbursement_time} desde la transacción.</span>
+                </div>
+              )}
+
               {/* Description */}
               {promo.desc ? (
                 <div className="text-sm text-slate-300 leading-relaxed border-t border-slate-800/60 pt-4 whitespace-pre-line">
@@ -723,7 +755,7 @@
               {Array.isArray(promo.affiliated_stores) && promo.affiliated_stores.length > 0 && (
                 <section className="mt-5 border-t border-slate-800/60 pt-4">
                   <p className="text-xs font-bold text-slate-400 mb-2">
-                    Locales adheridos <span className="font-normal">({promo.affiliated_stores.length})</span>
+                    Shoppings adheridos <span className="font-normal">({promo.affiliated_stores.length})</span>
                   </p>
                   <div className="flex flex-wrap gap-2">
                     {promo.affiliated_stores.map(name => {

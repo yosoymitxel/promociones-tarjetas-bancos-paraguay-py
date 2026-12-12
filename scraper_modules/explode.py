@@ -192,6 +192,33 @@ def explode(promos: list[dict]) -> list[dict]:
                 print(f"[explode] {p.get('title')}: {len(names)} locales Itaú")
                 continue
 
+        # BASA ya extrae los shoppings en la sesión autenticada de Playwright.
+        # No volver a descargar esos PDFs con HTTPX (BASA responde 403 sin cookies).
+        if p.get("bankId") == "basa":
+            names = list(p.get("affiliated_stores") or [])
+            if len(names) >= 3:
+                parent = dict(p)
+                parent["affiliated_stores"] = names
+                out.append(parent)
+                seen_names = set()
+                for name in names:
+                    key = _slug(name)
+                    if not key or key in seen_names:
+                        continue
+                    seen_names.add(key)
+                    child = dict(p)
+                    child["id"] = f"{p['id']}-shopping-{key}"
+                    child["title"] = name
+                    child["group"] = p.get("title")
+                    child["parent_id"] = p.get("id")
+                    child["img"] = ""
+                    child.pop("affiliated_stores", None)
+                    out.append(child)
+                print(f"[explode] {p.get('title')}: {len(seen_names)} shoppings BASA")
+            else:
+                out.append(p)
+            continue
+
         href = p.get('href') or ''
         if not href.lower().endswith('.pdf'):
             out.append(p)

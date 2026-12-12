@@ -77,6 +77,33 @@ class ItaúAffiliatedStoreTests(unittest.TestCase):
             self.assertIsNone(child["img"] or None)
             self.assertNotIn("affiliated_stores", child)
 
+    def test_basa_shopping_promo_expands_parsed_shopping_list(self):
+        original = {
+            "id": "basa-shopping-fest",
+            "title": "BASA SHOPPING FEST",
+            "desc": "50% de reintegro",
+            "img": "",
+            "href": "https://example.test/shopping-fest.pdf",
+            "bankId": "basa",
+            "bankShort": "BASA",
+            "discount_percent": 50,
+            "days": ["Todos"],
+            "validity": "Del 11 de diciembre de 2026 al 13 de diciembre de 2026",
+            "affiliated_stores": ["Shopping del Sol", "Pinedo Shopping", "Shopping Fuente"],
+            "card_limits": [{"card": "Mastercard Black", "limit": 3000000, "currency": "PYG"}],
+            "conditions": ["Usar POS Infonet."],
+        }
+        result = explode([original])
+        self.assertEqual(len(result), 4)
+        parent = result[0]
+        self.assertEqual(parent["affiliated_stores"], original["affiliated_stores"])
+        child = next(p for p in result if p["title"] == "Shopping del Sol")
+        self.assertEqual(child["parent_id"], original["id"])
+        self.assertEqual(child["group"], original["title"])
+        self.assertEqual(child["card_limits"], original["card_limits"])
+        self.assertEqual(child["conditions"], original["conditions"])
+        self.assertNotIn("affiliated_stores", child)
+
     def test_unknown_name_blocks_partial_expansion(self):
         original = sample_promo(description="Bases. Locales adheridos: ALDO BERTONI LOCAL NUEVO")
         result = explode([original])

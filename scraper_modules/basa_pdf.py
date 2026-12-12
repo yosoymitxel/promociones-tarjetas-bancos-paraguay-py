@@ -54,6 +54,7 @@ import hashlib
 import io
 import json
 import re
+import unicodedata
 from datetime import datetime
 from pathlib import Path
 
@@ -144,6 +145,8 @@ class BASAPDFParser:
                 "desc": None, "validity": None,
                 "discount_percent": None, "days": [],
                 "installments": None, "raw_text": f"PARSE ERROR: {exc}",
+                "affiliated_stores": [], "card_limits": [], "conditions": [],
+                "reimbursement_time": None,
             }
 
         discount, benefit_str = self._extract_discount_and_benefit(full_text)
@@ -151,6 +154,10 @@ class BASAPDFParser:
         validity    = self._extract_validity(full_text)
         days        = self._extract_days(full_text, validity)
         cards       = self._extract_cards(full_text)
+        affiliated_stores = self._extract_affiliated_stores(full_text)
+        card_limits = self._extract_card_limits(full_text)
+        conditions = self._extract_conditions(full_text)
+        reimbursement_time = self._extract_reimbursement_time(full_text)
 
         sections = self._benefit_sections(full_text)
         if len(sections) > 1:
@@ -175,8 +182,12 @@ class BASAPDFParser:
             "validity":         validity,
             "discount_percent": discount,
             "days":             days,
-            "installments":     installments,
-            "raw_text":         full_text[:4000],  # first 4 k chars for debugging
+            "installments":      installments,
+            "affiliated_stores": affiliated_stores,
+            "card_limits":       card_limits,
+            "conditions":        conditions,
+            "reimbursement_time": reimbursement_time,
+            "raw_text":          full_text[:4000],  # first 4 k chars for debugging
         }
 
     # ── Text extraction ──────────────────────────────────────────
@@ -198,10 +209,29 @@ class BASAPDFParser:
         # Try labelled line first
         m = _RE_VIGENCIA.search(text)
         if m:
-            return m.group(1).strip()
+            return self._normalise_validity(m.group(1).strip())
         # Fallback: bare "del … al …" range anywhere in text
         m2 = _RE_DATE_RANGE.search(text)
-        return m2.group(0).strip() if m2 else None
+        return self._normalise_validity(m2.group(0).strip()) if m2 else None
+
+    @staticmethod
+    def _normalise_validity(value: str) -> str:
+        """Expandir rangos como 'del 11 al 13 de diciembre del 2026'."""
+        value = re.sub(r"\s+", " ", value).strip().rstrip(".")
+        months = (
+            "enero|febrero|marzo|abril|mayo|junio|julio|agosto|"
+            "septiembre|setiembre|octubre|noviembre|diciembre"
+        )
+        match = re.search(
+            rf"del?\s+(\d{{1,2}})\s+al\s+(\d{{1,2}})\s+de\s+({months})"
+            rf"\s+(?:de|del)\s+(\d{{4}})",
+            value,
+            re.IGNORECASE,
+        )
+        if not match:
+            return value[0].upper() + value[1:] if value else value
+        start, end, month, year = match.groups()
+        return f"Del {start} de {month.lower()} de {year} al {end} de {month.lower()} de {year}"
 
     def _extract_discount_and_benefit(self, text: str) -> tuple[int | None, str | None]:
         matches = _RE_DESCUENTO.findall(text)
@@ -272,6 +302,156 @@ class BASAPDFParser:
             order = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"]
             return sorted(found, key=lambda d: order.index(d) if d in order else 99)
         return ["Todos"]
+
+    @staticmethod
+    def _canonical_store_name(value: str) -> str:
+        """Normalizar variantes y duplicados evidentes del listado de shoppings."""
+        value = re.sub(r"\s+", " ", value).strip(" \t\r\n .;:")
+        value = re.sub(r"\s*/\s*", " ", value)
+        key = unicodedata.normalize("NFKD", value).encode("ascii", "ignore").decode("ascii")
+        key = re.sub(r"[^a-z0-9]+", " ", key.lower()).strip()
+        aliases = {
+            "shopping multiplaza multiplza": "Shopping Multiplaza",
+            "shopping multiplaza": "Shopping Multiplaza",
+            "fuente shopping": "Shopping Fuente",
+            "shopping fuente": "Shopping Fuente",
+            "shopping villa morra": "Villa Morra Shopping",
+            "villa morra shopping": "Villa Morra Shopping",
+            "shopping del sol": "Shopping del Sol",
+            "shopping mariano": "Shopping Mariano",
+            "shopping mariscal lopez": "Shopping Mariscal López",
+            "shopping paseo la galeria": "Shopping Paseo La Galería",
+            "shopping pinedo": "Pinedo Shopping",
+            "shopping san lorenzo": "Shopping San Lorenzo",
+            "shopping america": "Shopping América",
+            "shopping costanera": "Shopping Costanera",
+            "shopping dubai": "Shopping Dubai",
+            "shopping la rural": "Shopping La Rural",
+            "shopping lago": "Shopping Lago",
+            "shopping miller": "Shopping Miller",
+            "shopping paris": "Shopping París",
+            "shopping transchaco": "Shopping Transchaco",
+            "d shopping": "D Shopping",
+            "distrito perseverancia": "Distrito Perseverancia",
+            "mall excelsior": "Mall Excelsior",
+            "paseo 1811": "Paseo 1811",
+            "century plaza": "Century Plaza",
+            "paseo via allegra": "Paseo Vía Allegra",
+            "paseo alameda": "Paseo Alameda",
+            "plaza madero": "Plaza Madero",
+            "plaza norte": "Plaza Norte",
+            "estacion los jardines": "Estación Los Jardines",
+        }
+        return aliases.get(key, value.title())
+
+    def _extract_affiliated_stores(self, text: str) -> list[str]:
+        """Extraer listas con viñetas bajo 'Shoppings/Locales/Comercios adheridos'."""
+        lines = text.splitlines()
+        start = None
+        for index, line in enumerate(lines):
+            if re.search(
+                r"\b(?:shoppings?|centros\s+comerciales?|locales|comercios)\s+adheridos\b",
+                line,
+                re.IGNORECASE,
+            ):
+                start = index + 1
+                break
+        if start is None:
+            return []
+
+        stores: list[str] = []
+        seen: set[str] = set()
+        for line in lines[start:]:
+            current = line.strip()
+            if not current:
+                continue
+
+            # El extractor PDF puede pegar el último shopping con el siguiente título.
+            split_at = re.search(
+                r"\s*\d+\s*[-.)]\s*(?:beneficios?|tarjetas\s+adheridas|tope\s+de\s+compra|condiciones)\b",
+                current,
+                re.IGNORECASE,
+            )
+            if split_at:
+                current = current[:split_at.start()].strip()
+
+            if re.match(
+                r"^\s*\d+\s*[-.)]\s*(?:beneficios?|tarjetas\s+adheridas|tope|condiciones)\b",
+                line,
+                re.IGNORECASE,
+            ):
+                break
+
+            # Solo aceptar entradas con viñeta: evita capturar texto contractual como locales.
+            parts = re.split(r"[•▪■●]\s*", current)
+            candidates = [part.strip(" \t\r\n-–.;") for part in parts[1:] if part.strip()]
+            for candidate in candidates:
+                candidate = re.sub(r"\s+", " ", candidate).strip()
+                if len(candidate) < 3:
+                    continue
+                canonical = self._canonical_store_name(candidate)
+                key = unicodedata.normalize("NFKD", canonical).encode("ascii", "ignore").decode().lower()
+                key = re.sub(r"[^a-z0-9]", "", key)
+                if key and key not in seen:
+                    seen.add(key)
+                    stores.append(canonical)
+
+            if split_at:
+                break
+        return stores
+
+    def _extract_card_limits(self, text: str) -> list[dict]:
+        """Topes monetarios asociados a cada tarjeta."""
+        limits = []
+        pattern = re.compile(
+            r"(Master\s*Card\s*(?:Black|Oro))\s*:\s*(?:GS\.?|₲)\s*([\d.,]+)",
+            re.IGNORECASE,
+        )
+        for match in pattern.finditer(text):
+            amount = int(re.sub(r"\D", "", match.group(2)) or "0")
+            if amount:
+                card = re.sub(r"\s+", " ", match.group(1)).title()
+                limits.append({"card": card, "limit": amount, "currency": "PYG"})
+        return limits
+
+    def _extract_conditions(self, text: str) -> list[str]:
+        """Extraer condiciones operativas; omitir las cláusulas legales generales."""
+        lines = text.splitlines()
+        start = next(
+            (i for i, line in enumerate(lines) if re.search(r"^\s*condiciones\s*:", line, re.IGNORECASE)),
+            None,
+        )
+        if start is None:
+            return []
+
+        conditions: list[str] = []
+        for line in lines[start + 1:]:
+            current = line.strip()
+            if not current:
+                continue
+            numbered = re.match(r"^(\d+)\s*[-.)]\s*(.+)$", current)
+            if numbered:
+                number, content = int(numbered.group(1)), numbered.group(2).strip()
+                if number >= 3:
+                    break
+                if content:
+                    conditions.append(content)
+                continue
+            bullet = re.match(r"^[-–•▪]\s*(.+)$", current)
+            if bullet:
+                conditions.append(bullet.group(1).strip())
+            elif conditions:
+                conditions[-1] += " " + current
+        return [re.sub(r"\s+", " ", item).strip() for item in conditions if item.strip()]
+
+    def _extract_reimbursement_time(self, text: str) -> str | None:
+        clean = re.sub(r"\s+", " ", text)
+        match = re.search(
+            r"reintegros?.{0,120}?acreditad[oa]s?.{0,40}?en un plazo de\s+([^,.;]+)",
+            clean,
+            re.IGNORECASE,
+        )
+        return match.group(1).strip() if match else None
 
     def _benefit_sections(self, text: str) -> list[tuple[str, str, str, list[str]]]:
         """Un bloque por "Vigencia:": (tarjeta, %, vigencia, días). Vacío si hay uno solo."""
@@ -423,6 +603,8 @@ class PDFCache:
     unconditionally at the end of every scraper run.
     """
 
+    PARSER_VERSION = 2
+
     def __init__(self, cache_path: Path = Path("reports/basa/pdf_cache.json")):
         self.path   = cache_path
         self._data: dict[str, dict] = self._load()
@@ -435,7 +617,10 @@ class PDFCache:
         entry = self._data.get(url)
         if entry is None:
             return True
-        return entry.get("hash") != self._md5(pdf_bytes)
+        return (
+            entry.get("parser_version") != self.PARSER_VERSION
+            or entry.get("hash") != self._md5(pdf_bytes)
+        )
 
     def get(self, url: str) -> dict | None:
         """Return the cached parsed dict, or None if not cached."""
@@ -445,6 +630,7 @@ class PDFCache:
     def store(self, url: str, pdf_bytes: bytes, parsed: dict) -> None:
         """Store a newly parsed result and mark the cache dirty."""
         self._data[url] = {
+            "parser_version": self.PARSER_VERSION,
             "hash":       self._md5(pdf_bytes),
             "fetched_at": datetime.now().isoformat(),
             "parsed":     parsed,
