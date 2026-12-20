@@ -3803,17 +3803,20 @@
   {
     "id": "basa-b1dd3c35",
     "title": "EL NEGRO SUPLEMENTOS",
-    "desc": null,
+    "desc": "Basa MasterCard Oro!, MasterCard Black y Visa Signature: 15% / 35% · todos los días hasta el 30 de junio de 2027\ntarjetas seleccionadas: 10% / 35% · todos los días hasta el 30 de junio de 2027",
     "img": "https://www.bancontinental.com.py/uploads/small_Logos_para_By_C_Privilege_6_e27e63cba4.png",
     "href": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/REINTEGRO%20EXTENSION%202027/el%20negro.pdf",
     "bankId": "basa",
     "bankShort": "BASA",
     "bankColor": "#F59E0B",
     "category": "💊 Salud y belleza",
-    "discount_percent": null,
-    "days": [],
+    "validity": "Hasta el 30 de junio de 2027",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "reimbursement_time": "24 a 72 horas hábiles",
     "installments": null,
-    "validity": null,
     "expired": false
   },
   {
@@ -6248,7 +6251,7 @@
     "id": "basa-bac6c587",
     "title": "Tiquiland",
     "desc": "20% de reintegro\nTarjetas: Visa Clásica, Visa Oro, Visa Signature, MasterCard Clásica, Basa MasterCard Oro, MasterCard Black, Afinidad Farmacenter, Afinidad Club Libertad. ▪ Tope de compra mensual Gs. 500.000 por cuenta de tarjeta\nDías: Todos los días\nVigencia: Todos los días hasta el 30 de junio de 2027",
-    "img": "",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/tiquiland_136x96.png",
     "href": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/REINTEGRO%20EXTENSION%202027/tiquiland.pdf",
     "bankId": "basa",
     "bankShort": "BASA",
@@ -12179,24 +12182,6 @@
     "expired": false
   },
   {
-    "id": "itau-5fa197fe",
-    "title": "Delimarket",
-    "desc": "30 % con tarjeta de crédito\n\nEl sábado 19 de diciembre de 2026. Pagando con tus tarjetas de crédito Itaú PREMIUM (VISA INFINITE, AMEX PLATINUM, VISA PLATINUM, INTERVENTAJAS PLATINUM, AADVANTAGE PLATINUM, VISA PLATINUM CENTENARIO, LATAM PLATINUM, MC BLACK). Tenes 30% de reintegro. Topes de compra: TC VISA INFINITE Y AMEX PLATINUM – 3.000.000 Gs, y TC PREMIUM – 1.500.000 Gs.\n\nVigencia: Del 03/01/2026 al 19/12/2026\n\nBeneficio: Tenes 30% de reintegro.\n\nBases y condiciones: Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/LogoDelimarket136x96.jpg",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16930&c=30064",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "🛒 Supermercados",
-    "discount_percent": 30,
-    "days": [
-      "Sábado"
-    ],
-    "installments": null,
-    "validity": "El sábado 19 de diciembre de 2026",
-    "expired": false
-  },
-  {
     "id": "itau-bd99b9b9",
     "title": "CASA GRUTTER",
     "desc": "15 % Hasta con tarjeta de crédito\n\nDel 4 de agosto 2026 al de 4 febrero de 2027. Aplica primer martes del mes. Pagando con tus tarjetas de crédito. Tenes 10% de reintegro para todas las Tarjetas de crédito y 15% para tarjetas de crédito Personal Bank VISA INFINITE y AMEX PLATINUM. Aplica el primer martes del mes. Tope de compra por mes, por cliente (titular + adicional) en rubro supermercados. LEER BASES Y CONDICIONES PARA TOPES DE COMPRA.\n\nVigencia: Del 04/08/2026 al 04/02/2027\n\nBeneficio: Tenes 10% de reintegro para todas las Tarjetas de crédito y 15% para tarjetas de crédito Personal Bank VISA INFINITE y AMEX PLATINUM\n\nBases y condiciones: Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones. Tope de compra de Gs. 3.000.000 para AMEX PLATINUM/VISA INFINITE. Tope de compra de Gs. 1.500.000 para TC PREMIUM. Tope de compra de Gs. 500.000 para TC ORO. Tope de compra de Gs. 300.000 para TC CLASICAS.",
@@ -12302,42 +12287,6 @@
     ],
     "installments": null,
     "validity": "Desde el 7 de marzo hasta el 31 de diciembre de 2026",
-    "expired": false
-  },
-  {
-    "id": "itau-16c2b2ac",
-    "title": "SuperSeis",
-    "desc": "30 % Hasta con tarjeta de crédito\n\nEl 19 de diciembre 2026. Pagando con tus tarjetas de crédito Itaú tenes 20% de reintegro. Pagando con tus tarjetas de crédito Itaú VISA INFINITE y AMEX PLATINUM tenes 30% de reintegro. Topes de compra: TC PERSONAL BANK – 3.000.000 Gs, TC PREMIUM – 1.500.000 Gs, TC ORO – 500.000 Gs, y TC CLASICA – 300.000 Gs.\n\nVigencia: Del 19/09/2024 al 19/12/2026\n\nBeneficio: Hasta 30% de reintegro.\n\nBases y condiciones: Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones. PREMIUM: (VISA INFINITE, AMEX PLATINUM, VISA PLATINUM, INTERVENTAJAS PLATINUM, AADVANTAGE PLATINUM, VISA PLATINUM CENTENARIO, LATAM PLATINUM, MC BLACK). PERSONAL BANK: VISA INFINITE Y AMEX PLATINUM.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/LogoS6136x96jpg.jpg",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=15666&c=1464",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "🛒 Supermercados",
-    "discount_percent": 30,
-    "days": [
-      "Sábado"
-    ],
-    "installments": null,
-    "validity": "El 19 de diciembre 2026",
-    "expired": false
-  },
-  {
-    "id": "itau-c896207f",
-    "title": "Stock",
-    "desc": "30 % Hasta con tarjeta de crédito\n\nEl 19 de diciembre 2026. Pagando con tus tarjetas de crédito Itaú tenes 20% de reintegro. Pagando con tus tarjetas de crédito Itaú VISA INFINITE y AMEX PLATINUM tenes 30% de reintegro. Topes de compra: TC PERSONAL BANK – 3.000.000 Gs, TC PREMIUM – 1.500.000 Gs, TC ORO – 500.000 Gs, y TC CLASICA – 300.000 Gs.\n\nVigencia: Del 19/09/2024 al 19/12/2026\n\nBeneficio: Hasta 30% de reintegro.\n\nBases y condiciones: Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones. PREMIUM: (VISA INFINITE, AMEX PLATINUM, VISA PLATINUM, INTERVENTAJAS PLATINUM, AADVANTAGE PLATINUM, VISA PLATINUM CENTENARIO, LATAM PLATINUM, MC BLACK). PERSONAL BANK: VISA INFINITE Y AMEX PLATINUM.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/LogoStock136x96.jpg",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=15666&c=1457",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "🛒 Supermercados",
-    "discount_percent": 30,
-    "days": [
-      "Sábado"
-    ],
-    "installments": null,
-    "validity": "El 19 de diciembre 2026",
     "expired": false
   },
   {
@@ -12718,24 +12667,6 @@
     ],
     "installments": 12,
     "validity": "Hasta el 31 de diciembre de 2026",
-    "expired": false
-  },
-  {
-    "id": "itau-f17b366f",
-    "title": "Alemania Cell",
-    "desc": "18 Cuotas sin intereses con 25 % Hasta\n\nEl 19 de diciembre de 2026. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro + 5% de ahorro a través de APPLE PAY y GPAY y hasta 18 cuotas sin intereses. Aplica a sucursal de AYMAC.\n\nVigencia: Del 16/07/2025 al 19/12/2026\n\nBeneficio: Tenes 20% de ahorro + 5% de ahorro a través de APPLE PAY y GPAY y hasta 18 cuotas sin intereses\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 18 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, MasterCard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/ALEMANIA_136X96104eea50-ccaa-4213-9c92-7d0aed099cba.png",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16134&c=30922",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "📱 Tecnología",
-    "discount_percent": 25,
-    "days": [
-      "Todos"
-    ],
-    "installments": 18,
-    "validity": "Hasta El 19 de diciembre de 2026",
     "expired": false
   },
   {
@@ -13503,7 +13434,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "🏠 Hogar",
+    "category": "Otros",
     "discount_percent": 30,
     "days": [
       "Todos"
@@ -13585,24 +13516,6 @@
     "expired": false
   },
   {
-    "id": "itau-018ee145",
-    "title": "Zara Home",
-    "desc": "10 Cuotas sin intereses con 20 %\n\nEl sábado 19 diciembre de 2026. Pagando con tus tarjetas de crédito Itaú VISA INFINITE y AMEX PLATINUM. Tenes 20% de reintegro y hasta 10 cuotas sin intereses. Tope de compra Gs. 2.000.000.\n\nVigencia: Del 18/12/2025 al 19/12/2026\n\nBeneficio: Tenes 20% de reintegro y hasta 10 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 10 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/Zarahome_136x96e1b78e30-c587-46d1-a3ae-ea66534d9407.png",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16882&c=31559",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "Otros",
-    "discount_percent": 20,
-    "days": [
-      "Sábado"
-    ],
-    "installments": 10,
-    "validity": "Del 18/12/2025 al 19/12/2026",
-    "expired": false
-  },
-  {
     "id": "itau-ae0d1637",
     "title": "Casa Pro",
     "desc": "30 % Hasta con 6 Cuotas sin intereses\n\nDel 5 de septiembre al 31 de diciembre de 2026. Pagando con tarjetas de crédito Itaú. Tenes hasta 30% de descuento en caja + hasta 6 cuotas sin intereses. Aplica en líneas de pisos, porcelanatos, griferías y losas.\n\nVigencia: Del 19/06/2025 al 31/12/2026\n\nBeneficio: Tenes hasta 30% de descuento en caja + hasta 6 cuotas sin intereses\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
@@ -13654,24 +13567,6 @@
     ],
     "installments": 10,
     "validity": "Del 15/12/2025 al 24/12/2026",
-    "expired": false
-  },
-  {
-    "id": "itau-1561ad3a",
-    "title": "Zora",
-    "desc": "6 Cuotas sin intereses con 25 % Hasta\n\nDel 14 al 19 de diciembre 2026. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro con tarjeta de crédito Itaú + 5% pagando con GPAY y APPLE PAY + hasta 6 cuotas sin intereses\n\nVigencia: Del 05/11/2026 al 19/12/2026\n\nBeneficio: Tenes 20% de ahorro con tarjeta de crédito Itaú + 5% pagando con GPAY y APPLE PAY + hasta 6 cuotas sin intereses\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/logo.136x9689ddb638-c9a5-4718-a003-3f5ae874afff.png",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16940&c=31928",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "📱 Tecnología",
-    "discount_percent": 25,
-    "days": [
-      "Todos"
-    ],
-    "installments": 6,
-    "validity": "Del 05/11/2026 al 19/12/2026",
     "expired": false
   },
   {
@@ -14923,24 +14818,6 @@
     "expired": false
   },
   {
-    "id": "itau-8adde624",
-    "title": "CEDIVEP",
-    "desc": "10 Cuotas sin intereses con tarjeta de crédito\n\nDel 14 al 19 diciembre 2026. Pagando con tus tarjetas de crédito Itaú. Tenes hasta 10 cuotas sin intereses.\n\nVigencia: Del 06/08/2026 al 19/12/2026\n\nBeneficio: Tenes hasta 10 cuotas sin intereses\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 10 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/cedivep136x963901323a-b52d-4918-a3bd-9e94ee323188.png",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=17038&c=32044",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "Otros",
-    "discount_percent": null,
-    "days": [
-      "Todos"
-    ],
-    "installments": 10,
-    "validity": "Del 06/08/2026 al 19/12/2026",
-    "expired": false
-  },
-  {
     "id": "itau-2b23d0bd",
     "title": "Condor",
     "desc": "15 % con 6 Cuotas sin intereses\n\nDel 15 de octubre al 31 de diciembre 2026. Pagando con tus tarjetas de crédito Itaú. Tenes 15% de ahorro con Tarjeta de Crédito + Hasta 6 cuotas sin intereses. Aplica a gondola en shopping del sol.\n\nVigencia: Del 16/10/2026 al 31/12/2026\n\nBeneficio: Tenes 15% de ahorro con Tarjeta de Crédito + Hasta 6 cuotas sin intereses.\n\nBases y condiciones: Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
@@ -15031,24 +14908,6 @@
     "expired": false
   },
   {
-    "id": "itau-9b936c0f",
-    "title": "PIK",
-    "desc": "20 % con tarjeta de crédito\n\n20% de reintegro con tus tarjetas de crédito Itaú. Pagando a través del POS de Pik. El 18 y 19 de diciembre de 2026. Tope de compra de Gs. 1.500.000 por día, por cuenta/tarjeta.\n\nVigencia: Del 21/07/2026 al 19/12/2026\n\nBeneficio: 20% de reintegro con tus tarjetas de crédito Itaú\n\nBases y condiciones: Aplica para compras realizadas a través del POS de Pik en comercios adheridos a la promoción. Conocé los comercios en www.pik.com.py. Beneficio exclusivo para compras con tarjetas de crédito Itaú. Reintegro final en el extracto de hasta Gs. 300.000 por día, por cuenta/tarjeta. El reintegro será acreditado en el extracto de la tarjeta dentro de las 48 horas hábiles. No incluye tarjetas pre-pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Intervoladas, American Express Platinum, Gold y Green y Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Advantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/PIK.136X9630bd160b-aaf0-4437-8d2f-82a31d71f7f1.png",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16184&c=31574",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "Otros",
-    "discount_percent": 20,
-    "days": [
-      "Todos"
-    ],
-    "installments": null,
-    "validity": "Del 21/07/2026 al 19/12/2026",
-    "expired": false
-  },
-  {
     "id": "itau-eaa0eb0d",
     "title": "Nueva Americana",
     "desc": "20 % con 6 Cuotas sin intereses\n\nHasta el 26 de diciembre de 2026. Pagando con tus tarjetas de crédito Itaú. Tenés 20% de ahorro y hasta 6 cuotas sin intereses. Aplica los días sábados al local de palma y en mariano.\n\nVigencia: Del 06/07/2024 al 26/12/2026\n\nBeneficio: 20% de ahorro y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
@@ -15083,24 +14942,6 @@
     ],
     "installments": null,
     "validity": "Del 11 de julio al 27 de diciembre 2026",
-    "expired": false
-  },
-  {
-    "id": "itau-29d22d32",
-    "title": "E-Cycles",
-    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 14 al 19 de diciembre 2026. Pagando con tus tarjetas de crédito Itaú. Tenés 20% de ahorro + 5% pagando con GPAY y APPLE PAY y hasta 6 cuotas sin intereses. Aplica 10% bicicletas Look y Felt.\n\nVigencia: Del 13/08/2024 al 19/12/2026\n\nBeneficio: Tenés 20% de ahorro + 5% pagando con GPAY y APPLE PAY y hasta 6 cuotas sin intereses\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/logo_ecycles_136x96.png",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=15193&c=30391",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "🏋️ Deportes y fitness",
-    "discount_percent": 25,
-    "days": [
-      "Todos"
-    ],
-    "installments": 6,
-    "validity": "Del 13/08/2024 al 19/12/2026",
     "expired": false
   },
   {
@@ -17089,6 +16930,24 @@
     "expired": false
   },
   {
+    "id": "itau-250bd995",
+    "title": "Ondazul",
+    "desc": "20 % con 6 Cuotas sin intereses\n\nDel 20 al 23 de diciembre de 2026. Pagando con tus tarjetas de crédito Itaú. Tenés 20% de reintegro y hasta 6 cuotas sin intereses. TOPE DE COMPRA por Rubro, por mes, por cuenta Gs. 1.000.000.\n\nVigencia: Del 10/07/2025 al 23/12/2026\n\nBeneficio: 20% de reintegro y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/ondazul.136x96f9fd6826-5cb7-43da-a96c-e1a327682dc2.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16446&c=31744",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 20,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 10/07/2025 al 23/12/2026",
+    "expired": false
+  },
+  {
     "id": "itau-b045cd15",
     "title": "Vivare Decor",
     "desc": "20 % con 10 Cuotas sin intereses\n\nDel 17 de junio al 31 de diciembre 2026. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro y hasta 10 cuotas sin intereses.\n\nVigencia: Del 21/07/2026 al 31/12/2026\n\nBeneficio: Tenes 20% de ahorro y hasta 10 cuotas sin intereses.\n\nBases y condiciones: Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 10 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones. NOVEDADES CRISTIAN: 10% APLICA EN INDUMENTARIA.",
@@ -17232,6 +17091,24 @@
     ],
     "installments": 6,
     "validity": "Hasta el 31 de diciembre 2026",
+    "expired": false
+  },
+  {
+    "id": "itau-a2e53f17",
+    "title": "Tiquiland",
+    "desc": "20 % con 6 Cuotas sin intereses\n\nDel 20 al 23 de diciembre de 2026. Pagando con tus tarjetas de crédito Itaú. Tenés 20% de reintegro y hasta 6 cuotas sin intereses. TOPE DE COMPRA por Rubro, por mes, por cuenta Gs. 1.000.000.\n\nVigencia: Del 21/12/2025 al 23/12/2026\n\nBeneficio: 20% de reintegro y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/tiquiland_136x96.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16887&c=30835",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 20,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 21/12/2025 al 23/12/2026",
     "expired": false
   },
   {
@@ -19762,24 +19639,6 @@
     ],
     "installments": null,
     "validity": "Hasta el 14 de octubre de 2027",
-    "expired": false
-  },
-  {
-    "id": "continental-902467a6",
-    "title": "Framafix",
-    "desc": "Todos los días, en Framafix. \n- 12 cuotas sin intereses pagando con las tarjetas de crédito Continental exclusivamente a través del POS Dinelco.\n\n\nLímites de compras:\n- Cuotas sin intereses con límite de compra mensual de Gs. 50.000.000 por cuenta de tarjeta.\n\n\nAplica únicamente para compras presenciales de pisos vinílicos y pisos flotantes de madera MDF. No aplica para pagos a través de POS Virtual. \n\nVigente hasta el 19 de diciembre del 2026.\n\n(*) No participan las tarjetas Pre-Pagas, Gourmet Card ni Cabal. No acumulable con otras promociones.\n\n(**) El Banco Continental S.A.E.C.A. se reserva el derecho de modificar o dar por finalizada la continuidad de esta u otra promoción en cualquier momento, de manera unilateral, sin incurrir en reclamo alguno por parte del cliente.\n \n(***) Beneficio exclusivo para clientes del Banco Continental y para uso personal de los mismos. \n\n() Para beneficiarse de la promoción, la factura del producto o servicio adquirido deberá ser emitida a nombre del titular o adicional de la tarjeta con la cual se abonó el pago.",
-    "img": "https://www.bancontinental.com.py/uploads/ad9227b4_f4ba_46ea_b683_faa0b4f41969_c265860bb1.jpeg",
-    "href": "",
-    "bankId": "continental",
-    "bankShort": "Continental",
-    "bankColor": "#3B82F6",
-    "category": "🏠 Hogar",
-    "discount_percent": null,
-    "days": [
-      "Todos"
-    ],
-    "installments": 12,
-    "validity": "Hasta el 19 de diciembre del 2026",
     "expired": false
   },
   {
