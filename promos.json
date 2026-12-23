@@ -3650,25 +3650,6 @@
     "expired": false
   },
   {
-    "id": "basa-1933b80b",
-    "title": "CLUB LIBERTAD",
-    "desc": "10% / 20% de reintegro\nTarjetas: Afinidad Club Libertad que realicen compras en los rubros de Supermercados y Locales\nDías: Todos los días\nVigencia: Para partidos del torneo local",
-    "img": "",
-    "href": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/noviembre%202026/Club%20libertad.pdf",
-    "bankId": "basa",
-    "bankShort": "BASA",
-    "bankColor": "#F59E0B",
-    "category": "🛒 Supermercados",
-    "validity": "Para partidos del torneo local",
-    "discount_percent": 10,
-    "days": [
-      "Todos"
-    ],
-    "reimbursement_time": "24 a 72 horas hábiles",
-    "installments": null,
-    "expired": false
-  },
-  {
     "id": "basa-c946731f",
     "title": "DAMAT, PENTI Y KIDS ATELIER",
     "desc": "20% / 25% de reintegro\nTarjetas: Basa MasterCard Oro, MasterCard Black y Visa Signature. ▪ Tope de compra mensual para el Reintegro GS 2.000.000.- por cuenta de tarjeta para la Basa MasterCard Oro\nDías: Todos los días\nVigencia: Todos los días hasta el 30 de junio de 2027",
@@ -4246,6 +4227,25 @@
     ],
     "installments": 12,
     "discount_percent": null,
+    "expired": false
+  },
+  {
+    "id": "basa-dfbe63ff",
+    "title": "GUMA STORE",
+    "desc": "10% de reintegro\nTarjetas: Afinidad Club Libertad que realicen compras en GUMA STORE\nDías: Todos los días\nVigencia: Todos los días hasta el 30 de junio de 2027",
+    "img": "",
+    "href": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/REINTEGRO%20EXTENSION%202027/guma%20store.pdf",
+    "bankId": "basa",
+    "bankShort": "BASA",
+    "bankColor": "#F59E0B",
+    "category": "Otros",
+    "validity": "Hasta el 30 de junio de 2027",
+    "discount_percent": 10,
+    "days": [
+      "Todos"
+    ],
+    "reimbursement_time": "24 a 72 horas hábiles",
+    "installments": null,
     "expired": false
   },
   {
@@ -4936,16 +4936,16 @@
     "expired": false
   },
   {
-    "id": "basa-55762a01",
+    "id": "basa-4dc5357a",
     "title": "Mi Enex",
-    "desc": "MasterCard Black y Visa Signature: 25% · Todos los días hasta el 31 de diciembre 2026\nlas demás tarjetas de crédito: 20% · Todos los miércoles hasta el 31 de diciembre de 2026",
+    "desc": "MasterCard Black y Visa Signature: 25% · Todos los días hasta el 30 de junio 2027\nlas demás tarjetas de crédito: 20% · Todos los miércoles hasta el 30 de junio de 2027",
     "img": "",
-    "href": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/noviembre%202026/BASES%20Y%20CONDICIONES%20ENEX%202026.pdf",
+    "href": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/REINTEGRO%20EXTENSION%202027/ENEX%202027.pdf",
     "bankId": "basa",
     "bankShort": "BASA",
     "bankColor": "#F59E0B",
     "category": "⛽ Combustible",
-    "validity": "Hasta el 31 de diciembre 2026",
+    "validity": "Hasta el 30 de junio 2027",
     "discount_percent": 25,
     "days": [
       "Todos"
@@ -13264,24 +13264,6 @@
     "expired": false
   },
   {
-    "id": "itau-250c8c32",
-    "title": "Entre Hilos",
-    "desc": "6 Cuotas sin intereses con 30 % Hasta\n\nDel 21 al 22 de diciembre 2026. Pagando con tus tarjetas de credito Itau. Tenes 25% de ahorro + 5% pagando con GPAY y APPLE PAY + hasta 6 cuotas sin intereses.\n\nVigencia: Del 17/12/2026 al 22/12/2026\n\nBeneficio: Tenes 25% de ahorro + 5% pagando con GPAY y APPLE PAY + hasta 6 cuotas sin intereses.\n\nBases y condiciones: Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/entrehilos.136x96d995c538-6713-4f38-8596-010782daafa1.png",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=17093&c=31598",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "📱 Tecnología",
-    "discount_percent": 30,
-    "days": [
-      "Todos"
-    ],
-    "installments": 6,
-    "validity": "Del 17/12/2026 al 22/12/2026",
-    "expired": false
-  },
-  {
     "id": "itau-3e6d79ad",
     "title": "Maquicenter",
     "desc": "10 Cuotas sin intereses con tarjeta de crédito\n\nDel 24 de agosto al 31 de diciembre de 2026. Pagando con tus tarjetas de crédito Itaú. Tenés hasta 10 cuotas sin intereses.\n\nVigencia: Del 05/12/2022 al 31/12/2026\n\nBeneficio: hasta 10 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 10 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del POS de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, MasterCard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
@@ -13765,42 +13747,6 @@
     ],
     "installments": 6,
     "validity": "Del 09/10/2026 al 28/12/2026",
-    "expired": false
-  },
-  {
-    "id": "itau-db9426dc",
-    "title": "Cher",
-    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nEl 22 de diciembre de 2026. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro + 5% pagando con APPLE PAY y GPAY y hasta 6 cuotas sin intereses.\n\nVigencia: Del 20/10/2026 al 22/12/2026\n\nBeneficio: Tenes 20% de ahorro + 5% pagando con APPLE PAY y GPAY y hasta 6 cuotas sin intereses.\n\nBases y condiciones: Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/mariacher136x96d3e788c3-c447-480e-81ea-9c675ed7c2bf.png",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=17073&c=1163",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "📱 Tecnología",
-    "discount_percent": 25,
-    "days": [
-      "Martes"
-    ],
-    "installments": 6,
-    "validity": "El 22 de diciembre de 2026",
-    "expired": false
-  },
-  {
-    "id": "itau-933b77aa",
-    "title": "Cloetas",
-    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nEl 22 de diciembre de 2026. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro + 5% pagando con APPLE PAY y GPAY y hasta 6 cuotas sin intereses.\n\nVigencia: Del 20/10/2026 al 22/12/2026\n\nBeneficio: Tenes 20% de ahorro + 5% pagando con APPLE PAY y GPAY y hasta 6 cuotas sin intereses.\n\nBases y condiciones: Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/logo.136X964dbced84-0a07-4470-89a4-68a80eb31c28.png",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=17073&c=31919",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "📱 Tecnología",
-    "discount_percent": 25,
-    "days": [
-      "Martes"
-    ],
-    "installments": 6,
-    "validity": "El 22 de diciembre de 2026",
     "expired": false
   },
   {
@@ -14674,6 +14620,24 @@
     "expired": false
   },
   {
+    "id": "itau-9325d0b9",
+    "title": "Shell",
+    "desc": "25 % con tarjeta de crédito\n\nEl 24 y 31 de diciembre de 2026. 25% de REINTEGRO con tu tarjeta de Crédito. Tarjetas Clásicas, Oro y Premium: tope de carga de Gs. 300.000 por tarjeta de crédito. Tarjetas Personal Bank: tope de carga de Gs. 500.000 por tarjeta de crédito. No incluye tarjetas pre – pagas. Consultar Estaciones Adheridas en www.itau.com.py/Paginas/sobreitau_informes.\n\nVigencia: Del 30/04/2026 al 31/12/2026\n\nBeneficio: 25% de reintegro con tu tarjeta de Crédito\n\nBases y condiciones: Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/SHELL_136X9614e4550d-17ba-4a0d-bf20-f572b2640301.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16981&c=31291",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "⛽ Combustible",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 30/04/2026 al 31/12/2026",
+    "expired": false
+  },
+  {
     "id": "itau-bad03a37",
     "title": "Touring y Automóvil Club Paraguayo",
     "desc": "10 Cuotas sin intereses con tarjeta de crédito\n\nDel 25 de junio hasta el 31 de diciembre 2026. Pagando con tus tarjetas de crédito Itaú. Tenes hasta 10 cuotas sin intereses.\n\nVigencia: Del 26/06/2026 al 31/12/2026\n\nBeneficio: Tenes hasta 10 cuotas sin intereses.\n\nBases y condiciones: Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 10 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
@@ -14746,6 +14710,24 @@
     "expired": false
   },
   {
+    "id": "itau-6a547dd9",
+    "title": "Villa Morra Shopping",
+    "desc": "6 Cuotas sin intereses con tarjeta de crédito\n\nEl 23 de diciembre 2026. Pagando con tus tarjetas de crédito Itaú. Tenes 6 cuotas sin intereses. Aplica en comercios adheridos.\n\nVigencia: Del 22/12/2026 al 23/12/2026\n\nBeneficio: Tenes 6 cuotas sin intereses.\n\nBases y condiciones: Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/Villa Morra.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=17095&c=30271",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "🛍️ Compras",
+    "discount_percent": null,
+    "days": [
+      "Miércoles"
+    ],
+    "installments": 6,
+    "validity": "El 23 de diciembre 2026",
+    "expired": false
+  },
+  {
     "id": "itau-160ccef8",
     "title": "Decodepot",
     "desc": "10 Cuotas sin intereses con 20 %\n\nEl 24 noviembre al 24 diciembre de 2026. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro y hasta 10 cuotas sin intereses. No aplica para reservas del 24, 25 y 31 de dic. Aplica a nuevos eventos. Tope de compra Gs. 20.000.000.\n\nVigencia: Del 20/08/2024 al 24/12/2026\n\nBeneficio: Tenes 20% de ahorro y hasta 10 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 10 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
@@ -14797,24 +14779,6 @@
     ],
     "installments": 10,
     "validity": "Hasta el 31 de diciembre 2026",
-    "expired": false
-  },
-  {
-    "id": "itau-680bc45d",
-    "title": "Gino Ventori",
-    "desc": "6 Cuotas sin intereses con 30 % Hasta\n\nDel 21 al 22 de diciembre de 2026. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro + 10% APPLE PAY y GPAY y hasta 6 cuotas sin intereses.\n\nVigencia: Del 01/04/2025 al 22/12/2026\n\nBeneficio: Tenes 20% de ahorro + 10% APPLE PAY y GPAY y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/Gino_Ventori_136x96.jpg",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16145&c=1049",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "📱 Tecnología",
-    "discount_percent": 30,
-    "days": [
-      "Todos"
-    ],
-    "installments": 6,
-    "validity": "Del 01/04/2025 al 22/12/2026",
     "expired": false
   },
   {
@@ -15664,39 +15628,1623 @@
     "expired": false
   },
   {
+    "id": "itau-600e1bd8",
+    "title": "Punta del Este AMEX",
+    "desc": "25 % Hasta con tarjeta de crédito\n\nCon tus tarjetas AMEX tenes beneficios en Punta! Tenes 15% de descuento en Restaurante Parada 30, un sector exclusivo de playa, deportes y wellness. 25% de descuento en restaurantes de Manantiales y José Ignacio ( Majuga, Alcanflor Playa, Tres Destino Sushi y No me Olvides ). Aplican topes de reintegro.\n\nVigencia: Del 26/12/2019 al 28/02/2027\n\nBeneficio: Tenes hasta 25% de ahorro\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/americanexpress136x961c7c9b36-fd1c-4a0c-b263-1f5596daf564.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=11401&c=32169",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "🍽️ Gastronomía",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 26/12/2019 al 28/02/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-d94d02ac",
+    "title": "FREDDO",
+    "desc": "2x1 con tarjeta de crédito\n\n2x1 Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales\n\nVigencia: Del 15/12/2018 al 28/02/2027\n\nBeneficio: 2x1\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/FREDDO136X9698305986-4b70-488b-9848-8d6cb8d055e1.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=10910&c=32128",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": null,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-44203050",
+    "title": "IL BELVEDERE",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/ILBELVEDERE136X9611c18913-586b-454d-bcb2-0513badbc933.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32134",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-bae7687e",
+    "title": "LA CAVA",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/LACAVA136X96e2a5cdbb-4866-4211-8fcd-12c883edba45.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32136",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-a4ac9699",
+    "title": "LA TABERNA",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/LATABERNA136X969b5cc950-84d4-4072-8d2c-1dfea7af5618.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32138",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "🍽️ Gastronomía",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-25cf26f4",
+    "title": "LIGHTHOUSE",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/LIGHTHOUSERESTAURANTE136X9625b7c098-941b-46d6-92a8-d6def0c3fd77.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32139",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-e5b1f651",
+    "title": "MI PIACE",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/MIPIACE136X9661f97351-b574-4d57-b533-cff613a8d2e5.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32142",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-7683e94a",
+    "title": "MIABISTRO",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/MIABISTRO136X96709ecedd-74a9-4923-bd95-30ab9ee28800.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32143",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "🍽️ Gastronomía",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-fa157154",
+    "title": "MIRO",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/MIRO136X964c9a74c6-850a-48b0-b13f-bc390b59a2f7.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32144",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-97029742",
+    "title": "MISUSHI",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/MISUSHI136X96240cea3f-be40-4c1d-86a9-0c3569a6ba1b.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32145",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "🍽️ Gastronomía",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-66f662e8",
+    "title": "VIRAZON",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/VIRAZON136X96cc0b9574-fd0c-4d3d-90b3-59f7dc72c9ea.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32158",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
     "id": "itau-2f5f2e8d",
     "title": "Almacen De Pizzas",
-    "desc": "25 % Hasta con tarjeta de crédito\n\n15% de ahorro Todos los días con tarjetas de débito Volar y todas las tarjetas de crédito Itaú emitidas en Uruguay y en la región. 20% de ahorro Todos los días con tarjetas de crédito Platinum. 25% de ahorro Todos los días con tarjetas de crédito y débito Personal Bank, Private Bank, Infinite y Black.\n\nVigencia: Del 15/12/2021 al 31/01/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
     "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/AlmacenDePizzas.png",
     "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=30022",
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
     "category": "🛒 Supermercados",
-    "discount_percent": 25,
+    "discount_percent": 15,
     "days": [
       "Todos"
     ],
     "installments": null,
-    "validity": "Del 15/12/2021 al 31/01/2027",
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-6c0cf154",
+    "title": "HASAMI",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/HASAMI136X96d48b103a-edfa-4122-8999-cf49880b1567.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32131",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-45dc5834",
+    "title": "IL BARETTO",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/ILBARETTO136X963e6ef8a5-51a8-47f6-9d78-987a3ffc7989.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32133",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-d375fd45",
+    "title": "MONTAUK",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/MONTAUK136X96f250b7e4-d3da-463a-b30a-ff48ea98b9a2.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32146",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-6655afa5",
+    "title": "NARAKAN",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/NARAKAN136X96fb964f3f-dc22-4acc-9344-ff04cdd62864.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32148",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-ab209a30",
+    "title": "OLIVIA",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/OLIVIA136X967d94e956-98f3-47a2-86a6-eb61d0a71127.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32150",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-2abe6484",
+    "title": "PROITA CANTINA",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/PROITACANTINA136X965df292cd-71e8-4581-8c92-20c2e054fb35.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32153",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-15c15412",
+    "title": "SANTA LEONCINA",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/SANTALEONCIA136X966134f63f-95f9-46ae-a132-9d0d817d27f9.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32154",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-ce65c9a6",
+    "title": "SUSHIMI",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/SUSHIMI136X969570deaf-4282-440e-b306-9dd2c8e88ae7.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32155",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "🍽️ Gastronomía",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-97fb2405",
+    "title": "WATASHI",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/WATASHI136X9679a3aa16-a27f-4e39-87b3-10cb1ed54eb2.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32159",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-79b09240",
+    "title": "YATCH CLUB URUGUAYO",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/YATCHCLUBURUGUAYO136X9607befbb9-d3bd-4cd0-b887-232cb72e4f72.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32160",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-b5bb57ea",
+    "title": "ZUNINO",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/ZUNINO136X9616553366-bd8b-4cf9-b0fb-d08b1450a8dd.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32161",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-e8359398",
+    "title": "LA SUSANA",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/LASUSANA136X96542f58b6-b83e-4682-bd12-7ea7dd6d1987.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32166",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-0883ee03",
+    "title": "Casa Astigarraga",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/astigarraga_136x96f75ed4f7-032d-488f-a4e8-3112023d9f46.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=31276",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-7a459cc8",
+    "title": "Crepas",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/crepas_logo_136x96.jpg",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=30515",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-36235fe5",
+    "title": "BUNGALOW SUIZO",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/BUNGALOWSUIZO136X96bcb1e82e-ea3b-4da6-8fb8-41e49378c0d7.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32121",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-541db029",
+    "title": "CAFE DE LA MANSA ZUNINO",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/CAFEDELAMANSAZUNINO136X96e446e2b3-75ba-4816-866a-86f4c1e07b61.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32122",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "🍽️ Gastronomía",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-b5f04219",
+    "title": "CANTINA DEL VIGIA",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/CANTINADELVIGIA136X96b84a3c67-e2ee-45db-9a81-9fce3944b581.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32123",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-64f219ab",
+    "title": "ANIMA",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/ANIMA136X96195620a2-20c8-4cbc-9f7c-e073740f96b1.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32176",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-6c8c8556",
+    "title": "RIZOMA",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/RIZOMA136X96d3753c2f-c212-48db-82fd-63c154609ddb.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32177",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-560692a2",
+    "title": "LIBROS LIBROS",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/LIBROSLIBROS136X964c380e92-cc71-438f-9834-5f7768870a9b.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32178",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-070a0a15",
+    "title": "BETTYS",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/BETTYS136X9694e85b44-e745-45c0-9f2b-c8cf1ab5a118.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32205",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-a33b9551",
+    "title": "BALLENEROS",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/BALLENEROS136X965d8a098e-c948-4836-9649-4f5b3a06d138.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32207",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-0344a10c",
+    "title": "ARENAS",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/ARENAS136X96aa5c7613-c9b3-4521-a1f3-a8986738879a.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32208",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-6a066b42",
+    "title": "Sushi Club",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/Sushiclub_136x967b210ee2-b011-4aa9-9550-daf639668ccc.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=1175",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "🍽️ Gastronomía",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-42027faf",
+    "title": "PICNIQUERIA",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/PICNIQUERIA136X96b3227da7-b1d2-480a-9a22-ab124a4b0e01.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32152",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-1f52305e",
+    "title": "HARVEST",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/HARVEST136X9645d690ad-3a49-4c71-a8ab-1edf415d1609.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32130",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-7f869f24",
+    "title": "EL ABRAZO",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/ELABRAZO136X9681a27c06-892c-4aa4-a22f-817f011d9867.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32164",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-20191373",
+    "title": "PARADOR LA HUELLA",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/LAHUELLAPARADOR136X9652faecff-db9d-4056-a95a-7b9d8b9c7264.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32165",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-69f9f4e8",
+    "title": "ANTONINO",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/ANTONINO136X96122d22b8-8b3f-4d30-a4ac-2e1993a0d659.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32117",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-bd414167",
+    "title": "ATREVIDA",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/ATREVIDA136X964d0440fd-a7fa-49cd-bdea-2b35999772c7.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32118",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-78afb95d",
+    "title": "Starbucks",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/Starbucks136X962aaf6a74-4754-4752-a0d9-13ad491cab5f.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=31415",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "🍽️ Gastronomía",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-fd813331",
+    "title": "BE TRUE",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/BETRUE136X962eead774-f679-4877-82c2-3f4def8856fd.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32119",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-cbaeb827",
+    "title": "BOULEVARD DE LAS PALMERAS",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/BOULEVARDDELASPALMERAS136X966fc54498-7832-455a-9620-ba83319149a0.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32120",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-fb886e0b",
+    "title": "EL SECRETO",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/ELSECRETO136X976641b2199-d878-4b16-8ec1-e6f332336a1b.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32126",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-4e19ec1d",
+    "title": "FRANCES.CO",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/FRANCES.CO136X96610e006c-1317-446e-885a-276171a216f9.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32127",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-ab5a0e6f",
+    "title": "LA COLMENA",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/LACOLMENA136X96a4300360-39bf-4aff-a39c-f6ba34b5a988.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32170",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-788b26ad",
+    "title": "UNIDO",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/UNIDO136X962623c629-5803-44ea-8d5c-1ec01e81597a.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32171",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-eeffe700",
+    "title": "VINOS DEL MUNDO",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/VINOSDELMUNDO136X96d0de21c8-1f17-4e22-b040-0c8d712c098f.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32172",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-179a03be",
+    "title": "MERCADO VERDE",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/MERCADOVERDE136X96fccbd81d-d0e4-4711-b449-4777da959be1.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32173",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-1041c64c",
+    "title": "DEGUARDA",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/DEGUARDA136X96a14ca4c7-264c-4ae3-b992-8cd1dcaceed2.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32174",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-fe5994aa",
+    "title": "BROTE",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/BROTE136X966e9df350-315a-42a3-8b10-19ce59e032ec.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32175",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-8e9b1b3c",
+    "title": "CHIVIPIZZA",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/CHIVIPIZZA136X965ebe24a4-6c9a-4585-86d0-b954d4c0435f.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32196",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "🍽️ Gastronomía",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-091bd5e3",
+    "title": "CERRO DEL TORO",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/CERRODELTORO136X962d99e083-5e36-49c5-9c40-257db5b60aa9.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32197",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-c4ff28eb",
+    "title": "CASA VILARO",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/CASAVILARO136X968834a26d-f5a6-4f71-a1de-b9d344e3e9e0.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32198",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-be4d2c6b",
+    "title": "CASA ITAU",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/CASAITAU136X969dcf92c6-d32f-4b9c-b9f3-c2bde95bbcdc.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32199",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-fad99166",
+    "title": "CANTINA DEL MAR",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/CANTINADEMAR136X96b2f32fec-90f7-4fbb-8b64-0de43e431c0f.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32200",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-363d5a54",
+    "title": "CAFE EL TESORO",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/CAFEELTESORO136X9633bab0be-fe6f-4871-80ba-9c24a3b50d00.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32201",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "🍽️ Gastronomía",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-a729b9e6",
+    "title": "BLEND",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/BLEND136X96472a7ab5-3339-427e-898b-4006b29c3fe9.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32202",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-9eb3d7a1",
+    "title": "SUKI",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/SUKI136X96833628a0-55e1-4a2a-849a-efb3e31cdf42.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32180",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-2c63f8b6",
+    "title": "ALISON PIZZA",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/ALISONPIZZA136X967f5e8038-143e-4531-80ef-16542deeb742.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32203",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "🍽️ Gastronomía",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-edfb4ba6",
+    "title": "ALISON CAFE",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/ALISONCAFE136X09621adbaf6-992e-4bff-a380-88a38bf522f4.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32209",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "🍽️ Gastronomía",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-230ad557",
+    "title": "BIGOTE",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/BIGOTE136X96c2de70e3-7cd1-47d9-bbc3-e003cf308c5d.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32204",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-b340aa82",
+    "title": "PARADOR BIKINI",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/PARADORBIKINIc6b735f4-77cf-4428-aef9-95ae095405b5.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32181",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-22a5944d",
+    "title": "PARADA BARRA",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/PARADABARRA136X96876f8d59-ee4a-4a23-b6dd-137952f22c61.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32182",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-c63cce5b",
+    "title": "OVO",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/OVORESTAURANTE136X9633631581-12ae-4cde-9352-e34dae4ac2e5.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32183",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-ad92e28d",
+    "title": "NARBONA",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/NARBONA136X96b29ec522-b45b-4b99-b11c-ae6324d5402d.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32184",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-28fa0f75",
+    "title": "NAMM",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/NAMM136X9657a209cb-528e-48a1-9430-237455191eaa.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32185",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-69bd031c",
+    "title": "KOFFEE SKATES",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/KOFFESKATES136X96c6ea96ae-5e47-4323-a731-5a6b00d2699a.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32186",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-2d0b7c5b",
+    "title": "HOY",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/HOY136X96de5d1802-2c45-4e0d-992a-c8e597b796d8.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32187",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-6dc4615c",
+    "title": "HOLA QUE TAL",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/HOLAQUETAL136X961aad9255-5c18-4661-80b0-f231941ab046.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32188",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-2d7632a2",
+    "title": "FLAMA",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/FLAMA136X96078b6a6c-c6ce-4cb8-ab9f-8c1d9e399c91.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32189",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-e9fe0d47",
+    "title": "ELMO",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/ELMO136X96d2deccb1-7aaa-4072-ae7a-7660cef373de.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32190",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-5895b4cf",
+    "title": "DOS HERMANAS",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/DOSHERMANAS136X96c9846a62-7eea-4f7c-9ad6-c0dfd8e154cd.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32191",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-8158220d",
+    "title": "DELISS",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/DELISS136X969be98f8e-e69f-4c46-9322-b37d0b3cfd62.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32192",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-129398a2",
+    "title": "CURADO",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/CURADO136X966a2683c3-ab24-44ee-ab93-d24e6ae95538.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32193",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-d8db17e3",
+    "title": "CRUDO",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/CRUDO136X96fe7f7e87-52a5-4957-ad18-356f321310d7.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32194",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-e489a03a",
+    "title": "CRUZ SUR",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/CRUZSUR136X96038aaa40-5965-4975-9d5a-7a26e80d0a2d.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32195",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-4c78540a",
+    "title": "AL FIN Y AL CABO MONTOYA",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/ALFINYALCABOMONTOYA136X969d1dd7b8-4dbb-4a20-911f-9c9f6d0c704a.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32211",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-20f0feaf",
+    "title": "MUELLE 3",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/MUELLE3136X967cd8e794-78a1-420e-a2cc-57937f14ed79.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32147",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-908d356e",
+    "title": "Casa Proa",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/casaproa_136x965c1e8be8-9c4d-4f03-bd0f-89eb9492a4aa.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=31316",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-e5255130",
+    "title": "PEZ GLOBO",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/PEZGLOBO136X961bbdecdb-418d-435c-a6fe-97a0db318aa0.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32151",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-7fa93da4",
+    "title": "TEODORO PUERTO",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/TEODOROPUERTO136X96f9cb0244-c27e-4d7f-9424-96644c94ee9e.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32156",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-435c69fb",
+    "title": "OLA POKE",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32163",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
     "expired": false
   },
   {
     "id": "itau-d6a6e67e",
     "title": "ABSTRAKTO",
-    "desc": "25 % Hasta con tarjeta de crédito\n\n15% de ahorro Todos los días con tarjetas de débito Volar y todas las tarjetas de crédito Itaú emitidas en Uruguay y en la región. 20% de ahorro Todos los días con tarjetas de crédito Platinum. 25% de ahorro Todos los días con tarjetas de crédito y débito Personal Bank, Private Bank, Infinite y Black.\n\nVigencia: Del 15/12/2021 al 31/01/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
     "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/ABSTRAKTO136X96fdd01ece-326c-4008-82a8-48984ef4598a.png",
     "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32116",
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
     "category": "Otros",
-    "discount_percent": 25,
+    "discount_percent": 15,
     "days": [
       "Todos"
     ],
     "installments": null,
-    "validity": "Del 15/12/2021 al 31/01/2027",
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-3ea40f48",
+    "title": "CAPRICCIOSA",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/CAPRICCIOSA136X965430b3a0-8c2d-4532-b5d1-aa2a4d39da5c.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32124",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-3af146a5",
+    "title": "EL VIRREY",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/ELVIRREY136X9665497bf5-f12c-4372-8efb-c3fa3355f7ff.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32179",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-ae07fb3b",
+    "title": "ALGO DE MI",
+    "desc": "15 % con tarjeta de crédito\n\n15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 15/12/2021 al 28/02/2027\n\nBeneficio: Beneficios Exclusivos\n\nBases y condiciones: No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/ALGODEMI136X96bf2a4fc9-277b-4dee-b4b3-1660fc8a09d5.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32210",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-13cb87b1",
+    "title": "Punta del Este",
+    "desc": "15 % con tarjeta de crédito\n\nPagando con tus tarjetas de crédito Itaú tenes beneficios en Punta! Revisa los comercios adheridos en https://www.itau.com.uy/inst/verano/maldonado.html Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.\n\nVigencia: Del 01/01/2027 al 28/02/2027\n\nBeneficio: Tenes beneficios en Punta!\n\nBases y condiciones: . Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/loguito.jpg",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=15761&c=1752",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "Otros",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": null,
+    "validity": "Del 1 de diciembre 2026 al 28 de febrero de 2027",
     "expired": false
   },
   {
@@ -19031,24 +20579,6 @@
     ],
     "installments": 12,
     "validity": "Hasta el 30 de abril de 2027",
-    "expired": false
-  },
-  {
-    "id": "continental-8fafc79e",
-    "title": "Mirno",
-    "desc": "Todos los días, en Mirno.\n- Hasta 12 cuotas sin intereses. Límite de compra mensual de hasta Gs. 50.000.000 por cuenta de tarjeta.\n\nVálido pagando con tarjetas de crédito Continental. Exclusivo en POS Dinelco.\n\nAplica únicamente para compras o pagos presenciales vía POS físico, con tarjeta física o QR. No aplica para pagos online, a través de links de pago o POS virtuales.\n\nVigente hasta el 22 de diciembre de 2026.\n\n(*) No participan las tarjetas Prepagas, Gourmet Card ni Cabal. No acumulable con otras promociones.\n\n(**) El Banco Continental S.A.E.C.A. se reserva el derecho de modificar o dar por finalizada la continuidad de esta u otra promoción en cualquier momento, de manera unilateral, sin incurrir en reclamo alguno por parte del cliente.\n\n(***) Beneficio exclusivo para clientes del Banco Continental y para uso personal de los mismos.\n\n() Para beneficiarse de la promoción, la factura del producto o servicio adquirido deberá ser emitida a nombre del titular o adicional de la tarjeta con la cual se abonó el pago.",
-    "img": "https://www.bancontinental.com.py/uploads/small_logo_mirno_edcf7da526.png",
-    "href": "",
-    "bankId": "continental",
-    "bankShort": "Continental",
-    "bankColor": "#3B82F6",
-    "category": "🏠 Hogar",
-    "discount_percent": null,
-    "days": [
-      "Todos"
-    ],
-    "installments": 12,
-    "validity": "Hasta el 22 de diciembre de 2026",
     "expired": false
   },
   {
@@ -22797,6 +24327,24 @@
     "expired": false
   },
   {
+    "id": "continental-4bbe192b",
+    "title": "Esplendor Joyería",
+    "desc": "Los jueves, en Esplendor Joyería.\n- 20% de descuento en caja.\n\nAdemás, todos los días:\n- Hasta 12 cuotas sin intereses. Límite de compra mensual de hasta Gs. 50.000.000 por cuenta de tarjeta.\n\nVálido pagando con tarjetas de crédito Continental. Exclusivo en POS Dinelco.\n\nAplica únicamente para compras o pagos presenciales vía POS físico, con tarjeta física o QR. No aplica para pagos online, a través de links de pago o POS virtuales.\n\nVigente hasta el 18 de diciembre de 2027.\n\n(*) No participan las tarjetas Cabal, Prepagas ni Gourmet Card. No acumulable con otras promociones.\n\n(**) El Banco Continental S.A.E.C.A. se reserva el derecho de modificar o dar por finalizada la continuidad de esta u otra promoción en cualquier momento, de manera unilateral, sin incurrir en reclamo alguno por parte del cliente.\n\n(***) Beneficio exclusivo para clientes del Banco Continental y para uso personal de los mismos.\n\n() Para beneficiarse de la promoción, la factura del producto o servicio adquirido deberá ser emitida a nombre del titular o adicional de la tarjeta con la cual se abonó el pago.",
+    "img": "https://www.bancontinental.com.py/uploads/small_LOGO_Esplendor_Fondo_Transparente02_6d168f69d1.png",
+    "href": "",
+    "bankId": "continental",
+    "bankShort": "Continental",
+    "bankColor": "#3B82F6",
+    "category": "👗 Moda",
+    "discount_percent": 20,
+    "days": [
+      "Jueves"
+    ],
+    "installments": 12,
+    "validity": "Hasta el 18 de diciembre de 2027",
+    "expired": false
+  },
+  {
     "id": "continental-2a3c47e6",
     "title": "Plastienvase",
     "desc": "Todos los jueves, en Plastienvase.\n\n- 20% de reintegro en el extracto, pagando con las tarjetas de crédito Continental exclusivamente a través del POS Dinelco. Límite de compras mensual de hasta Gs. 1.000.000 por cuenta de tarjeta.\n\n\nAplica únicamente para compras o pagos presenciales, vía POS físico. No aplica para pagos online, a través links de pagos o POS virtuales.\n\nVigente hasta el 04 de marzo del 2027\n\n(*) No participan las tarjetas Pre-Pagas, Gourmet Card ni Cabal. No acumulable con otras promociones.\n\n(**) El Banco Continental S.A.E.C.A. se reserva el derecho de modificar o dar por finalizada la continuidad de esta u otra promoción en cualquier momento, de manera unilateral, sin incurrir en reclamo alguno por parte del cliente.\n\n(***) Beneficio exclusivo para clientes del Banco Continental y para uso personal de los mismos.\n\n() Para beneficiarse de la promoción, la factura del producto o servicio adquirido deberá ser emitida a nombre del titular o adicional de la tarjeta con la cual se abonó el pago.",
@@ -23028,6 +24576,24 @@
     ],
     "installments": 12,
     "validity": "Hasta el 31 de diciembre del 2026",
+    "expired": false
+  },
+  {
+    "id": "continental-91687ab8",
+    "title": "Farmacias Energy",
+    "desc": "Los martes, en Farmacias Energy.\n- 10% de reintegro. Límite de compra semanal de hasta Gs. 500.000 por cuenta de tarjeta.\n\nVálido pagando con tarjetas de crédito Continental. Exclusivo en POS Dinelco.\n\nAplica únicamente para compras o pagos presenciales vía POS físico, con tarjeta física o QR. No aplica para pagos online, a través de links de pago o POS virtuales.\n\nNo aplica para inyectables de Tirzepatida.\n\nVigente hasta el 07 de diciembre de 2027.\n\nLocales adheridos:\n\nEnergy Mariano 1\n- Ruta Transchaco Km 10 casi E. Ayala.\n\nEnergy Drugstore Avda. San Martín\n- Avda. San Martín esq. Olegario Andrade.\n\nEnergy Galería\n- Avda. Santa Teresa casi Aviadores del Chaco.\n\nEnergy Drugstore Fernando de la Mora\n- Avda. Mcal. Estigarribia entre Zavala Cué.\n\nEnergy Drugstore Avda. España\n- Avda. España 2291 casi Venezuela.\n\nEnergy Drugstore Luque\n- Cnel. Oviedo esq. Capitán Insfrán.\n\nEnergy Acaray\n- Avda. San Blas esq. Tte. Rojas.\n\nEnergy Boquerón\n- Avda. Eugenio A. Garay esq. Aka Karaya.\n\nEnergy Félix Bogado\n- Avda. Félix Bogado esq. Paso Pucú.\n\nEnergy San Vicente\n- Avda. Gral. Santos casi Calle Asunción.\n\nEnergy Mariano 2\n- Ruta Transchaco esq. Cnel. Hermosilla.\n\n(*) No participan las tarjetas Prepagas, Gourmet Card ni Cabal. No acumulable con otras promociones.\n\n(**) El Banco Continental S.A.E.C.A. se reserva el derecho de modificar o dar por finalizada la continuidad de esta u otra promoción en cualquier momento, de manera unilateral, sin incurrir en reclamo alguno por parte del cliente.\n\n(***) Beneficio exclusivo para clientes del Banco Continental y para uso personal de los mismos.\n\n() Para beneficiarse de la promoción, la factura del producto o servicio adquirido deberá ser emitida a nombre del titular o adicional de la tarjeta con la cual se abonó el pago.",
+    "img": "https://www.bancontinental.com.py/uploads/small_logo_energy_0edef59ff6.png",
+    "href": "",
+    "bankId": "continental",
+    "bankShort": "Continental",
+    "bankColor": "#3B82F6",
+    "category": "💊 Salud y belleza",
+    "discount_percent": 10,
+    "days": [
+      "Martes"
+    ],
+    "installments": null,
+    "validity": "Hasta el 07 de diciembre de 2027",
     "expired": false
   },
   {
@@ -25497,24 +27063,6 @@
     ],
     "installments": null,
     "validity": "Hasta el 05 de mayo de 2027",
-    "expired": false
-  },
-  {
-    "id": "continental-bace9836",
-    "title": "Casa Bakunovich",
-    "desc": "Todos los jueves, en Casa Bakunovich. \n- 20% de reintegro en el extracto y todos los días, hasta 12 cuotas sin intereses pagando con las tarjetas de crédito Continental exclusivamente a través del POS Dinelco.\n \n\nLímites de compras: \n- Reintegros con límite de compra mensual de hasta Gs.1.000.000 por cuenta de tarjeta. \n- Cuotas sin intereses con límite de compra mensual de Gs. 50.000.000 por cuenta de tarjeta. \n\n\nAplica únicamente para compras presenciales. No aplica para pagos a través de POS Virtual.  \n\nVigente hasta el 22 de diciembre del 2026. \n\n \n\n(*) No participan las tarjetas Pre-Pagas, Gourmet Card ni Cabal. No acumulable con otras promociones. \n\n\n(**) El Banco Continental S.A.E.C.A. se reserva el derecho de modificar o dar por finalizada la continuidad de esta u otra promoción en cualquier momento, de manera unilateral, sin incurrir en reclamo alguno por parte del cliente.\n\n(***) Beneficio exclusivo para clientes del Banco Continental y para uso personal de los mismos.\n\n() Para beneficiarse de la promoción, la factura del producto o servicio adquirido deberá ser emitida a nombre del titular o adicional de la tarjeta con la cual se abonó el pago.",
-    "img": "https://www.bancontinental.com.py/uploads/small_logo_casa_bakunovich_SA_e0de4b2095.jpeg",
-    "href": "",
-    "bankId": "continental",
-    "bankShort": "Continental",
-    "bankColor": "#3B82F6",
-    "category": "Otros",
-    "discount_percent": 20,
-    "days": [
-      "Todos"
-    ],
-    "installments": 12,
-    "validity": "Hasta el 22 de diciembre del 2026",
     "expired": false
   },
   {
@@ -30657,6 +32205,24 @@
     "expired": false
   },
   {
+    "id": "continental-1a75cea9",
+    "title": "Bigg - Promo especial",
+    "desc": "Del 20 de noviembre de 2026 al 20 de enero de 2027, en BIGG.\n- 25% de reintegro. Límite de compra de hasta Gs. 5.760.000 por cuenta de tarjeta durante toda la vigencia de la promoción.\n\nAdemás, todos los días:\n- Hata 12 cuotas sin intereses. Límite de compra de hasta Gs. 50.000.000 por cuenta de tarjeta.\n\nVálido pagando con tarjetas de crédito Continental. Exclusivo en POS Dinelco.\n\nAplica únicamente para compras o pagos presenciales vía POS físico, con tarjeta física o QR. No aplica para pagos online, a través de links de pago o POS virtuales.\n\nVigente hasta el 20 de enero de 2027.\n\n(*) No participan las tarjetas Prepagas, Gourmet Card ni Cabal. No acumulable con otras promociones.\n\n(**) El Banco Continental S.A.E.C.A. se reserva el derecho de modificar o dar por finalizada la continuidad de esta u otra promoción en cualquier momento, de manera unilateral, sin incurrir en reclamo alguno por parte del cliente.\n\n(***) Beneficio exclusivo para clientes del Banco Continental y para uso personal de los mismos.\n\n() Para beneficiarse de la promoción, la factura del producto o servicio adquirido deberá ser emitida a nombre del titular o adicional de la tarjeta con la cual se abonó el pago.",
+    "img": "https://www.bancontinental.com.py/uploads/small_feed_Fecha_especial_915971e9e3.png",
+    "href": "",
+    "bankId": "continental",
+    "bankShort": "Continental",
+    "bankColor": "#3B82F6",
+    "category": "Otros",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 12,
+    "validity": "Del 20 de noviembre de 2026 al 20 de enero de 2027",
+    "expired": false
+  },
+  {
     "id": "continental-1634f824",
     "title": "Óptima Gamón",
     "desc": "Los jueves, en Óptica Gamón.\n- 20% de reintegro. Límite de compra mensual de hasta Gs. 1.000.000 por cuenta de tarjeta.\n\nAdemás, todos los días:\n\n- Hasta 12 cuotas sin intereses. Límite de compra mensual de hasta Gs. 50.000.000 por cuenta de tarjeta.\n\nVálido pagando con tarjetas de crédito Continental. Exclusivo en POS Dinelco.\n\nAplica únicamente para compras o pagos presenciales vía POS físico, con tarjeta física o QR. No aplica para pagos online, a través de links de pago o POS virtuales.\n\nVigente hasta el 12 de noviembre de 2027.\n\n(*) No participan las tarjetas Prepagas, Gourmet Card ni Cabal. No acumulable con otras promociones.\n\n(**) El Banco Continental S.A.E.C.A. se reserva el derecho de modificar o dar por finalizada la continuidad de esta u otra promoción en cualquier momento, de manera unilateral, sin incurrir en reclamo alguno por parte del cliente.\n\n(***) Beneficio exclusivo para clientes del Banco Continental y para uso personal de los mismos.\n\n() Para beneficiarse de la promoción, la factura del producto o servicio adquirido deberá ser emitida a nombre del titular o adicional de la tarjeta con la cual se abonó el pago.",
@@ -30672,24 +32238,6 @@
     ],
     "installments": 12,
     "validity": "Hasta el 12 de noviembre de 2027",
-    "expired": false
-  },
-  {
-    "id": "continental-1a75cea9",
-    "title": "Bigg - Promo especial",
-    "desc": "Del 20 de noviembre de 2026 al 20 de enero de 2027, en BIGG.\n- 25% de reintegro. Límite de compra de hasta Gs. 5.760.000 por cuenta de tarjeta durante toda la vigencia de la promoción.\n\nVálido pagando con tarjetas de crédito Continental. Exclusivo en POS Dinelco.\n\nAplica únicamente para compras o pagos presenciales vía POS físico, con tarjeta física o QR. No aplica para pagos online, a través de links de pago o POS virtuales.\n\nVigente hasta el 20 de enero de 2027.\n\n(*) No participan las tarjetas Prepagas, Gourmet Card ni Cabal. No acumulable con otras promociones.\n\n(**) El Banco Continental S.A.E.C.A. se reserva el derecho de modificar o dar por finalizada la continuidad de esta u otra promoción en cualquier momento, de manera unilateral, sin incurrir en reclamo alguno por parte del cliente.\n\n(***) Beneficio exclusivo para clientes del Banco Continental y para uso personal de los mismos.\n\n() Para beneficiarse de la promoción, la factura del producto o servicio adquirido deberá ser emitida a nombre del titular o adicional de la tarjeta con la cual se abonó el pago.",
-    "img": "https://www.bancontinental.com.py/uploads/small_feed_Fecha_especial_915971e9e3.png",
-    "href": "",
-    "bankId": "continental",
-    "bankShort": "Continental",
-    "bankColor": "#3B82F6",
-    "category": "Otros",
-    "discount_percent": 25,
-    "days": [
-      "Todos"
-    ],
-    "installments": null,
-    "validity": "Del 20 de noviembre de 2026 al 20 de enero de 2027",
     "expired": false
   },
   {
