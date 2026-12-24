@@ -428,6 +428,7 @@
         if (yearMatch && !/\d{4}/.test(startStr)) startStr += ' ' + yearMatch[0];
         start = parseSpanishDate(startStr);
         end = parseSpanishDate(endStr);
+        if (start > end && !/\d{4}/.test(rangeMatch[1])) start.setFullYear(end.getFullYear() - 1); // octubre → enero cruza el año
       }
       if (!end) {
         // "hasta el X"
