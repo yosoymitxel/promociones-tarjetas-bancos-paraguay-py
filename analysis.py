@@ -217,7 +217,7 @@ def validity_dates(validity: str | None, today: date) -> list[date]:
             out.append(date(int(y or today.year), _MONTHS[mo.lower()], int(d)))
         except ValueError:
             pass
-    for d, mo, y in re.findall(r'(\d{2})/(\d{2})/(\d{4})', validity or ''):
+    for d, mo, y in re.findall(r'(\d{2})/(\d{2})(?:/|\s+del?\s+)(\d{4})', validity or ''):
         try:
             out.append(date(int(y), int(mo), int(d)))
         except ValueError:
@@ -244,6 +244,8 @@ def analyze_promo(promo: dict, today: date | None = None) -> dict:
     # Preferir la vigencia normalizada por el parser del PDF si el analizador
     # de texto no reconoce un formato abreviado (p. ej. "del 11 al 13 de ...").
     promo["validity"] = extract_validity(title, desc) or promo.get("validity")
+    if not re.search(r'\d', promo["validity"] or ''):
+        promo["validity"] = None  # "Y actualizada para…" es un pedazo de frase del PDF, no una vigencia
     promo["category"] = extract_category(title, desc, promo.get("category"))
 
     if not promo["days"] and promo["validity"]:

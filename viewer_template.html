@@ -53,10 +53,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
     crossorigin="anonymous" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
   <script src="https://cdn.tailwindcss.com"></script>
-  <script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" crossorigin></script>
-  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" crossorigin></script>
   <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
   <script>
     // Register a preset that locks JSX to the classic runtime
@@ -322,14 +319,32 @@
     ::-webkit-scrollbar-track { background: transparent }
     ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 99px; border: 2px solid var(--bg) }
     html { scrollbar-color: var(--border) transparent; }
+    #boot { padding: 38vh 24px 0; text-align: center; color: var(--muted); }
+    #boot button { margin-top: 14px; min-height: 44px; padding: 0 20px; border: 1px solid var(--border-hover); border-radius: 12px; background: var(--surface); color: var(--text); font: 600 14px inherit; }
+    .bank-chip { display: inline-flex; align-items: center; gap: 7px; min-height: 40px; padding: 0 13px; border: 1px solid var(--border); border-radius: 12px; color: var(--muted); font-size: 13px; font-weight: 600; transition: border-color .2s, background .2s, color .2s; }
+    .bank-chip:hover { border-color: var(--border-hover); }
+    .bank-chip[aria-pressed="true"] { border-color: var(--ac); background: var(--ac-soft); color: var(--text); }
     .yx-apps-btn { color: var(--text); border-color: var(--border) !important; height: 38px !important; width: 38px !important; }
   </style>
   <script src="https://yosoymitxel.github.io/Web-scrapping/apps.js" defer></script>
 </head>
 
 <body>
+  <script>
+    // Tema antes de pintar, para que no parpadee de oscuro a claro.
+    (function () { var t = null; try { t = localStorage.getItem('promopy-theme'); } catch (e) {}
+      if ((t || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark')) === 'light') document.body.classList.add('light'); })();
+    // Si React no llegó (red o CDN), se dice y se puede reintentar: antes quedaba la pantalla vacía.
+    addEventListener('load', function () {
+      var b = document.getElementById('boot');
+      if (b) b.innerHTML = 'No se pudieron cargar las promociones. Revisá la conexión.<br><button type="button" onclick="location.reload()">Reintentar</button>';
+    });
+  </script>
   <div class="mesh"></div>
-  <div id="root" class="relative z-10"></div>
+  <div id="root" class="relative z-10"><p id="boot" role="status">Cargando promociones…</p></div>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" crossorigin></script>
 
   <!-- Data injected by main.py — in a PLAIN script so Babel never parses the JSON payload. -->
   <script>
@@ -385,7 +400,7 @@
         julio: 6, agosto: 7, septiembre: 8, setiembre: 8, octubre: 9, noviembre: 10, diciembre: 11
       };
       // dd/mm/yyyy
-      let m = str.match(/(\d{1,2})\/(\d{1,2})\/(\d{4})/);
+      let m = str.match(/(\d{1,2})\/(\d{1,2})(?:\/|\s+del?\s+)(\d{4})/);
       if (m) return new Date(+m[3], +m[2] - 1, +m[1]);
       // dd de mes de yyyy
       m = str.match(/(\d{1,2})\s+de\s+(\w+)(?:\s+del?)?\s+(\d{4})/i);
@@ -601,7 +616,9 @@
 
             <div className="flex items-start justify-between gap-3">
               <div className="min-w-0">
-                <h3 className="font-semibold text-[15px] leading-snug line-clamp-2" style={{ color: 'var(--text)' }} title={p.title}>{p.title}</h3>
+                <h3 className="font-semibold text-[15px] leading-snug line-clamp-2" style={{ color: 'var(--text)' }} title={p.title}>
+                  <button type="button" className="text-left" onClick={e => { e.stopPropagation(); onOpen(p); }}>{p.title}</button>
+                </h3>
                 {p.category && <p className="text-xs mt-1" style={{ color: 'var(--muted)' }}>{p.category.replace(/^\W+\s*/, '')}</p>}
                 {Array.isArray(p.affiliated_stores) && p.affiliated_stores.length > 0 && (
                   <p className="text-[11px] mt-1" style={{ color: 'var(--muted)' }}>{p.affiliated_stores.length} locales adheridos</p>
@@ -639,11 +656,19 @@
       const vi = useMemo(() => getValidityInfo(promo.validity), [promo.validity]);
       const similar = useMemo(() => getSimilarPromos(promo, allPromos), [promo, allPromos]);
       const isToday = promoIsToday(promo);
+      const box = useRef(null);
+      // El foco entra al detalle, el fondo no se desplaza y al cerrar el foco vuelve a la tarjeta.
+      useEffect(() => {
+        const before = document.activeElement;
+        document.body.style.overflow = 'hidden';
+        return () => { document.body.style.overflow = ''; if (before && before.focus) before.focus({ preventScroll: true }); };
+      }, []);
+      useEffect(() => { box.current.focus({ preventScroll: true }); }, [promo.id]);
       const parentPromo = promo.parent_id ? allPromos.find(p => p.id === promo.parent_id) : null;
 
       return (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-md" onClick={onClose}>
-          <div className="glass max-w-2xl w-full rounded-3xl overflow-hidden shadow-2xl relative max-h-[90vh] flex flex-col scale-up"
+          <div ref={box} role="dialog" aria-modal="true" aria-label={promo.title} tabIndex={-1} className="glass max-w-2xl w-full rounded-3xl overflow-hidden shadow-2xl relative max-h-[90vh] flex flex-col scale-up outline-none"
             onClick={e => e.stopPropagation()}>
 
             <button onClick={onClose}
@@ -780,14 +805,14 @@
                       const sb = BANKS.find(b => b.id === s.bankId) || { color: '#64748B', short: s.bankId };
                       const svi = getValidityInfo(s.validity);
                       return (
-                        <div key={s.id}
+                        <button type="button" key={s.id}
                           onClick={() => onOpen(s)}
-                          className="flex items-center gap-3 p-2.5 bg-slate-900/60 rounded-xl border border-slate-800/40 cursor-pointer hover:border-slate-700 transition-all">
+                          className="w-full text-left flex items-center gap-3 p-2.5 bg-slate-900/60 rounded-xl border border-slate-800/40 cursor-pointer hover:border-slate-700 transition-all">
                           <span className="text-xs font-semibold flex items-center gap-1.5 shrink-0" style={{ color: 'var(--muted)' }}><BankDot b={sb}/>{sb.short}</span>
                           <span className="text-xs text-slate-300 flex-1 line-clamp-1">{s.title}</span>
                           {s.discount_percent > 0 && <span className="text-[10px] text-amber-400 font-bold">{s.discount_percent}%</span>}
                           <ValidityBadge info={svi} />
-                        </div>
+                        </button>
                       );
                     })}
                   </div>
@@ -1206,7 +1231,7 @@
     // ─── Main App ─────────────────────────────────────────────────────
     function App() {
       const [activeView, setActiveView] = useState(() => { const v=new URLSearchParams(window.location.search).get("vista"); return ["calendario","mapa"].includes(v)?v:"promos"; });
-      useEffect(() => { const url=new URL(window.location.href); if(activeView==="promos") url.searchParams.delete("vista"); else url.searchParams.set("vista",activeView); history.replaceState({}, "", url); }, [activeView]);
+      useEffect(() => { const url=new URL(window.location.href); if(activeView==="promos") url.searchParams.delete("vista"); else url.searchParams.set("vista",activeView); history.replaceState(history.state, "", url); }, [activeView]);
       const [search, setSearch] = useState(() => new URLSearchParams(window.location.search).get("q") || "");
       const [strictSearch, setStrictSearch] = useState(() => new URLSearchParams(window.location.search).get("estricta") === "1");
       const [sortByRelevance, setSortByRelevance] = useState(() => new URLSearchParams(window.location.search).get("relevancia") !== "0");
@@ -1215,12 +1240,19 @@
         if(search.trim()) url.searchParams.set("q",search.trim()); else url.searchParams.delete("q");
         if(strictSearch) url.searchParams.set("estricta","1"); else url.searchParams.delete("estricta");
         if(sortByRelevance) url.searchParams.delete("relevancia"); else url.searchParams.set("relevancia","0");
-        history.replaceState({}, "", url);
+        history.replaceState(history.state, "", url);
       }, [search,strictSearch,sortByRelevance]);
-      const [selBank, setSelBank] = useState("");
-      const [selCat, setSelCat] = useState("");
+      const fromUrl = key => new URLSearchParams(window.location.search).get(key) || "";
+      // Tus bancos: varios a la vez, y quedan guardados para la próxima.
+      const [selBanks, setSelBanks] = useState(() => {
+        let saved = []; try { saved = JSON.parse(localStorage.getItem('promopy-bancos')) || []; } catch {}
+        const ids = fromUrl("banco") ? fromUrl("banco").split(",") : saved;
+        return BANKS.map(b => b.id).filter(id => ids.includes(id));
+      });
+      const toggleBank = id => setSelBanks(ids => ids.includes(id) ? ids.filter(x => x !== id) : [...ids, id]);
+      const [selCat, setSelCat] = useState(() => fromUrl("rubro"));
       // Shoppings: listas de locales que junta el panel Web-scrapping
-      const [selMall, setSelMall] = useState("");
+      const [selMall, setSelMall] = useState(() => fromUrl("shopping"));
       const [malls, setMalls] = useState([]);
       const [mallsReady, setMallsReady] = useState(false);
       useEffect(() => {
@@ -1234,11 +1266,19 @@
         const key = normalizeMallName(p.title);
         return malls.filter(mall => mall.set.has(key)).map(mall => mall.name);
       };
-      const [selDiscount, setSelDiscount] = useState("");
-      const [selDay, setSelDay] = useState("");
-      const [selInst, setSelInst] = useState("");
-      const [selValidity, setSelValidity] = useState("");
-      const [todayOnly, setTodayOnly] = useState(false);
+      const [selDiscount, setSelDiscount] = useState(() => fromUrl("descuento"));
+      const [selDay, setSelDay] = useState(() => fromUrl("dia"));
+      const [selInst, setSelInst] = useState(() => fromUrl("cuotas"));
+      const [selValidity, setSelValidity] = useState(() => fromUrl("vigencia"));
+      const [todayOnly, setTodayOnly] = useState(() => fromUrl("hoy") === "1");
+      // Los filtros viven en la dirección: recargar, volver atrás o compartir el enlace los conserva.
+      useEffect(() => {
+        const url = new URL(window.location.href);
+        const params = { banco: selBanks.join(","), rubro: selCat, shopping: selMall, descuento: selDiscount, dia: selDay, cuotas: selInst, vigencia: selValidity, hoy: todayOnly ? "1" : "" };
+        Object.entries(params).forEach(([k, v]) => v ? url.searchParams.set(k, v) : url.searchParams.delete(k));
+        history.replaceState(history.state, "", url);
+        try { localStorage.setItem('promopy-bancos', JSON.stringify(selBanks)); } catch {}
+      }, [selBanks, selCat, selMall, selDiscount, selDay, selInst, selValidity, todayOnly]);
       const [moreFilters, setMoreFilters] = useState(false);
       const [theme, setTheme] = useState(() => {
         let t = null; try { t = localStorage.getItem('promopy-theme'); } catch {}
@@ -1248,13 +1288,28 @@
         document.body.classList.toggle('light', theme === 'light');
         try { localStorage.setItem('promopy-theme', theme); } catch {}
       }, [theme]);
-      const [activePromo, setActivePromo] = useState(null);
-      // Enlace directo a una promo: …/#p=<id> abre su detalle (lo usa el panel como "Bases")
-      useEffect(() => {
+      // El detalle abierto es …/#p=<id>: el botón atrás lo cierra y el enlace se puede compartir (el panel lo usa como "Bases").
+      const promoFromHash = () => {
         const id = decodeURIComponent((location.hash.match(/p=([^&]+)/) || [])[1] || '');
-        const hit = id && PROMOS.find(x => x.id === id);
-        if (hit) setActivePromo(hit);
+        return id ? PROMOS.find(x => x.id === id) || { missing: true } : null;
+      };
+      const [activePromo, setActivePromo] = useState(promoFromHash);
+      useEffect(() => {
+        const sync = () => setActivePromo(promoFromHash());
+        window.addEventListener('popstate', sync);
+        return () => window.removeEventListener('popstate', sync);
       }, []);
+      const openPromo = p => {
+        const url = '#p=' + encodeURIComponent(p.id);
+        if (history.state && history.state.promo) history.replaceState(history.state, '', url);
+        else history.pushState({ promo: true }, '', url);
+        setActivePromo(p);
+      };
+      const closePromo = () => {
+        if (history.state && history.state.promo) return history.back();
+        history.replaceState(history.state, '', location.pathname + location.search);
+        setActivePromo(null);
+      };
       const [calcPromo, setCalcPromo] = useState(null);
 
       // Search debounce
@@ -1266,10 +1321,10 @@
 
       // Esc to close
       useEffect(() => {
-        const h = e => { if (e.key === 'Escape') { setActivePromo(null); setCalcPromo(null); } };
+        const h = e => { if (e.key !== 'Escape') return; if (calcPromo) setCalcPromo(null); else if (activePromo) closePromo(); };
         window.addEventListener('keydown', h);
         return () => window.removeEventListener('keydown', h);
-      }, []);
+      }, [calcPromo, activePromo]);
 
       const toggleTheme = () => {
         const next = theme === "dark" ? "light" : "dark";
@@ -1277,12 +1332,12 @@
       };
 
       // Active-filter count for reset button
-      const activeFilters = [selBank, selCat, selMall, selDiscount, selDay, selInst, selValidity].filter(Boolean).length
-        + (todayOnly ? 1 : 0) + (search ? 1 : 0) + (strictSearch && search ? 1 : 0);
+      const activeFilters = [selCat, selMall, selDiscount, selDay, selInst, selValidity].filter(Boolean).length
+        + (selBanks.length ? 1 : 0) + (todayOnly ? 1 : 0) + (search ? 1 : 0) + (strictSearch && search ? 1 : 0);
 
       const resetFilters = () => {
         setSearch(""); setStrictSearch(false); setSortByRelevance(true);
-        setSelBank(""); setSelCat(""); setSelMall(""); setSelDiscount("");
+        setSelBanks([]); setSelCat(""); setSelMall(""); setSelDiscount("");
         setSelDay(""); setSelInst(""); setSelValidity(""); setTodayOnly(false);
       };
 
@@ -1303,13 +1358,13 @@
           }
 
           // Bank
-          if (selBank !== "" && p.bankId !== selBank) return false;
+          if (selBanks.length && !selBanks.includes(p.bankId)) return false;
 
           // Category
           if (selCat !== "" && p.category !== selCat) return false;
 
           // Shopping
-          if (selMall !== "" && !mallOf(p).includes(selMall)) return false;
+          if (selMall !== "" && mallsReady && !mallOf(p).includes(selMall)) return false;
 
           // Discount
           if (selDiscount !== "") {
@@ -1359,7 +1414,7 @@
         return filtered.map((promo,index)=>({promo,index,score:promoRelevance(promo,debouncedQ)}))
           .sort((a,b)=>b.score-a.score||(Number(b.promo.discount_percent)||0)-(Number(a.promo.discount_percent)||0)||a.index-b.index)
           .map(item=>item.promo);
-      }, [debouncedQ, strictSearch, sortByRelevance, selBank, selCat, selMall, malls, selDiscount, selDay, selInst, selValidity, todayOnly]);
+      }, [debouncedQ, strictSearch, sortByRelevance, selBanks, selCat, selMall, malls, mallsReady, selDiscount, selDay, selInst, selValidity, todayOnly]);
       useEffect(() => setShown(60), [filteredPromos]);
       // Conteo por shopping una sola vez (antes recorría todas las promos en cada render)
       const mallCounts = useMemo(() => Object.fromEntries(malls.map(m => [m.name, PROMOS.filter(p => mallOf(p).includes(m.name)).length])), [malls]);
@@ -1393,7 +1448,7 @@
                 </button>
                 <button data-apps></button>
               </div>
-              <div className="flex gap-1.5 flex-wrap">
+              <div className="hidden md:flex gap-1.5 flex-wrap">
                 {BANKS.map(b => (
                   <a key={b.id} href={b.url} target="_blank" rel="noreferrer"
                     className="text-xs flex items-center gap-1.5 px-2 py-1 rounded-lg hover:underline underline-offset-4"
@@ -1425,6 +1480,13 @@
           </nav>
           {/* FILTERS */}
           <section className="glass p-4 md:p-5 rounded-3xl mb-7 flex flex-col gap-3" data-more={moreFilters ? 1 : 0}>
+            <div role="group" aria-label="Tus bancos" className="flex flex-wrap gap-2">
+              {BANKS.map(b => (
+                <button key={b.id} type="button" className="bank-chip" aria-pressed={selBanks.includes(b.id)} onClick={() => toggleBank(b.id)}>
+                  <BankDot b={b}/>{b.short}
+                </button>
+              ))}
+            </div>
             {/* Row 1 */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
               <div className="relative">
@@ -1433,10 +1495,6 @@
                   value={search} onChange={e => setSearch(e.target.value)}
                   className={`${sel} pl-9 text-slate-200`} />
               </div>
-              <select value={selBank} onChange={e => setSelBank(e.target.value)} className={`${sel} text-slate-300`}>
-                <option value="">Todos los bancos</option>
-                {BANKS.map(b => <option key={b.id} value={b.id}>{b.name}</option>)}
-              </select>
               <select value={selCat} onChange={e => setSelCat(e.target.value)} className={`${sel} text-slate-300 more-f`}>
                 <option value="">Todas las categorías</option>
                 {CATEGORIES.map(([c, n]) => <option key={c} value={c}>{c} ({n})</option>)}
@@ -1533,6 +1591,11 @@
             {filteredPromos.length.toLocaleString('es-PY')} de {PROMOS.length.toLocaleString('es-PY')} promociones · los filtros se comparten entre Promociones, Calendario y Mapa
           </p>
 
+          {activePromo && activePromo.missing && (
+            <p role="status" className="glass rounded-2xl p-4 mb-5 text-sm">
+              Esa promoción ya no está: venció o el banco la sacó. <button type="button" className="underline underline-offset-4 font-semibold" style={{ color: 'var(--ac)' }} onClick={closePromo}>Ver las vigentes</button>
+            </p>
+          )}
           {activeView === 'promos' && <>
 
           {/* GRID */}
@@ -1551,7 +1614,7 @@
             )}
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
               {filteredPromos.slice(0, shown).map((p, i) => (
-                <PromoCard key={p.id || `${p.bankId}-${i}`} p={p} index={i} onOpen={setActivePromo} />
+                <PromoCard key={p.id || `${p.bankId}-${i}`} p={p} index={i} onOpen={openPromo} />
               ))}
             </div>
             {filteredPromos.length > shown && (
@@ -1564,16 +1627,16 @@
           </div>
 
           </>}
-          {activeView === "calendario" && <CalendarView promos={filteredPromos} onOpen={setActivePromo} />}
-          {activeView === "mapa" && <MapView promos={filteredPromos} malls={malls} selectedMall={selMall} mallsReady={mallsReady} onOpen={setActivePromo} />}
+          {activeView === "calendario" && <CalendarView promos={filteredPromos} onOpen={openPromo} />}
+          {activeView === "mapa" && <MapView promos={filteredPromos} malls={malls} selectedMall={selMall} mallsReady={mallsReady} onOpen={openPromo} />}
 
           {/* DETAIL MODAL */}
-          {activePromo && (
+          {activePromo && !activePromo.missing && (
             <DetailModal
               promo={activePromo}
               allPromos={PROMOS}
-              onClose={() => setActivePromo(null)}
-              onOpen={p => setActivePromo(p)}
+              onClose={closePromo}
+              onOpen={openPromo}
               onCalc={p => { setCalcPromo(p); }}
             />
           )}
