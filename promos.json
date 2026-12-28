@@ -38,6 +38,22 @@
     "expired": false
   },
   {
+    "id": "basa-753e6c9f",
+    "title": "BASA DISFRUTAR",
+    "desc": null,
+    "img": "",
+    "href": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/diciembre%202026/BASA%20DISFRUTAR%204.pdf",
+    "bankId": "basa",
+    "bankShort": "BASA",
+    "bankColor": "#F59E0B",
+    "category": "Otros",
+    "discount_percent": null,
+    "days": [],
+    "installments": null,
+    "validity": null,
+    "expired": false
+  },
+  {
     "id": "basa-90738a3b",
     "title": "CUOTAS SIN INTERESES EN COMPRAS INTERNACIONALES",
     "desc": "Hasta 6 cuotas sin intereses\nTarjetas: 3. No aplica el beneficio a las Empresariales\nDías: Todos los días\nVigencia: Y actualizada para",
@@ -12005,7 +12021,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "🍽️ Gastronomía",
+    "category": "🛍️ Compras",
     "discount_percent": 25,
     "days": [
       "Lunes",
@@ -12025,7 +12041,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "🍽️ Gastronomía",
+    "category": "Otros",
     "discount_percent": 20,
     "days": [
       "Todos"
@@ -12353,7 +12369,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "💊 Salud y belleza",
+    "category": "🏋️ Deportes y fitness",
     "discount_percent": 25,
     "days": [
       "Todos"
@@ -12371,7 +12387,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "💊 Salud y belleza",
+    "category": "🏋️ Deportes y fitness",
     "discount_percent": 30,
     "days": [
       "Todos"
@@ -12409,7 +12425,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "💊 Salud y belleza",
+    "category": "🏋️ Deportes y fitness",
     "discount_percent": 20,
     "days": [
       "Todos"
@@ -12445,7 +12461,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "💊 Salud y belleza",
+    "category": "📱 Tecnología",
     "discount_percent": 40,
     "days": [
       "Jueves"
@@ -12463,7 +12479,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "💊 Salud y belleza",
+    "category": "Otros",
     "discount_percent": null,
     "days": [
       "Todos"
@@ -12481,7 +12497,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "📱 Tecnología",
+    "category": "Otros",
     "discount_percent": null,
     "days": [
       "Todos"
@@ -12499,7 +12515,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "📱 Tecnología",
+    "category": "Otros",
     "discount_percent": null,
     "days": [
       "Todos"
@@ -12517,7 +12533,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "📱 Tecnología",
+    "category": "Otros",
     "discount_percent": null,
     "days": [
       "Todos"
@@ -12535,7 +12551,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "📱 Tecnología",
+    "category": "Otros",
     "discount_percent": null,
     "days": [
       "Todos"
@@ -12553,7 +12569,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "📱 Tecnología",
+    "category": "Otros",
     "discount_percent": 25,
     "days": [
       "Todos"
@@ -12571,7 +12587,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "📱 Tecnología",
+    "category": "Otros",
     "discount_percent": null,
     "days": [
       "Todos"
@@ -12697,7 +12713,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "🚗 Autos",
+    "category": "Otros",
     "discount_percent": null,
     "days": [
       "Todos"
@@ -12985,7 +13001,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "🏠 Hogar",
+    "category": "Otros",
     "discount_percent": null,
     "days": [
       "Todos"
@@ -13003,7 +13019,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "🏠 Hogar",
+    "category": "Otros",
     "discount_percent": null,
     "days": [
       "Todos"
@@ -13021,7 +13037,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "🏠 Hogar",
+    "category": "Otros",
     "discount_percent": 20,
     "days": [
       "Todos"
@@ -13039,7 +13055,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "🏠 Hogar",
+    "category": "Otros",
     "discount_percent": 40,
     "days": [
       "Todos"
@@ -13057,7 +13073,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "🏠 Hogar",
+    "category": "Otros",
     "discount_percent": 20,
     "days": [
       "Todos"
@@ -13075,7 +13091,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "🏠 Hogar",
+    "category": "Otros",
     "discount_percent": null,
     "days": [
       "Todos"
@@ -13093,7 +13109,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "🏠 Hogar",
+    "category": "Otros",
     "discount_percent": 20,
     "days": [
       "Todos"
@@ -13111,7 +13127,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "🏠 Hogar",
+    "category": "Otros",
     "discount_percent": 35,
     "days": [
       "Todos"
@@ -13129,7 +13145,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "🏠 Hogar",
+    "category": "Otros",
     "discount_percent": 30,
     "days": [
       "Todos"
@@ -13147,7 +13163,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "🏠 Hogar",
+    "category": "Otros",
     "discount_percent": 40,
     "days": [
       "Todos"
@@ -13165,7 +13181,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "🏠 Hogar",
+    "category": "Otros",
     "discount_percent": 40,
     "days": [
       "Todos"
@@ -13183,7 +13199,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "🏠 Hogar",
+    "category": "Otros",
     "discount_percent": 25,
     "days": [
       "Todos"
@@ -13201,7 +13217,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "🏠 Hogar",
+    "category": "Otros",
     "discount_percent": 10,
     "days": [
       "Todos"
@@ -13219,7 +13235,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "🏠 Hogar",
+    "category": "Otros",
     "discount_percent": null,
     "days": [
       "Todos"
@@ -13237,7 +13253,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "🏠 Hogar",
+    "category": "🍽️ Gastronomía",
     "discount_percent": 55,
     "days": [
       "Todos"
@@ -13255,7 +13271,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "🏠 Hogar",
+    "category": "Otros",
     "discount_percent": 30,
     "days": [
       "Todos"
@@ -13273,7 +13289,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "🏠 Hogar",
+    "category": "Otros",
     "discount_percent": null,
     "days": [
       "Todos"
@@ -13291,7 +13307,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "🏠 Hogar",
+    "category": "Otros",
     "discount_percent": 30,
     "days": [
       "Todos"
@@ -13327,7 +13343,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "👗 Moda",
+    "category": "Otros",
     "discount_percent": null,
     "days": [
       "Todos"
@@ -13489,7 +13505,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "👗 Moda",
+    "category": "Otros",
     "discount_percent": null,
     "days": [
       "Todos"
@@ -14348,25 +14364,6 @@
     ],
     "installments": 10,
     "validity": "Hasta el 31 de diciembre 2026",
-    "expired": false
-  },
-  {
-    "id": "itau-c0f79d91",
-    "title": "Lomas Padel",
-    "desc": "20 % con tarjeta de crédito\n\nDel 11 de julio al 27 de diciembre 2026. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro con APPLE PAY o GOOGLE PAY (billeteras). Aplica solo sábado y domingo. Aplica a la cantina.\n\nVigencia: Del 15/04/2024 al 27/12/2026\n\nBeneficio: Tenes 20% de ahorro con APPLE PAY o GOOGLE PAY (billeteras).\n\nBases y condiciones: Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/lomaspadel_logo_136x96.jpg",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=15182&c=30608",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "📱 Tecnología",
-    "discount_percent": 20,
-    "days": [
-      "Domingo",
-      "Sábado"
-    ],
-    "installments": null,
-    "validity": "Del 11 de julio al 27 de diciembre 2026",
     "expired": false
   },
   {
