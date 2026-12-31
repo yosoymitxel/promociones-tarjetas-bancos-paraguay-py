@@ -2717,7 +2717,7 @@
     "id": "basa-6a346bb0-shopping-rookie",
     "title": "Rookie",
     "desc": "20% / 25% de reintegro\nTarjetas: Visa Clásica, Visa Oro, MasterCard Clásica, Basa MasterCard Oro, Afinidad Farmacenter, Afinidad Club Libertad. ▪ El reintegro del 25% se aplica en el extracto del cliente exclusivo para las tarjetas de crédito MasterCard Black y Visa Signature del Banco Basa\nDías: Todos los días\nVigencia: Del 2 de enero de 2027 al 6 de enero de 2027",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/rookie_132x66.png",
+    "img": "",
     "href": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/DESTACADAS%20ENERO%202027/reyes%202027.pdf",
     "bankId": "basa",
     "bankShort": "BASA",
@@ -2796,7 +2796,7 @@
     "card_limits": [
       {
         "card": "Mastercard Oro",
-        "limit": 2000000,
+        "limit": 1500000,
         "currency": "PYG"
       }
     ],
@@ -3414,7 +3414,7 @@
     "id": "basa-abb8eb54",
     "title": "CAT",
     "desc": "25% de reintegro\nTarjetas: MasterCard Black y Visa Signature\nDías: Todos los días\nVigencia: Todos los días hasta el 30 de junio de 2027",
-    "img": "",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/CAT-logo-136x90px.jpg",
     "href": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/REINTEGRO%20EXTENSION%202027/Cat.pdf",
     "bankId": "basa",
     "bankShort": "BASA",
@@ -3578,7 +3578,7 @@
     "id": "basa-92d77a90",
     "title": "CROCS",
     "desc": "25% de reintegro\nTarjetas: MasterCard Black y Visa Signature\nDías: Todos los días\nVigencia: Todos los días hasta el 30 de junio de 2027",
-    "img": "",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/Crocs_136x96px.jpg",
     "href": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/REINTEGRO%20EXTENSION%202027/crocs.pdf",
     "bankId": "basa",
     "bankShort": "BASA",
@@ -3780,7 +3780,7 @@
     "id": "basa-d86811ec",
     "title": "COLE HAAN",
     "desc": "25% de reintegro\nTarjetas: MasterCard Black y Visa Signature\nDías: Todos los días\nVigencia: Todos los días hasta el 30 de junio de 2027",
-    "img": "",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/Cole_Haan_136x96.png",
     "href": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/REINTEGRO%20EXTENSION%202027/cole%20haan.pdf",
     "bankId": "basa",
     "bankShort": "BASA",
@@ -5471,7 +5471,7 @@
     "id": "basa-4778c02f",
     "title": "NEW BALANCE",
     "desc": "25% de reintegro\nTarjetas: MasterCard Black y Visa Signature\nDías: Todos los días\nVigencia: Todos los días hasta el 30 de junio de 2027",
-    "img": "",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/New_balance_136x96.png",
     "href": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/REINTEGRO%20EXTENSION%202027/New%20Balance.pdf",
     "bankId": "basa",
     "bankShort": "BASA",
@@ -5599,7 +5599,7 @@
     "id": "basa-d163b2ff",
     "title": "OUTDOORS",
     "desc": "25% de reintegro\nTarjetas: MasterCard Black y Visa Signature\nDías: Todos los días\nVigencia: Todos los días hasta el 30 de junio de 2027",
-    "img": "",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/outdoors_136x9643b4363c-d8b8-464d-92ea-c76d25d50719.png",
     "href": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/REINTEGRO%20EXTENSION%202027/Outdoors.pdf",
     "bankId": "basa",
     "bankShort": "BASA",
@@ -5706,11 +5706,11 @@
     "expired": false
   },
   {
-    "id": "basa-96ef1e53",
+    "id": "basa-1bae3c85",
     "title": "Piato",
-    "desc": "25% de reintegro\nTarjetas: Visa Clásica, Visa Oro, Visa Signature, MasterCard Clásica, Basa MasterCard Oro, MasterCard Black, Afinidad Farmacenter, Afinidad Club Libertad. ▪ Tope de compra GS2.000.000-. exclusivo con la MasterCard Black por mes de promoción por cuenta de tarjeta de crédito\nDías: Miércoles\nVigencia: Y actualizada para",
+    "desc": "25% de reintegro\nTarjetas: Visa Clásica, Visa Oro, Visa Signature, MasterCard Clásica, Basa MasterCard Oro, MasterCard Black, Afinidad Farmacenter, Afinidad Club Libertad. ▪ Tope de compra GS 2.000.000-. exclusivo con la MasterCard Black por mes de promoción por cuenta de tarjeta de crédito\nDías: Miércoles\nVigencia: Y actualizada para",
     "img": "",
-    "href": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/destacadas%20de%20julio/Basa_Alianzas_Bases-Y-Condiciones_piato.pdf",
+    "href": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/REINTEGRO%20EXTENSION%202027/piato.pdf",
     "bankId": "basa",
     "bankShort": "BASA",
     "bankColor": "#F59E0B",
@@ -6506,7 +6506,7 @@
     "id": "basa-7f6c7264",
     "title": "TONINA",
     "desc": "Hasta 12 cuotas sin intereses\nTarjetas: Visa Clásica, Visa Oro, Visa Signature, MasterCard Clásica, Basa MasterCard Oro, MasterCard Black, Afinidad Farmacenter, Afinidad Club Libertad\nDías: Todos los días\nVigencia: Todos los días desde 01/01 hasta el 31 de diciembre de 2027",
-    "img": "https://www.beneficiosbancognb.com.py/imagenes/2540_tonina-10-2023-web.png",
+    "img": "",
     "href": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/CUOTAS%20EXTENDIDAS%202027/tonina.pdf",
     "bankId": "basa",
     "bankShort": "BASA",
@@ -6782,11 +6782,11 @@
     "expired": false
   },
   {
-    "id": "basa-383c87e3",
+    "id": "basa-4fb264cd",
     "title": "YOUNIQUE",
-    "desc": "30% / 35% / 40% / 45% de reintegro\nTarjetas: Visa Clásica, Visa Oro, Visa Signature, MasterCard Clásica, Basa MasterCard Oro, Afinidad Farmacenter, Afinidad Club Libertad\nDías: Todos los días\nVigencia: Y actualizada para consulta",
+    "desc": "30% / 35% de reintegro\nTarjetas: Visa Clásica, Visa Oro, Visa Signature, MasterCard Clásica, Basa MasterCard Oro, Afinidad Farmacenter, Afinidad Club Libertad\nDías: Todos los días\nVigencia: Y actualizada para consulta",
     "img": "",
-    "href": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/diciembre%202026/younique%20diciembre.pdf",
+    "href": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/REINTEGRO%20EXTENSION%202027/younique.pdf",
     "bankId": "basa",
     "bankShort": "BASA",
     "bankColor": "#F59E0B",
@@ -6822,7 +6822,7 @@
   {
     "id": "basa-9c5b61b9",
     "title": "ZR DISTRIBUIDORA",
-    "desc": "tarjetas seleccionadas: 20% · Todos los días hasta el 30 de junio de 2027\nTarjetas: cuotas · desde el 17 de agosto hasta el 23 de diciembre de 2026",
+    "desc": "20% de reintegro\nTarjetas: Visa Clásica, Visa Oro, Visa Signature, MasterCard Clásica, Basa MasterCard Oro, MasterCard Black, Afinidad Farmacenter, Afinidad Club Libertad. ▪ Tope de compra mensual para el reintegro Gs. 4.000.000 por cuenta de tarjeta\nDías: Todos los días\nVigencia: Todos los días hasta el 30 de junio de 2027",
     "img": "https://www.beneficiosbancognb.com.py/imagenes/5399_zr-2026-web.png",
     "href": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/REINTEGRO%20EXTENSION%202027/ZR%20DISTRIBUIDORA.pdf",
     "bankId": "basa",
@@ -6938,24 +6938,6 @@
     "expired": false
   },
   {
-    "id": "gnb-4b7d6de7",
-    "title": "Delimarket",
-    "desc": "20% de reintegro en la primera compra de cada semana.\n \nDel 2 de noviembre al 30 de diciembre del 2026.\n\n20% de reintegro en la primera compra de cada semana para pagos con tarjetas de crédito Mastercard afinidades Metalcard Premier, Black Premier y Black, Visa Infinite Premier y Platinum del Banco GNB Paraguay.\nTope de compra semanal: Gs. 750.000 (guaraníes setecientos cincuenta mil) para tarjetas de crédito Mastercard Metalcard Premier, Black Premier, Visa Infinite. y Gs. 375.000 (guaraníes trescientos setenta y cinco mil) para tarjetas de crédito Mastercard Black y Visa Platinum.\nBeneficio aplica única y exclusivamente a la primera compra de la semana (lunes a domingo) por cuenta de tarjeta (titular o adicional), independientemente a que el tope de compra semanal haya sido utilizado o no en su totalidad.\nBeneficio no acumulable con otras promociones.",
-    "img": "https://www.beneficiosbancognb.com.py/imagenes/4505_delimarket-web.png",
-    "href": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/414",
-    "bankId": "gnb",
-    "bankShort": "GNB",
-    "bankColor": "#10B981",
-    "category": "🛒 Supermercados",
-    "discount_percent": 20,
-    "days": [
-      "Todos"
-    ],
-    "installments": null,
-    "validity": "Del 2 de noviembre al 30 de diciembre del 2026",
-    "expired": false
-  },
-  {
     "id": "gnb-7825289a",
     "title": "Cibermiércoles Casa Rica",
     "desc": "20% de descuento en compras online.\n \nLos miércoles 4 y 11 de noviembre del 2026.\n\n20% de descuento para pagos realizados con las tarjetas de crédito del Banco GNB Paraguay\nPagos realizados exclusivamente en compras en la app o web de Casa Rica pagadas en el día de la promoción.\nEl descuento será aplicado al momento del pago en la web.\nNo aplica a pagos posteriores a la fecha ni pagos contra entrega de productos.\nPromoción válida exclusivamente los días miércoles mencionados anteriormente.\nNo acumulable con otras promociones.\nNo participan de la promoción las tarjetas débito, crédito de afinidades Empresariales, Corporativas, Gift Card, Gourmet Card y Prepagas.",
@@ -6971,24 +6953,6 @@
     ],
     "installments": null,
     "validity": null,
-    "expired": false
-  },
-  {
-    "id": "gnb-0366f505",
-    "title": "Petrobras PREMMIA",
-    "desc": "20% de reintegro para pagos desde la app Premmia los miércoles.\n \nDel 01 de julio al 30 de diciembre del 2026.\n\n20% de reintegro para pagos desde la app Premmia  con tarjetas de crédito Mastercard Clásicas, Oro, Black, Black Premier y Metalcard Premier del Banco GNB Paraguay.\nEl descuento será vía reintegro en extracto el cual será reflejado al cierre o podrá visualizarlo en su app Banco GNB Personas en los movimientos mensuales de su tarjeta.\nTope de compra semanal: Gs. 500.000 (guaraníes quinientos mil), el tope de compra aplica por cuenta de tarjeta de crédito (titulares + adicionales)\nLos reintegros serán reflejados de manera automática en el extracto del cliente, en un período de 24 a 48hs hábiles luego de la compra.\nEl producto Diesel Euro 5 (diesel común) está excluido del beneficio.\nNo aplica para pagos realizados a través de plataformas de terceros.\nBeneficio no aplica a compras vía web.\nNo acumulable con otras promociones\n\nConsultar Bases y Condiciones para informaciòn de las estaciones adheridas.",
-    "img": "https://www.beneficiosbancognb.com.py/imagenes/3826_petrobras-07-2024-web.png",
-    "href": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/275",
-    "bankId": "gnb",
-    "bankShort": "GNB",
-    "bankColor": "#10B981",
-    "category": "⛽ Combustible",
-    "discount_percent": 20,
-    "days": [
-      "Miércoles"
-    ],
-    "installments": null,
-    "validity": "Del 01 de julio al 30 de diciembre del 2026",
     "expired": false
   },
   {
@@ -7116,24 +7080,6 @@
     ],
     "installments": null,
     "validity": "Del 06 de julio al 31 de diciembre del 2026",
-    "expired": false
-  },
-  {
-    "id": "gnb-aaa1f408",
-    "title": "Farmavip",
-    "desc": "20% de reintegro los días miércoles\n \nDel 12 de agosto al 30 de diciembre del 2026.\n\n20% de reintegro para pagos con tarjetas de crédito Mastercard del Banco GNB Paraguay todos los miércoles.\nTope de compra mensual: Gs. 1.000.000 (guaraníes un millón) por cuenta de tarjeta de crédito (incluye titulares y adicionales), el cual aplica en forma conjunta a todos los locales del comercio.\nEl 10% del descuento será aplicado en mostrador por el comercio al momento del pago y el porcentaje restante vía reintegro en el extracto del cliente lo cual será reflejado al cierre o podrá visualizarlo en su app en los movimientos mensuales de su tarjeta.\nNo aplica para pedidos realizados vía delivery y/o e-commerce.\nNo acumulable con otras promociones.",
-    "img": "https://www.beneficiosbancognb.com.py/imagenes/4376_farmavip-2024-web.png",
-    "href": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/380",
-    "bankId": "gnb",
-    "bankShort": "GNB",
-    "bankColor": "#10B981",
-    "category": "💊 Salud y belleza",
-    "discount_percent": 20,
-    "days": [
-      "Miércoles"
-    ],
-    "installments": null,
-    "validity": "Del 12 de agosto al 30 de diciembre del 2026",
     "expired": false
   },
   {
@@ -7341,24 +7287,6 @@
     ],
     "installments": 12,
     "validity": "Del 05 de enero al 31 de diciembre del 2026",
-    "expired": false
-  },
-  {
-    "id": "gnb-44fe47d6",
-    "title": "Farmalife",
-    "desc": "20% de reintegro los días miércoles.\n \nDel 05 de agosto al 30 de diciembre del 2026.\n\n20% de reintegro para pagos con tarjetas de crédito Mastercard del Banco GNB Paraguay todos los miércoles.\nTope de compra mensual: Gs. 1.000.000 (guaraníes un millón) por cuenta de tarjeta de crédito (incluye titulares y adicionales), el cual aplica en forma conjunta a todos los locales del comercio.\nNo acumulable con otras promociones.\nNo aplica para pedidos realizados vía delivery y/o e-commerce.\nNo participan de la promoción las tarjetas de débito y crédito; Visa, de afinidades Empresariales, Corporativas, Gift Card, Gourmet y Prepagas.",
-    "img": "https://www.beneficiosbancognb.com.py/imagenes/4978_farmalife-2025-web.png",
-    "href": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/555",
-    "bankId": "gnb",
-    "bankShort": "GNB",
-    "bankColor": "#10B981",
-    "category": "💊 Salud y belleza",
-    "discount_percent": 20,
-    "days": [
-      "Miércoles"
-    ],
-    "installments": null,
-    "validity": "Del 05 de agosto al 30 de diciembre del 2026",
     "expired": false
   },
   {
@@ -7648,24 +7576,6 @@
     ],
     "installments": 12,
     "validity": "Del 05 de enero al 31 de diciembre del 2026",
-    "expired": false
-  },
-  {
-    "id": "gnb-edb146b6",
-    "title": "Tonina",
-    "desc": "20% de descuento todos los miércoles + 12 cuotas sin intereses todos los días.\n \nDel 01 de julio al 30 de diciembre del 2026.\n\n20% de descuento para pagos con tarjetas de crédito del Banco GNB Paraguay los días miércoles.\nEl 10% del descuento será aplicado en caja/mostrador al momento del pago hasta un tope de compra mensual de Gs. 1.000.000 y 10% vía reintegro en el extracto del cliente hasta un tope de reintegro mensual de Gs. 50.000.\nHasta 12 cuotas sin intereses para pagos con tarjetas de crédito del Banco GNB Paraguay.\nPara el fraccionamiento de las cuotas el cliente deberá solicitar/seleccionar la cantidad de cuotas que desea al momento del pago. Las cuotas se verán reflejadas en el extracto del cliente.\nLos reintegros serán reflejados de manera automática en el extracto del cliente, en un período de 24 a 48hs hábiles luego de la compra.\nBeneficio aplica únicamente a una tarjeta de crédito por compra.\nBeneficio no aplica para pagos con QR ni pedidos por delivery.\nNo acumulable con otras promociones.",
-    "img": "https://www.beneficiosbancognb.com.py/imagenes/2540_tonina-10-2023-web.png",
-    "href": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/52",
-    "bankId": "gnb",
-    "bankShort": "GNB",
-    "bankColor": "#10B981",
-    "category": "Otros",
-    "discount_percent": 20,
-    "days": [
-      "Todos"
-    ],
-    "installments": 12,
-    "validity": "Del 01 de julio al 30 de diciembre del 2026",
     "expired": false
   },
   {
@@ -10026,6 +9936,726 @@
     "expired": false
   },
   {
+    "id": "itau-9cb04a95",
+    "title": "Converse",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/Converse_136x96.jpg",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=1420",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "📱 Tecnología",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-4a974526",
+    "title": "TL Sports & Outdoors",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/LOGO_TLSPORT_136x96.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=1493",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "🏋️ Deportes y fitness",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-0f702d83",
+    "title": "TL Home",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/logo.136x96f17bc62d-ec86-4db6-a4a5-0f665d1105e9.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=31260",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "📱 Tecnología",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-f465fd72",
+    "title": "Totto",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/totto_136x96bc03e5e1-15e1-459c-8fe1-da4252ec30ce.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=30233",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "📱 Tecnología",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-c900b93b",
+    "title": "Under Armour",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/Under_Armou_136x96.jpg",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=30038",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "📱 Tecnología",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-d5e4d97c",
+    "title": "Dejando Huellas",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/dejandohuellas_280x160.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=30831",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "📱 Tecnología",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-06ce4720",
+    "title": "Estoy Jugueteria",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/estoy_136x96px.jpg",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=30144",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "🧸 Niños",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-2e1eabad",
+    "title": "Cootchy Coo",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/cootchycoo_136x969b65b398-d392-4c59-a5fa-ff892351e545.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=30204",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "📱 Tecnología",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-35df5ca8",
+    "title": "American Look",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/AL_136x960003df91-2e0c-448c-9549-0b1ee6204919.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=1251",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "📱 Tecnología",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-e0c3986f",
+    "title": "Hering",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/Hering.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=1600",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "📱 Tecnología",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-46a44f96",
+    "title": "HEY DUDE",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/heydude136x96841f0910-c30a-4d2b-91c0-e8db2aabd61f.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=32107",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "📱 Tecnología",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-f287addc",
+    "title": "Hoka",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/hoka.136x964002457d-c075-43e9-9de3-2d5a474eec4c.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=31740",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "📱 Tecnología",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-c9084208",
+    "title": "KENNETH COLE",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/KENNETHCOLE136X9614613578-60e6-48df-805d-0b27b385d387.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=32108",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "📱 Tecnología",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-2f418257",
+    "title": "Moss",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/Logo_Moss_136x96.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=30683",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "📱 Tecnología",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-a1a6869d",
+    "title": "New Balance",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/New_balance_136x96.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=1272",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "👗 Moda",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-b15bfd5e",
+    "title": "Nueva Americana",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/nuevaamericana_logo_136x96_1120.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=1044",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "📱 Tecnología",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-8f9a2916",
+    "title": "Outdoors",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/outdoors_136x9643b4363c-d8b8-464d-92ea-c76d25d50719.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=1299",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "🏋️ Deportes y fitness",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-c637be83",
+    "title": "PIECITOS",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/piecitos136x96f87322c3-fd4f-4751-92ab-b213fa745403.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=31974",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "📱 Tecnología",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-a65ae59c",
+    "title": "Plaza Hogar",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/plazahogar_136x9606bb0d52-fb46-45a8-a263-09566add0f77.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=1316",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "🏠 Hogar",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-190abad8",
+    "title": "Puma",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/puma_136x96436308c2-ce3f-47d5-9e52-ee069cecfe5d.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=30095",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "📱 Tecnología",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-cba0aed7",
+    "title": "Quiksilver",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/Quiksilver_136x96px.jpg",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=30019",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "📱 Tecnología",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-ce030764",
+    "title": "Sallustro Sport",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/sallustro_136x96574dff50-efa0-4a5b-b29a-7be0c55f3411.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=31264",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "🏋️ Deportes y fitness",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-c41e3d33",
+    "title": "Skechers",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/Skechers.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=1451",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "👗 Moda",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-acd30901",
+    "title": "Sport House",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/Sport_house.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=1456",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "🏋️ Deportes y fitness",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-083f033d",
+    "title": "Aeropostale",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/Aeropostale.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=30079",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "📱 Tecnología",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-93ab254a",
+    "title": "Crocs",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/Crocs_136x96px.jpg",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=1432",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "👗 Moda",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-cf7cac42",
+    "title": "Cyclesport",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/cyclesport_136x96px.jpg",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=1433",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "🏋️ Deportes y fitness",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-3527e6d7",
+    "title": "E-Cycles",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/logo_ecycles_136x96.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=30391",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "📱 Tecnología",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-196796e9",
+    "title": "Feria Asunción",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/Feria_136x9698c714d6-b38c-4b37-9f22-d09a5ac61dbf.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=1171",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "📱 Tecnología",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-15480389",
+    "title": "Gap Kids",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/gap_kids_136x96px.jpg",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=30147",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "🧸 Niños",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-68bcf14e",
+    "title": "Guess",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/Guess_136x96.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=30088",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "📱 Tecnología",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-4c8ffbf7",
+    "title": "Henley",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/henley_136x960632e847-469e-4c89-ad06-dbd62028e9b0.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=31148",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "📱 Tecnología",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-fba0580d",
+    "title": "Hering Kids",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/Hering-kids-136x96px.jpg",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=30205",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "🧸 Niños",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-65a48e60",
+    "title": "Cole Haan",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/Cole_Haan_136x96.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=30084",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "📱 Tecnología",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-67f4d25c",
+    "title": "Hola Bebe",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/holabebe_logo_136x96.jpg",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=1603",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "🧸 Niños",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-93673318",
+    "title": "Bike Spirit",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/BikeSpirit_36x96px.jpg",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=1609",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "📱 Tecnología",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-1f7258a4",
+    "title": "Cat",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/CAT-logo-136x90px.jpg",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=1371",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "📱 Tecnología",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-f28be422",
+    "title": "Coi Coi",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/coicoi_136x96.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=1416",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "📱 Tecnología",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-f6f3cfc3",
+    "title": "Universal",
+    "desc": "25 % Hasta con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro más 5% adicional pagando con billeteras (Google Pay y Apple Pay) y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro más 5% adicional pagando billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. No acumulable con otras promociones. ARETE: Aplica en jugueterías. No aplica a compras online. AEROPOSTALE, AMERICAN LOOK, KENNETH COLE, OUTLET AMERICAN LOOK/SPORTHOUSE, OUTLET KAPPA, OUTLET PUMA STORE, OUTLET SPORT HOUSE, PUMA STORE, SKECHERS STORE, SPORT HOUSE: No aplica Marca Nox, On, Veja, New Balance, Brooks y Mizuno. CROCS: No aplica a Crocband Adultos y Jibbitz. CONVERSE, GAP, HERING, HERING KIDS, MOSS, NUEVA AMERICANA, SALLUSTRO SPORTS, UNDER ARMOUR, UNIVERSAL IMPORT: Aplica a sección niños. E-CYCLES: Aplica 10% para las bicicletas Look y Felt. EUREKA KIDS: No aplica el adicional con billeteras. Aplica a Shopping Mariscal, Shopping del Sol y Marketplace. FILA, HENLEY, HOKA, QUIKSILVER, TL HOME, TL SPORTS: Aplica a productos de línea regular. Aplica 15% de descuento a productos de la marca ON. No acumulable con otras promociones ni descuentos vigentes. FERIA ASUNCIÓN: Aplica exclusivamente a productos para niños: juguetería, indumentaria, calzados, mochilas y cartucheras. HOLA BEBE: Aplica a muebles y confecciones nacionales. Aplica 10% a productos importados. PLAZA HOGAR: Aplica en jugueterías. PLANET TOYS: No aplica el adicional con billeteras. Aplica a local Paseo la Galería.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/universal-import.jpg",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16897&c=1098",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "📱 Tecnología",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-cb60d768",
+    "title": "Planet Toys",
+    "desc": "15 % con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito de Itaú. Tenes 15% de ahorro más 5% adicional pagando con billeteras y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: Tenes 15% de ahorro mas 5% adicional pagando con billeteras y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones. CUNA BELLA: No aplica a muebles.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/planetoy_136x963b177fc1-cd91-4a44-972e-12e5b5fd9082.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16915&c=31118",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "💳 Servicios",
+    "discount_percent": 15,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
+    "expired": false
+  },
+  {
     "id": "itau-f6cad2c5",
     "title": "Parana Colchones",
     "desc": "20 % con 10 Cuotas sin intereses\n\n29 de diciembre de 2026 al 30 de marzo de 2027. Pagando con tus tarjetas de crédito de Itaú. Tenes 20% de ahorro y hasta 10 cuotas sin intereses. Aplica para la ciudad de Encarnación.\n\nVigencia: Del 29/12/2026 al 30/03/2027\n\nBeneficio: Tenes 20% de ahorro y hasta 10 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 10 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
@@ -10372,7 +11002,7 @@
   {
     "id": "itau-fcc8b658",
     "title": "Areté",
-    "desc": "20 % con tarjeta de crédito\n\nDesde el 1 de marzo hasta el 31 de diciembre de 2026. Pagando con tus tarjetas de crédito VISA INFINITE y AMEX PLATINUM de Itaú. Tenes 20% de reintegro. Aplica los domingos. Aplica en consumo familiar. Tope de compra Gs. 3.000.000. Tope de compra por mes, por cliente (titular + adicional) en rubro supermercados, no acumulable con otras promociones.\n\nVigencia: Del 04/01/2026 al 31/12/2026\n\nBeneficio: 20% de ahorro\n\nBases y condiciones: *Aplica TARJETA FISICA, QR, GOOGLE PAY y APPLE PAY. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "desc": "20 % con tarjeta de crédito\n\nAplica los domingos 3, 10 y 24 de enero de 2027. Pagando con tus tarjetas de crédito VISA INFINITE y AMEX PLATINUM de Itaú. Tenes 20% de reintegro. Aplica los domingos. Aplica en consumo familiar. Tope de compra Gs. 2.000.000. Tope de compra por mes, por cliente (titular + adicional) en rubro supermercados, no acumulable con otras promociones.\n\nVigencia: Del 04/01/2026 al 24/01/2027\n\nBeneficio: 20% de reintegro\n\nBases y condiciones: *Aplica TARJETA FISICA, QR, GOOGLE PAY y APPLE PAY. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
     "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/arete_136x963cf6fb5f-e090-4613-9bf2-b959eff06d05.png",
     "href": "https://www.itau.com.py/beneficios2/Detalle?b=16427&c=31447",
     "bankId": "itau",
@@ -10384,13 +11014,13 @@
       "Domingo"
     ],
     "installments": null,
-    "validity": "Desde el 1 de marzo hasta el 31 de diciembre de 2026",
+    "validity": "Del 04/01/2026 al 24/01/2027",
     "expired": false
   },
   {
     "id": "itau-db7b9e40",
     "title": "Super Real",
-    "desc": "20 % con tarjeta de crédito\n\nDesde el 2 de marzo hasta el 31 de diciembre de 2026. Pagando con tus tarjetas de crédito VISA INFINITE y AMEX PLATINUM de Itaú. Tenes 20% de reintegro. Aplica los lunes. Tope de compra Gs. 3.000.000 por cuenta/tarjeta en rubro supermercados. No acumulable con otras promociones.\n\nVigencia: Del 01/09/2025 al 31/12/2026\n\nBeneficio: 20% de ahorro\n\nBases y condiciones: *Aplica a compras por la web y locales físicos. Aplica TARJETA FISICA, QR, GOOGLE PAY y APPLE PAY. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "desc": "20 % con tarjeta de crédito\n\nAplica los LUNES 4, 11 y 25 de enero. Pagando con tus tarjetas de crédito VISA INFINITE y AMEX PLATINUM de Itaú. Tenes 20% de reintegro. Aplica en consumo familiar. Tope de compra Gs. 2.000.000. Tope de compra por mes, por cliente (titular + adicional) en rubro supermercados, no acumulable con otras promociones. LEER BASES Y CONDICIONES.\n\nVigencia: Del 01/09/2025 al 25/01/2027\n\nBeneficio: 20% de ahorro\n\nBases y condiciones: *Aplica a compras por la web y locales físicos. Aplica TARJETA FISICA, QR, GOOGLE PAY y APPLE PAY. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
     "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/real_136x96104a55e8-48ee-46c8-9792-1fdb4dcc06cd.png",
     "href": "https://www.itau.com.py/beneficios2/Detalle?b=16429&c=31460",
     "bankId": "itau",
@@ -10402,7 +11032,7 @@
       "Lunes"
     ],
     "installments": null,
-    "validity": "Desde el 2 de marzo hasta el 31 de diciembre de 2026",
+    "validity": "Del 01/09/2025 al 25/01/2027",
     "expired": false
   },
   {
@@ -10976,7 +11606,7 @@
   {
     "id": "itau-37104556",
     "title": "Stock",
-    "desc": "20 % con tarjeta de crédito\n\nDesde el 7 de marzo hasta el 31 de diciembre de 2026. Pagando con tus tarjetas de crédito VISA INFINITE Y AMEX PLATINUM de Itaú. Tenes 20% de reintegro. Aplica los sábados. Tope de compra Gs.3.000.000. Tope de compra por mes, por cliente (titular + adicional) en rubro supermercados. Aplica para consumo familiar.\n\nVigencia: Del 06/09/2025 al 31/12/2026\n\nBeneficio: 20% de ahorro\n\nBases y condiciones: Aplica TARJETA FISICA, QR, GOOGLE PAY y APPLE PAY. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "desc": "20 % con tarjeta de crédito\n\nAplica los sábados 2 y 23 de enero de 2027. Pagando con tus tarjetas de crédito VISA INFINITE Y AMEX PLATINUM de Itaú. Tenes 20% de reintegro. Aplica los sábados. Tope de compra Gs.2.000.000. Tope de compra por mes, por cliente (titular + adicional) en rubro supermercados. Aplica para consumo familiar.\n\nVigencia: Del 06/09/2025 al 23/01/2027\n\nBeneficio: 20% de ahorro\n\nBases y condiciones: Aplica TARJETA FISICA, QR, GOOGLE PAY y APPLE PAY. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
     "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/LogoStock136x96.jpg",
     "href": "https://www.itau.com.py/beneficios2/Detalle?b=16586&c=1457",
     "bankId": "itau",
@@ -10988,13 +11618,13 @@
       "Sábado"
     ],
     "installments": null,
-    "validity": "Desde el 7 de marzo hasta el 31 de diciembre de 2026",
+    "validity": "Del 06/09/2025 al 23/01/2027",
     "expired": false
   },
   {
     "id": "itau-62d0e920",
     "title": "SuperSeis",
-    "desc": "20 % con tarjeta de crédito\n\nDesde el 7 de marzo hasta el 31 de diciembre de 2026. Pagando con tus tarjetas de crédito VISA INFINITE Y AMEX PLATINUM de Itaú. Tenes 20% de reintegro. Aplica los sábados. Tope de compra Gs.3.000.000. Tope de compra por mes, por cliente (titular + adicional) en rubro supermercados. Aplica para consumo familiar.\n\nVigencia: Del 06/09/2025 al 31/12/2026\n\nBeneficio: 20% de ahorro\n\nBases y condiciones: Aplica TARJETA FISICA, QR, GOOGLE PAY y APPLE PAY. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "desc": "20 % con tarjeta de crédito\n\nAplica los sábados 2 y 23 de enero de 2027. Pagando con tus tarjetas de crédito VISA INFINITE Y AMEX PLATINUM de Itaú. Tenes 20% de reintegro. Aplica los sábados. Tope de compra Gs.2.000.000. Tope de compra por mes, por cliente (titular + adicional) en rubro supermercados. Aplica para consumo familiar.\n\nVigencia: Del 06/09/2025 al 23/01/2027\n\nBeneficio: 20% de ahorro\n\nBases y condiciones: Aplica TARJETA FISICA, QR, GOOGLE PAY y APPLE PAY. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
     "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/LogoS6136x96jpg.jpg",
     "href": "https://www.itau.com.py/beneficios2/Detalle?b=16586&c=1464",
     "bankId": "itau",
@@ -11006,7 +11636,25 @@
       "Sábado"
     ],
     "installments": null,
-    "validity": "Desde el 7 de marzo hasta el 31 de diciembre de 2026",
+    "validity": "Del 06/09/2025 al 23/01/2027",
+    "expired": false
+  },
+  {
+    "id": "itau-01545181",
+    "title": "Fabric Sushi",
+    "desc": "40 Pago con Amex con tarjeta de crédito\n\nEl 1 al 31 de enero de 2027. Tenes 40% de ahorro con tu tarjeta de crédito Itaú AMEX Platinum. Aplica en almuerzo y cena. No aplica a delivery y take a way.\n\nVigencia: Del 01/01/2027 al 31/01/2027\n\nBeneficio: Tenes 40% de ahorro\n\nBases y condiciones: *Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, MasterCard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/FABRIC_136X96c7574fc7-b519-4c32-99cc-b7ee35236d9d.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=17099&c=31484",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "🍽️ Gastronomía",
+    "discount_percent": 40,
+    "days": [
+      "Todos"
+    ],
+    "installments": 40,
+    "validity": "Del 01/01/2027 al 31/01/2027",
     "expired": false
   },
   {
@@ -11309,24 +11957,6 @@
     ],
     "installments": 10,
     "validity": "Hasta el 31 de diciembre de 2026",
-    "expired": false
-  },
-  {
-    "id": "itau-338ebfca",
-    "title": "Plaza Hogar",
-    "desc": "20 % con 10 Cuotas sin intereses\n\nDel 28 de enero hasta el 30 de Diciembre de 2026. Pagando con tus tarjetas de crédito VISA INFINITE Y AMEX PLATINUM Itaú. Tenes 20% de ahorro mas 10 cuotas sin intereses. Aplica el ultimo miércoles de cada mes durante la vigencia de la promo.\n\nVigencia: Del 28/01/2026 al 30/12/2026\n\nBeneficio: 20% de ahorro y hasta 10 cuotas sin intereses.\n\nBases y condiciones: Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 10 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/plazahogar_136x9606bb0d52-fb46-45a8-a263-09566add0f77.png",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16782&c=1316",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "🏠 Hogar",
-    "discount_percent": 20,
-    "days": [
-      "Miércoles"
-    ],
-    "installments": 10,
-    "validity": "Del 28 de enero hasta el 30 de Diciembre de 2026",
     "expired": false
   },
   {
@@ -12076,7 +12706,7 @@
   {
     "id": "itau-79b9446c",
     "title": "Areté",
-    "desc": "15 % con tarjeta de crédito\n\nDesde el 1 de marzo hasta el 31 de diciembre de 2026. Pagando con tus tarjetas de crédito de Itaú. Tenes 15% de reintegro. Tope de compra por mes, por cliente (titular + adicional) en rubro supermercados. Aplica los domingos. Aplica a consumo familiar. LEER BASES Y CONDICIONES.\n\nVigencia: Del 04/01/2026 al 31/12/2026\n\nBeneficio: Tenes 15% de ahorro.\n\nBases y condiciones: Aplica TARJETA FISICA, QR, GOOGLE PAY y APPLE PAY. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones. Tope de compra de Gs. 3.000.000 para AMEX PLATINUM/VISA INFINITE. Tope de compra de Gs. 1.500.000 para TC PREMIUM. Tope de compra de Gs. 500.000 para TC ORO. Tope de compra de Gs. 300.000 para TC CLASICAS.",
+    "desc": "15 % con tarjeta de crédito\n\nAplica los domingos 3, 10 y 24 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 15% de reintegro. Tope de compra por mes, por cliente (titular + adicional) en rubro supermercados. LEER BASES Y CONDICIONES. Aplica para consumo familiar.\n\nVigencia: Del 04/01/2026 al 24/01/2027\n\nBeneficio: Tenes 15% de ahorro.\n\nBases y condiciones: Aplica TARJETA FISICA, QR, GOOGLE PAY y APPLE PAY. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones. Personal Bank – Visa INFINITE y AMEX Platinum tope de compra Gs. 2.000.000 Gs. por cuenta / tarjeta por mes. Premium tope de compra Gs. 1.000.000 Gs. por cuenta / tarjeta por mes. Oro tope de compra Gs. 500.000 Gs. por cuenta / tarjeta por mes. Clásica tope de compra Gs. 200.000 Gs. por cuenta / tarjeta por mes.",
     "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/arete_136x963cf6fb5f-e090-4613-9bf2-b959eff06d05.png",
     "href": "https://www.itau.com.py/beneficios2/Detalle?b=16929&c=31447",
     "bankId": "itau",
@@ -12088,7 +12718,7 @@
       "Domingo"
     ],
     "installments": null,
-    "validity": "Desde el 1 de marzo hasta el 31 de diciembre de 2026",
+    "validity": "Del 04/01/2026 al 24/01/2027",
     "expired": false
   },
   {
@@ -12130,7 +12760,7 @@
   {
     "id": "itau-7b5cd8a2",
     "title": "Super Real",
-    "desc": "15 % con tarjeta de crédito\n\nDesde el 2 de marzo hasta el 31 de diciembre de 2026. Pagando con tus tarjetas de crédito Itaú. Tenés 15% de reintegro. Aplica los LUNES. Aplica en consumo familiar. Tope de compra por mes, por cliente (titular + adicional) en rubro supermercados. LEER BASES Y CONDICIONES.\n\nVigencia: Del 06/10/2025 al 31/12/2026\n\nBeneficio: 15% de ahorro.\n\nBases y condiciones: *Aplica a compras por la web y locales físicos. Aplica TARJETA FISICA, QR, GOOGLE PAY y APPLE PAY. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre - pagas. Las tarjetas de créditos que acumulan puntos son Visa Infinite, Interventajas, American Express (Platimun, Gold y Green), Visa Platimun, Mastercard Black; afinidad Club Centenario y Touring. Las Tarjetas de crédito con las afinidades LATAM y AAdvantage acumulan en sus respectivos programas. No acumulable con otras promociones. Tope de compra de Gs. 3.000.000 para AMEX PLATINUM/VISA INFINITE. Tope de compra de Gs. 1.500.000 para TC PREMIUM. Tope de compra de Gs. 500.000 para TC ORO. Tope de compra de Gs. 300.000 para TC CLASICAS.",
+    "desc": "15 % con tarjeta de crédito\n\nDesde el 4 al 25 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenés 15% de reintegro. Aplica los LUNES 4, 11 y 25 de enero. Aplica en consumo familiar. Tope de compra por mes, por cliente (titular + adicional) en rubro supermercados. LEER BASES Y CONDICIONES.\n\nVigencia: Del 06/10/2025 al 25/01/2027\n\nBeneficio: 15% de ahorro.\n\nBases y condiciones: *Aplica a compras por la web y locales físicos. Aplica TARJETA FISICA, QR, GOOGLE PAY y APPLE PAY. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre - pagas. Las tarjetas de créditos que acumulan puntos son Visa Infinite, Interventajas, American Express (Platimun, Gold y Green), Visa Platimun, Mastercard Black; afinidad Club Centenario y Touring. Las Tarjetas de crédito con las afinidades LATAM y AAdvantage acumulan en sus respectivos programas. No acumulable con otras promociones. Personal Bank – Visa INFINITE y AMEX Platinum tope de compra Gs. 2.000.000 Gs. por cuenta / tarjeta por mes. Premium tope de compra Gs. 1.000.000 Gs. por cuenta / tarjeta por mes. Oro tope de compra Gs. 500.000 Gs. por cuenta / tarjeta por mes. Clásica tope de compra Gs. 200.000 Gs. por cuenta / tarjeta por mes.",
     "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/real_136x96104a55e8-48ee-46c8-9792-1fdb4dcc06cd.png",
     "href": "https://www.itau.com.py/beneficios2/Detalle?b=15535&c=31460",
     "bankId": "itau",
@@ -12142,13 +12772,13 @@
       "Lunes"
     ],
     "installments": null,
-    "validity": "Desde el 2 de marzo hasta el 31 de diciembre de 2026",
+    "validity": "Del 06/10/2025 al 25/01/2027",
     "expired": false
   },
   {
     "id": "itau-9f402773",
     "title": "Delimarket",
-    "desc": "20 % con tarjeta de crédito\n\nDesde el 7 de marzo hasta el 31 de diciembre de 2026. Pagando con tus tarjetas de crédito PREMIUM Itaú. Tenes 20% de reintegro. Aplica todos los sábados. Tope de compra para tarjetas VISA PLATINUM, INTERVENTAJAS PLATINUM, AADVANTAGE PLATINUM, VISA PLATINUM CENTENARIO, LATAM PLATINUM, MC BLACK de Gs. 1.500.000. Tope de compra para tarjetas VISA INFINITE y AMEX PLATINUM de Gs. 3.000.000. Tope de compra por mes, por cliente (titular + adicional) en rubro supermercados. Aplica para consumo familiar.\n\nVigencia: Del 06/09/2025 al 31/12/2026\n\nBeneficio: 20% de reintegro\n\nBases y condiciones: *Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones. Tope de compra de Gs. 3.000.000 para AMEX PLATINUM/VISA INFINITE. Tope de compra de Gs. 1.500.000 para TC PREMIUM.",
+    "desc": "20 % con tarjeta de crédito\n\nAplica los sábados 2 y 23 de enero de 2027. Pagando con tus tarjetas de crédito PREMIUM Itaú. Tenes 20% de reintegro. Tope de compra para tarjetas VISA PLATINUM, INTERVENTAJAS PLATINUM, AADVANTAGE PLATINUM, VISA PLATINUM CENTENARIO, LATAM PLATINUM, MC BLACK de Gs. 1.000.000. Tope de compra para tarjetas VISA INFINITE y AMEX PLATINUM de Gs. 2.000.000. Tope de compra por mes, por cliente (titular + adicional) en rubro supermercados. Aplica para consumo familiar.\n\nVigencia: Del 06/09/2025 al 23/01/2027\n\nBeneficio: 20% de reintegro\n\nBases y condiciones: *Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones. Tope de compra de Gs. 2.000.000 para AMEX PLATINUM/VISA INFINITE. Tope de compra de Gs. 1.000.000 para TC PREMIUM.",
     "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/LogoDelimarket136x96.jpg",
     "href": "https://www.itau.com.py/beneficios2/Detalle?b=16584&c=30064",
     "bankId": "itau",
@@ -12160,13 +12790,13 @@
       "Sábado"
     ],
     "installments": null,
-    "validity": "Desde el 7 de marzo hasta el 31 de diciembre de 2026",
+    "validity": "Del 06/09/2025 al 23/01/2027",
     "expired": false
   },
   {
     "id": "itau-15a27da9",
     "title": "Stock",
-    "desc": "15 % con tarjeta de crédito\n\nDesde el 7 de marzo hasta el 31 de diciembre de 2026. Pagando con tus tarjetas de crédito Itaú. Tenes 15% de reintegro. Aplica todos los sábados. Tope de compra por mes, por cliente (titular + adicional) en rubro supermercados. LEER BASES Y CONDICIONES. Aplica para consumo familiar.\n\nVigencia: Del 06/09/2025 al 31/12/2026\n\nBeneficio: 15% de ahorro.\n\nBases y condiciones: Aplica TARJETA FISICA, QR, GOOGLE PAY y APPLE PAY. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones. Tope de compra de Gs. 3.000.000 para AMEX PLATINUM/VISA INFINITE. Tope de compra de Gs. 1.500.000 para TC PREMIUM. Tope de compra de Gs. 500.000 para TC ORO. Tope de compra de Gs. 300.000 para TC CLASICAS.",
+    "desc": "15 % con tarjeta de crédito\n\nAplica los sábados 2 y 23 de enero. Pagando con tus tarjetas de crédito Itaú. Tenes 15% de reintegro. Tope de compra por mes, por cliente (titular + adicional) en rubro supermercados. LEER BASES Y CONDICIONES. Aplica para consumo familiar.\n\nVigencia: Del 06/09/2025 al 23/01/2027\n\nBeneficio: 15% de ahorro.\n\nBases y condiciones: Aplica TARJETA FISICA, QR, GOOGLE PAY y APPLE PAY. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones. Personal Bank – Visa INFINITE y AMEX Platinum tope de compra Gs. 2.000.000 Gs. por cuenta / tarjeta por mes. Premium tope de compra Gs. 1.000.000 Gs. por cuenta / tarjeta por mes. Oro tope de compra Gs. 500.000 Gs. por cuenta / tarjeta por mes. Clásica tope de compra Gs. 200.000 Gs. por cuenta / tarjeta por mes.",
     "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/LogoStock136x96.jpg",
     "href": "https://www.itau.com.py/beneficios2/Detalle?b=16585&c=1457",
     "bankId": "itau",
@@ -12178,13 +12808,13 @@
       "Sábado"
     ],
     "installments": null,
-    "validity": "Desde el 7 de marzo hasta el 31 de diciembre de 2026",
+    "validity": "Del 06/09/2025 al 23/01/2027",
     "expired": false
   },
   {
     "id": "itau-419fc573",
     "title": "SuperSeis",
-    "desc": "15 % con tarjeta de crédito\n\nDesde el 7 de marzo hasta el 31 de diciembre de 2026. Pagando con tus tarjetas de crédito Itaú. Tenes 15% de reintegro. Aplica todos los sábados. Tope de compra por mes, por cliente (titular + adicional) en rubro supermercados. LEER BASES Y CONDICIONES. Aplica para consumo familiar.\n\nVigencia: Del 06/09/2025 al 31/12/2026\n\nBeneficio: 15% de ahorro.\n\nBases y condiciones: Aplica TARJETA FISICA, QR, GOOGLE PAY y APPLE PAY. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones. Tope de compra de Gs. 3.000.000 para AMEX PLATINUM/VISA INFINITE. Tope de compra de Gs. 1.500.000 para TC PREMIUM. Tope de compra de Gs. 500.000 para TC ORO. Tope de compra de Gs. 300.000 para TC CLASICAS.",
+    "desc": "15 % con tarjeta de crédito\n\nAplica los sábados 2 y 23 de enero. Pagando con tus tarjetas de crédito Itaú. Tenes 15% de reintegro. Tope de compra por mes, por cliente (titular + adicional) en rubro supermercados. LEER BASES Y CONDICIONES. Aplica para consumo familiar.\n\nVigencia: Del 06/09/2025 al 23/01/2027\n\nBeneficio: 15% de ahorro.\n\nBases y condiciones: Aplica TARJETA FISICA, QR, GOOGLE PAY y APPLE PAY. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones. Personal Bank – Visa INFINITE y AMEX Platinum tope de compra Gs. 2.000.000 Gs. por cuenta / tarjeta por mes. Premium tope de compra Gs. 1.000.000 Gs. por cuenta / tarjeta por mes. Oro tope de compra Gs. 500.000 Gs. por cuenta / tarjeta por mes. Clásica tope de compra Gs. 200.000 Gs. por cuenta / tarjeta por mes.",
     "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/LogoS6136x96jpg.jpg",
     "href": "https://www.itau.com.py/beneficios2/Detalle?b=16585&c=1464",
     "bankId": "itau",
@@ -12196,7 +12826,7 @@
       "Sábado"
     ],
     "installments": null,
-    "validity": "Desde el 7 de marzo hasta el 31 de diciembre de 2026",
+    "validity": "Del 06/09/2025 al 23/01/2027",
     "expired": false
   },
   {
@@ -12215,6 +12845,24 @@
     ],
     "installments": null,
     "validity": "El 21 de enero de 2027",
+    "expired": false
+  },
+  {
+    "id": "itau-86fa81e4",
+    "title": "EurekaKids",
+    "desc": "20 % con 6 Cuotas sin intereses\n\nDel 4 al 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenés 20% de ahorro y hasta 6 cuotas sin intereses.\n\nVigencia: Del 04/01/2027 al 06/01/2027\n\nBeneficio: 20% de ahorro y hasta 6 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/eureka.136x96304beef9-ec44-4510-a449-aad67fa1ccbe.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=14948&c=30415",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "🧸 Niños",
+    "discount_percent": 20,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 04/01/2027 al 06/01/2027",
     "expired": false
   },
   {
@@ -12316,7 +12964,7 @@
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "💊 Salud y belleza",
+    "category": "📱 Tecnología",
     "discount_percent": 5,
     "days": [
       "Todos"
@@ -12582,19 +13230,19 @@
   {
     "id": "itau-410faca0",
     "title": "Alemania Cell",
-    "desc": "18 Cuotas sin intereses con tarjeta de crédito\n\nDel 1 al 31 de diciembre de 2026. Pagando con tus tarjetas de crédito Itaú. Tenes hasta 18 cuotas sin intereses.\n\nVigencia: Del 09/09/2026 al 31/12/2026\n\nBeneficio: Tenes hasta 18 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 18 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "desc": "18 Cuotas sin intereses con 20 %\n\nHasta el 6 de enero de 2027. Pagando con tus tarjetas de crédito Itaú tenes 20% de ahorro y hasta 18 cuotas sin intereses. Aplica sobre precio de lista.\n\nVigencia: Del 09/09/2026 al 06/01/2027\n\nBeneficio: Tenes 20% de ahorro y hasta 18 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 18 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
     "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/ALEMANIA_136X96104eea50-ccaa-4213-9c92-7d0aed099cba.png",
     "href": "https://www.itau.com.py/beneficios2/Detalle?b=15845&c=30922",
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
     "category": "Otros",
-    "discount_percent": null,
+    "discount_percent": 20,
     "days": [
       "Todos"
     ],
     "installments": 18,
-    "validity": "Del 09/09/2026 al 31/12/2026",
+    "validity": "Hasta el 6 de enero de 2027",
     "expired": false
   },
   {
@@ -13300,6 +13948,24 @@
     "expired": false
   },
   {
+    "id": "itau-1561ad3a",
+    "title": "Zora",
+    "desc": "6 Cuotas sin intereses con 25 % Hasta\n\nDel 30 de diciembre de 2026 al 3 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de ahorro con tarjeta de crédito Itaú + 5% pagando con GPAY y APPLE PAY + hasta 6 cuotas sin intereses\n\nVigencia: Del 30/12/2026 al 03/01/2027\n\nBeneficio: Tenes 20% de ahorro con tarjeta de crédito Itaú + 5% pagando con GPAY y APPLE PAY + hasta 6 cuotas sin intereses\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/logo.136x9689ddb638-c9a5-4718-a003-3f5ae874afff.png",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16940&c=31928",
+    "bankId": "itau",
+    "bankShort": "Itaú",
+    "bankColor": "#FF6B00",
+    "category": "📱 Tecnología",
+    "discount_percent": 25,
+    "days": [
+      "Todos"
+    ],
+    "installments": 6,
+    "validity": "Del 30 de diciembre de 2026 al 3 de enero de 2027",
+    "expired": false
+  },
+  {
     "id": "itau-c214b5f8",
     "title": "Todo Costura",
     "desc": "12 Cuotas sin intereses con tarjeta de crédito\n\nHasta el 31 de diciembre de 2026. Pagando con tus tarjetas de crédito Itaú. Tenés hasta 12 cuotas sin intereses.\n\nVigencia: Del 12/01/2026 al 31/12/2026\n\nBeneficio: Hasta 12 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 12 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, MasterCard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
@@ -13351,114 +14017,6 @@
     ],
     "installments": 10,
     "validity": "Del 24/11/2026 al 31/12/2026",
-    "expired": false
-  },
-  {
-    "id": "itau-e7e71cb2",
-    "title": "Rookie",
-    "desc": "30 % con 6 Cuotas sin intereses\n\n29 al 30 de diciembre de 2026. Pagando con tus tarjetas de crédito de Itaú. Tenes 30% de ahorro y hasta 6 cuotas sin intereses. No aplican tiendas Outlet: Avda. Artigas c/ Gral Santos y Shopping Jardín (CDE).\n\nVigencia: Del 29/12/2026 al 30/12/2026\n\nBeneficio: 30% de ahorro + hasta 6 cuotas sin intereses\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/rookie_132x66.png",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=17096&c=30209",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "🏠 Hogar",
-    "discount_percent": 30,
-    "days": [
-      "Todos"
-    ],
-    "installments": 6,
-    "validity": "Del 29/12/2026 al 30/12/2026",
-    "expired": false
-  },
-  {
-    "id": "itau-2a47c299",
-    "title": "Nike",
-    "desc": "30 % con 6 Cuotas sin intereses\n\n29 al 30 de diciembre de 2026. Pagando con tus tarjetas de crédito de Itaú. Tenes 30% de ahorro y hasta 6 cuotas sin intereses. No aplican tiendas Outlet: Avda. Artigas c/ Gral Santos y Shopping Jardín (CDE).\n\nVigencia: Del 29/12/2026 al 30/12/2026\n\nBeneficio: 30% de ahorro + hasta 6 cuotas sin intereses\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/Nike.jpg",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=17096&c=1273",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "👗 Moda",
-    "discount_percent": 30,
-    "days": [
-      "Todos"
-    ],
-    "installments": 6,
-    "validity": "Del 29/12/2026 al 30/12/2026",
-    "expired": false
-  },
-  {
-    "id": "itau-09392b07",
-    "title": "360",
-    "desc": "30 % con 6 Cuotas sin intereses\n\n29 y 30 de diciembre de 2026. Pagando con tus tarjetas de crédito de Itaú. Tenes 30% de ahorro y hasta 6 cuotas sin intereses. No aplican tiendas Outlet: Universitarios del Chaco, Ruta Mariscal Estigarribia km 9, Félix Bogado 1912 e/ Picada Diarte, Avda. Pioneros del Este y Alejo García, Avda. Tomas Valle – Independencia y Ruta Py 01 – Villa Elisa.\n\nVigencia: Del 29/12/2026 al 30/12/2026\n\nBeneficio: 30% de ahorro + hasta 6 cuotas sin intereses\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/360sneaker_136x96.png",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=17097&c=30208",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "Otros",
-    "discount_percent": 30,
-    "days": [
-      "Todos"
-    ],
-    "installments": 6,
-    "validity": "Del 29/12/2026 al 30/12/2026",
-    "expired": false
-  },
-  {
-    "id": "itau-4ebb7eca",
-    "title": "Vans",
-    "desc": "30 % con 6 Cuotas sin intereses\n\n29 y 30 de diciembre de 2026. Pagando con tus tarjetas de crédito de Itaú. Tenes 30% de ahorro y hasta 6 cuotas sin intereses. No aplican tiendas Outlet: Universitarios del Chaco, Ruta Mariscal Estigarribia km 9, Félix Bogado 1912 e/ Picada Diarte, Avda. Pioneros del Este y Alejo García, Avda. Tomas Valle – Independencia y Ruta Py 01 – Villa Elisa.\n\nVigencia: Del 29/12/2026 al 30/12/2026\n\nBeneficio: 30% de ahorro + hasta 6 cuotas sin intereses\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/vans_136x96.png",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=17097&c=30918",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "Otros",
-    "discount_percent": 30,
-    "days": [
-      "Todos"
-    ],
-    "installments": 6,
-    "validity": "Del 29/12/2026 al 30/12/2026",
-    "expired": false
-  },
-  {
-    "id": "itau-c8d3269c",
-    "title": "Adidas",
-    "desc": "30 % con 6 Cuotas sin intereses\n\n29 y 30 de diciembre de 2026. Pagando con tus tarjetas de crédito de Itaú. Tenes 30% de ahorro y hasta 6 cuotas sin intereses. No aplican tiendas Outlet: Universitarios del Chaco, Ruta Mariscal Estigarribia km 9, Félix Bogado 1912 e/ Picada Diarte, Avda. Pioneros del Este y Alejo García, Avda. Tomas Valle – Independencia y Ruta Py 01 – Villa Elisa.\n\nVigencia: Del 29/12/2026 al 30/12/2026\n\nBeneficio: 30% de ahorro + hasta 6 cuotas sin intereses\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/LOGONUEVO136x9617f69c9d-4405-46ed-928e-e5a351455a2b.png",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=17097&c=31597",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "👗 Moda",
-    "discount_percent": 30,
-    "days": [
-      "Todos"
-    ],
-    "installments": 6,
-    "validity": "Del 29/12/2026 al 30/12/2026",
-    "expired": false
-  },
-  {
-    "id": "itau-d68dcda4",
-    "title": "Meta Sports",
-    "desc": "30 % con 6 Cuotas sin intereses\n\n29 y 30 de diciembre de 2026. Pagando con tus tarjetas de crédito de Itaú. Tenes 30% de ahorro y hasta 6 cuotas sin intereses. No aplican tiendas Outlet: Universitarios del Chaco, Ruta Mariscal Estigarribia km 9, Félix Bogado 1912 e/ Picada Diarte, Avda. Pioneros del Este y Alejo García, Avda. Tomas Valle – Independencia y Ruta Py 01 – Villa Elisa.\n\nVigencia: Del 29/12/2026 al 30/12/2026\n\nBeneficio: 30% de ahorro + hasta 6 cuotas sin intereses\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 6 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/MetaSports.png",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=17097&c=30207",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "🏋️ Deportes y fitness",
-    "discount_percent": 30,
-    "days": [
-      "Todos"
-    ],
-    "installments": 6,
-    "validity": "Del 29/12/2026 al 30/12/2026",
     "expired": false
   },
   {
@@ -14092,24 +14650,6 @@
     "expired": false
   },
   {
-    "id": "itau-b26db53d",
-    "title": "Assist Card",
-    "desc": "10 Cuotas sin intereses con 35 % Hasta\n\nDel 21 al 30 de diciembre. Pagando con tus tarjetas de crédito Itaú. Tenes hasta 35% de ahorro y hasta 10 cuotas sin intereses. Aplica para no capitados.\n\nVigencia: Del 18/02/2025 al 30/12/2026\n\nBeneficio: Tenes hasta 35% de ahorro y hasta 10 cuotas sin intereses\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 10 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/asssitcard_136x965fb525cf-3a87-43f3-a991-039791d3ffe4.png",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16087&c=31164",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "Otros",
-    "discount_percent": 35,
-    "days": [
-      "Todos"
-    ],
-    "installments": 10,
-    "validity": "Del 18/02/2025 al 30/12/2026",
-    "expired": false
-  },
-  {
     "id": "itau-35b6310d",
     "title": "Latam",
     "desc": "10 Cuotas sin intereses con tarjeta de crédito\n\nHasta el 31 de diciembre de 2026. Pagando con tus tarjetas de crédito Itaú. Tenés hasta 10 cuotas sin intereses y hasta 12 cuotas sin intereses con tarjetas American Express.\n\nVigencia: Del 11/02/2026 al 31/12/2026\n\nBeneficio: hasta 10 cuotas sin intereses\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 10 cuotas sin intereses y hasta 12 cuotas sin intereses con tarjetas de crédito American Express. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del POS de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
@@ -14125,24 +14665,6 @@
     ],
     "installments": 10,
     "validity": "Hasta el 31 de diciembre de 2026",
-    "expired": false
-  },
-  {
-    "id": "itau-c29b2a21",
-    "title": "Assist Card",
-    "desc": "50 % Hasta con 10 Cuotas sin intereses\n\nDel 21 al 30 de diciembre 2026. Pagando con tus tarjetas de crédito Itaú. Tenes hasta 50% de ahorro y hasta 10 cuotas sin intereses. Aplica para capitados.\n\nVigencia: Del 08/06/2025 al 30/12/2026\n\nBeneficio: Hasta 50% de ahorro y hasta 10 cuotas sin intereses.\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podés elegir pagar en hasta 10 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas. No acumulable con otras promociones.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/asssitcard_136x965fb525cf-3a87-43f3-a991-039791d3ffe4.png",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16370&c=31164",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "Otros",
-    "discount_percent": 50,
-    "days": [
-      "Todos"
-    ],
-    "installments": 10,
-    "validity": "Del 08/06/2025 al 30/12/2026",
     "expired": false
   },
   {
@@ -14530,93 +15052,21 @@
     "expired": false
   },
   {
-    "id": "itau-f3b47322",
-    "title": "TL Sports & Outdoors",
-    "desc": "30 % Hasta con tarjeta de crédito\n\nDel 26 al 30 de diciembre de 2026. Pagando con tus tarjetas de crédito Itaú. Tenés 25% de ahorro + 5% pagando con GPAY y APPLE PAY + hasta 10 cuotas sin intereses. Aplica 15% en productos de la marca ON.\n\nVigencia: Del 19/10/2023 al 30/12/2026\n\nBeneficio: Tenés 25% de ahorro + 5% pagando con GPAY y APPLE PAY + hasta 10 cuotas sin intereses\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podes elegir pagar en hasta 10 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del POS de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus repectivos programas. No acumulable con otras promociones.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/LOGO_TLSPORT_136x96.png",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=14763&c=1493",
+    "id": "itau-c587141b",
+    "title": "La Cabrera",
+    "desc": "40 % Hasta con tarjeta de crédito\n\nDel 1 al 31 de enero de 2027. Pagando con tus tarjetas de crédito Itaú. Tenes 30% de ahorro con tu AMEX ORO y un 10% adicional con AMEX PLATINUM. Aplica solo a Amex Platinum y Amex Oro. No acumulable con otras promociones.\n\nVigencia: Del 01/01/2027 al 31/01/2027\n\nBeneficio: Tenes 30% de ahorro con tu AMEX GOLD y un 10% adicional con AMEX PLATINUM.\n\nBases y condiciones: Aplica para compras realizadas a través del pos de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus respectivos programas.",
+    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/La_Cabrera_136x96-01.jpg",
+    "href": "https://www.itau.com.py/beneficios2/Detalle?b=16921&c=1115",
     "bankId": "itau",
     "bankShort": "Itaú",
     "bankColor": "#FF6B00",
-    "category": "🏋️ Deportes y fitness",
-    "discount_percent": 30,
+    "category": "Otros",
+    "discount_percent": 40,
     "days": [
       "Todos"
     ],
-    "installments": 10,
-    "validity": "Del 19/10/2023 al 30/12/2026",
-    "expired": false
-  },
-  {
-    "id": "itau-95e2bc4f",
-    "title": "Quiksilver",
-    "desc": "30 % Hasta con tarjeta de crédito\n\nDel 26 al 30 de diciembre de 2026. Pagando con tus tarjetas de crédito Itaú. Tenés 25% de ahorro + 5% pagando con GPAY y APPLE PAY + hasta 10 cuotas sin intereses. Aplica 15% en productos de la marca ON.\n\nVigencia: Del 19/10/2023 al 30/12/2026\n\nBeneficio: Tenés 25% de ahorro + 5% pagando con GPAY y APPLE PAY + hasta 10 cuotas sin intereses\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podes elegir pagar en hasta 10 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del POS de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus repectivos programas. No acumulable con otras promociones.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/Quiksilver_136x96px.jpg",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=14763&c=30019",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "📱 Tecnología",
-    "discount_percent": 30,
-    "days": [
-      "Todos"
-    ],
-    "installments": 10,
-    "validity": "Del 19/10/2023 al 30/12/2026",
-    "expired": false
-  },
-  {
-    "id": "itau-01d9f6b9",
-    "title": "TL Home",
-    "desc": "30 % Hasta con tarjeta de crédito\n\nDel 26 al 30 de diciembre de 2026. Pagando con tus tarjetas de crédito Itaú. Tenés 25% de ahorro + 5% pagando con GPAY y APPLE PAY + hasta 10 cuotas sin intereses. Aplica 15% en productos de la marca ON.\n\nVigencia: Del 19/10/2023 al 30/12/2026\n\nBeneficio: Tenés 25% de ahorro + 5% pagando con GPAY y APPLE PAY + hasta 10 cuotas sin intereses\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podes elegir pagar en hasta 10 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del POS de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus repectivos programas. No acumulable con otras promociones.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/logo.136x96f17bc62d-ec86-4db6-a4a5-0f665d1105e9.png",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=14763&c=31260",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "📱 Tecnología",
-    "discount_percent": 30,
-    "days": [
-      "Todos"
-    ],
-    "installments": 10,
-    "validity": "Del 19/10/2023 al 30/12/2026",
-    "expired": false
-  },
-  {
-    "id": "itau-737784eb",
-    "title": "Henley",
-    "desc": "30 % Hasta con tarjeta de crédito\n\nDel 26 al 30 de diciembre de 2026. Pagando con tus tarjetas de crédito Itaú. Tenés 25% de ahorro + 5% pagando con GPAY y APPLE PAY + hasta 10 cuotas sin intereses. Aplica 15% en productos de la marca ON.\n\nVigencia: Del 19/10/2023 al 30/12/2026\n\nBeneficio: Tenés 25% de ahorro + 5% pagando con GPAY y APPLE PAY + hasta 10 cuotas sin intereses\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podes elegir pagar en hasta 10 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del POS de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus repectivos programas. No acumulable con otras promociones.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/henley_136x960632e847-469e-4c89-ad06-dbd62028e9b0.png",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=14763&c=31148",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "📱 Tecnología",
-    "discount_percent": 30,
-    "days": [
-      "Todos"
-    ],
-    "installments": 10,
-    "validity": "Del 19/10/2023 al 30/12/2026",
-    "expired": false
-  },
-  {
-    "id": "itau-a8582d11",
-    "title": "Hoka",
-    "desc": "30 % Hasta con tarjeta de crédito\n\nDel 26 al 30 de diciembre de 2026. Pagando con tus tarjetas de crédito Itaú. Tenés 25% de ahorro + 5% pagando con GPAY y APPLE PAY + hasta 10 cuotas sin intereses. Aplica 15% en productos de la marca ON.\n\nVigencia: Del 19/10/2023 al 30/12/2026\n\nBeneficio: Tenés 25% de ahorro + 5% pagando con GPAY y APPLE PAY + hasta 10 cuotas sin intereses\n\nBases y condiciones: *Con tus tarjetas de crédito Itaú podes elegir pagar en hasta 10 cuotas sin intereses. La cantidad de cuotas la elegís al momento de la compra. Aplica para compras realizadas a través del POS de Bancard. No incluye tarjetas pre – pagas. Las tarjetas de crédito que acumulan puntos son Visa Infinite, Interventajas, American Express (Platinum, Gold y Green), Visa Platinum, Mastercard Black, afinidad Club Centenario y Touring. Las tarjetas de crédito con las afinidades LATAM y Aadvantage acumulan en sus repectivos programas. No acumulable con otras promociones.",
-    "img": "https://www.secure.itau.com.py/24horasinternet_motor/Imagenes/hoka.136x964002457d-c075-43e9-9de3-2d5a474eec4c.png",
-    "href": "https://www.itau.com.py/beneficios2/Detalle?b=14763&c=31740",
-    "bankId": "itau",
-    "bankShort": "Itaú",
-    "bankColor": "#FF6B00",
-    "category": "📱 Tecnología",
-    "discount_percent": 30,
-    "days": [
-      "Todos"
-    ],
-    "installments": 10,
-    "validity": "Del 19/10/2023 al 30/12/2026",
+    "installments": null,
+    "validity": "Del 01/01/2027 al 31/01/2027",
     "expired": false
   },
   {
@@ -20114,7 +20564,7 @@
   {
     "id": "personalpay-c5820fa3",
     "title": "Megas de regalo",
-    "desc": "Megas de regalo por compras y transacciones desde Personal Pay · Todos los días.\nVigencia:\n- Desde el 01 de enero al 31 de diciembre del 2026.\n\nCondiciones:\n- Promoción válida para todos los clientes de Telefonía Personal (Prepago y Pospagos) Rango de transacciones para acceder al beneficio.\n\nBeneficios:\n- ­ Megas de regalo por compras y transacciones desde Personal Pay.\n- ­ Aplica todos los días a estas transacciones Transferencias, Giro de dinero, Compras en comercios, Recarga, pago de servicios. (estos podrían sufrir modificación previo acuerdo entre Personal y Personal Pay)\n\nTope de compra:\n- Sin Tope de compras\n\nModalidad:\n- Los megas se acreditan directo como saldo, puede ser visualizado desde la App de Tienda Personal o marcando *454#.\n\nObservaciones:\n- La promoción NO ES ACUMULABLE con otras promociones.\n- Las condiciones y/o beneficios podrán ser modificados o ajustados sin aviso previo y a exclusivo criterio de Personal pay.\n- Las eventuales modificaciones serán informadas a los clientes a través de los medios que Personal pay considere necesario.\n- Cualquier situación no prevista en estas Bases y condiciones será resulta por Personal Pay a su solo arbitrio.­",
+    "desc": "Megas de regalo por compras y transacciones desde Personal Pay · Todos los días.\nVigencia:\n- Hasta 31 de diciembre del 2027.\n\nCondiciones:\n- Promoción válida para todos los clientes de Telefonía Personal (Prepago y Pospagos) Rango de transacciones para acceder al beneficio.\n\nBeneficios:\n- ­ Megas de regalo por compras y transacciones desde Personal Pay.\n- ­ Aplica todos los días a estas transacciones Transferencias, Giro de dinero, Compras en comercios, Recarga, pago de servicios. (estos podrían sufrir modificación previo acuerdo entre Personal y Personal Pay)\n\nTope de compra:\n- Sin Tope de compras\n\nModalidad:\n- Los megas se acreditan directo como saldo, puede ser visualizado desde la App de Tienda Personal o marcando *454#.\n\nObservaciones:\n- La promoción NO ES ACUMULABLE con otras promociones.\n- Las condiciones y/o beneficios podrán ser modificados o ajustados sin aviso previo y a exclusivo criterio de Personal pay.\n- Las eventuales modificaciones serán informadas a los clientes a través de los medios que Personal pay considere necesario.\n- Cualquier situación no prevista en estas Bases y condiciones será resulta por Personal Pay a su solo arbitrio.­",
     "img": "https://www.personal.com.ar/content/dam/cms-personal-pay/paraguay/beneficios/personal.svg",
     "href": "https://www.personal.com.py/pay/megas-regalo.html",
     "bankId": "personalpay",
@@ -20126,7 +20576,7 @@
       "Todos"
     ],
     "installments": null,
-    "validity": "Desde el 01 de enero al 31 de diciembre del 2026",
+    "validity": null,
     "expired": false
   },
   {
@@ -20204,7 +20654,7 @@
   {
     "id": "personalpay-0a10e976",
     "title": "descuento en Punto Farma",
-    "desc": "20% de descuento + 3gb de regalo pagando con QR de Personal PayTODOS LOS  · Miercoles.\nVigencia:\n- Hasta el 31 de diciembre de 2026\n\nBeneficios:\n- Durante la vigencia de la promoción:\n- 20% de descuento pagando con QR de Personal Pay. Los miércoles.\n- + 3GB de regalo por compras desde Gs. 50.000\n\nTope de compra:\n- Sin Tope de compra\n\nObservaciones:\n- Aplica los días miércoles\n- Valido vía QR Personal Pay.\n- compra mínima Gs. 50.000\n- 3GB: 1 acreditación por cliente por día de promo\n- 3GB solo miércoles y exclusivo telefonía Personal\n- Modalidad descuento en caja.\n- Promoción válida para la Cadena Punto Farma en todos sus puntos de venta, APP Call Center y compras realizadas desde su página www.puntofarma.com.py\n- La promoción es válida para los pagos realizados a través de los dispositivos de la red Bancard y Dinelco via QR desde la App de Personal Pay\n- Las condiciones y/o beneficios podrán ser modificados o ajustados sin aviso previo y a exclusivo criterio de Personal pay.\n- Las eventuales modificaciones serán informadas a los clientes a través de los medios que Personal pay considere necesario.\n- Cualquier situación no prevista en estas Bases y condiciones será resulta por Personal Pay a su solo arbitrio\n- La promoción NO ES ACUMULABLE con otras promociones.",
+    "desc": "20% de descuento + 3gb de regalo pagando con QR de Personal PayTODOS LOS  · Miercoles.\nVigencia:\n- Hasta el 31 de junio de 2027\n\nBeneficios:\n- Durante la vigencia de la promoción:\n- 20% de descuento pagando con QR de Personal Pay. Los miércoles.\n- + 3GB de regalo por compras desde Gs. 50.000\n\nTope de compra:\n- Sin Tope de compra\n\nObservaciones:\n- Aplica los días miércoles\n- Valido vía QR Personal Pay.\n- compra mínima Gs. 50.000\n- 3GB: 1 acreditación por cliente por día de promo\n- 3GB solo miércoles y exclusivo telefonía Personal\n- Modalidad descuento en caja.\n- Promoción válida para la Cadena Punto Farma en todos sus puntos de venta, APP Call Center y compras realizadas desde su página www.puntofarma.com.py\n- La promoción es válida para los pagos realizados a través de los dispositivos de la red Bancard y Dinelco via QR desde la App de Personal Pay\n- Las condiciones y/o beneficios podrán ser modificados o ajustados sin aviso previo y a exclusivo criterio de Personal pay.\n- Las eventuales modificaciones serán informadas a los clientes a través de los medios que Personal pay considere necesario.\n- Cualquier situación no prevista en estas Bases y condiciones será resulta por Personal Pay a su solo arbitrio\n- La promoción NO ES ACUMULABLE con otras promociones.",
     "img": "https://www.personal.com.ar/content/dam/cms-personal-pay/paraguay/beneficios/punto-farma.svg",
     "href": "https://www.personal.com.py/pay/punto-farma-descto.html",
     "bankId": "personalpay",
@@ -20216,7 +20666,7 @@
       "Miércoles"
     ],
     "installments": null,
-    "validity": "Hasta el 31 de diciembre de 2026",
+    "validity": "Hasta el 31 de junio de 2027",
     "expired": false
   },
   {
@@ -20312,7 +20762,7 @@
   {
     "id": "personalpay-25b6c8ba",
     "title": "Liberato",
-    "desc": "20% de descuento pagando con QR de Personal Pay. · Lunes a jueves.\nVigencia:\n- Del 14 de abril de 2025 al 31 de diciembre de 2026.\n\nBeneficios:\n- 20% de descuento, pagando con QR de Personal Pay. De lunes a jueves. Aplica a las marcas de Liberato Basics, Lacoste, Tommy Hilfiger y Liberato.\n\nTope de compra:\n- Sin Tope de compras\n\nObservaciones:\n- Aplica a pagos con QR de Personal Pay\n- Aplica de lunes a jueves\n- Modalidad descuento en caja.\n- Aplica a las marcas de Liberato Basics, Lacoste, Tommy Hilfiger y Liberato.\n- La promoción es válida para los pagos realizados a través de los dispositivos de la red Bancard y Dinelco.\n- Las condiciones y/o beneficios podrán ser modificados o ajustados sin aviso previo y a exclusivo criterio de Personal pay.\n- Las eventuales modificaciones serán informadas a los clientes a través de los medios que Personal pay considere necesario.\n- Cualquier situación no prevista en estas Bases y condiciones será resulta por Personal Pay a su solo arbitrio.\n- La promoción NO ES ACUMULABLE con otras promociones.",
+    "desc": "20% de descuento pagando con QR de Personal Pay. · Lunes a jueves.\nVigencia:\n- Hasta el 31 de diciembre de 2027.\n\nBeneficios:\n- 20% de descuento, pagando con QR de Personal Pay. De lunes a jueves. Aplica a las marcas de Liberato Basics, Lacoste, Tommy Hilfiger y Liberato.\n\nTope de compra:\n- Sin Tope de compras\n\nObservaciones:\n- Aplica a pagos con QR de Personal Pay\n- Aplica de lunes a jueves\n- Modalidad descuento en caja.\n- Aplica a las marcas de Liberato Basics, Lacoste, Tommy Hilfiger y Liberato.\n- La promoción es válida para los pagos realizados a través de los dispositivos de la red Bancard y Dinelco.\n- Las condiciones y/o beneficios podrán ser modificados o ajustados sin aviso previo y a exclusivo criterio de Personal pay.\n- Las eventuales modificaciones serán informadas a los clientes a través de los medios que Personal pay considere necesario.\n- Cualquier situación no prevista en estas Bases y condiciones será resulta por Personal Pay a su solo arbitrio.\n- La promoción NO ES ACUMULABLE con otras promociones.",
     "img": "https://www.personal.com.ar/content/dam/cms-personal-pay/paraguay/beneficios/liberato.png",
     "href": "https://www.personal.com.py/pay/liberato.html",
     "bankId": "personalpay",
@@ -20327,7 +20777,7 @@
       "Miércoles"
     ],
     "installments": null,
-    "validity": "Del 14 de abril de 2025 al 31 de diciembre de 2026",
+    "validity": "Hasta el 31 de diciembre de 2027",
     "expired": false
   },
   {
@@ -20428,7 +20878,7 @@
   {
     "id": "personalpay-0816e73d",
     "title": "Get Fit",
-    "desc": "10% de descuento, pagando con QR Personal Pay. · Todos los días.\nVigencia:\n- ­ Del 10 de abril de 2025 al 31 de diciembre de 2026.\n\nBeneficios:\n- 10% de descuento, pagando con QR de Personal Pay. Aplica a pagos mensuales, valido en planes de musculación y funcional.\n\nTope de compra:\n- Sin Tope de compras\n\nObservaciones:\n- Aplica a pagos con QR de Personal Pay\n- Aplica todos los días\n- Modalidad descuento en caja.\n- Aplica a pagos mensuales, valido en planes de musculación y funcional.\n- La promoción es válida para los pagos realizados a través de los dispositivos de la red Bancard y Dinelco.\n- Las condiciones y/o beneficios podrán ser modificados o ajustados sin aviso previo y a exclusivo criterio de Personal pay.\n- Las eventuales modificaciones serán informadas a los clientes a través de los medios que Personal pay considere necesario.\n- Cualquier situación no prevista en estas Bases y condiciones será resulta por Personal Pay a su solo arbitrio.\n- La promoción NO ES ACUMULABLE con otras promociones.",
+    "desc": "10% de descuento, pagando con QR Personal Pay. · Todos los días.\nVigencia:\n- ­Hasta el 31 de diciembre de 2027.\n\nBeneficios:\n- 10% de descuento, pagando con QR de Personal Pay. Aplica a pagos mensuales, valido en planes de musculación y funcional.\n\nTope de compra:\n- Sin Tope de compras\n\nObservaciones:\n- Aplica a pagos con QR de Personal Pay\n- Aplica todos los días\n- Modalidad descuento en caja.\n- Aplica a pagos mensuales, valido en planes de musculación y funcional.\n- La promoción es válida para los pagos realizados a través de los dispositivos de la red Bancard y Dinelco.\n- Las condiciones y/o beneficios podrán ser modificados o ajustados sin aviso previo y a exclusivo criterio de Personal pay.\n- Las eventuales modificaciones serán informadas a los clientes a través de los medios que Personal pay considere necesario.\n- Cualquier situación no prevista en estas Bases y condiciones será resulta por Personal Pay a su solo arbitrio.\n- La promoción NO ES ACUMULABLE con otras promociones.",
     "img": "https://www.personal.com.ar/content/dam/cms-personal-pay/paraguay/beneficios/getfit.png",
     "href": "https://www.personal.com.py/pay/getfit.html",
     "bankId": "personalpay",
@@ -20440,7 +20890,7 @@
       "Todos"
     ],
     "installments": null,
-    "validity": "Del 10 de abril de 2025 al 31 de diciembre de 2026",
+    "validity": "Hasta el 31 de diciembre de 2027",
     "expired": false
   },
   {
@@ -20482,7 +20932,7 @@
   {
     "id": "personalpay-4a6cf36e",
     "title": "2x1 en Cinemark",
-    "desc": "2x1 en compra de entradas. · Todos los días.\nVigencia:\n- Del 5 de octubre al 31 de diciembre de 2026.\n\nBeneficios:\n- 2x1 en compra de entradas para todos los clientes que paguen con su tarjeta de debito virtual de Personal Pay.\n\nDía:\n- Todos los días.\n\nTope de compra:\n- Tope de una promo 2x1 por transacción. Sin tope de transacciones por día.\n\nObservaciones:\n- Aplica a compra de entradas en la web y en la app de Cinemark, beneficio exclusivo pagando con la tarjeta de débito virtual de Personal Pay.\n- Para acceder al beneficio la tarjera de debito virtual de Personal Pay debe estar catastrada en la web/app de Cinemark.\n- Beneficio todos los días el precio del 2x1 aplica sobre la tarifa full Price del cine y formato.\n- Aplica solo en Cinemark Paseo la Galería.\n- Aplica sala 2D-3D y XD, 2x1 sobre full price del formato. Precio adulto, fin de semana.\n- No válido para películas con restricción, contenidos alternativos, estrenos, preventas o preestrenos. No aplica en feriados. No acumulable con otras promociones.\n- Las condiciones y/o beneficios podrán ser modificados o ajustados sin aviso previo y a exclusivo criterio de Personal pay.\n- Las eventuales modificaciones serán informadas a los clientes a través de los medios que Personal pay considere necesario.\n- Cualquier situación no prevista en estas Bases y condiciones será resulta por Personal Pay a su solo arbitrio.\n- La promoción NO ES ACUMULABLE con otras promociones.",
+    "desc": "2x1 en compra de entradas. · Todos los días.\nVigencia:\n- Hasta el 31 de enero de 2027.\n\nBeneficios:\n- 2x1 en compra de entradas para todos los clientes que paguen con su tarjeta de debito virtual de Personal Pay.\n\nDía:\n- Todos los días.\n\nTope de compra:\n- Tope de una promo 2x1 por transacción. Sin tope de transacciones por día.\n\nObservaciones:\n- Aplica a compra de entradas en la web y en la app de Cinemark, beneficio exclusivo pagando con la tarjeta de débito virtual de Personal Pay.\n- Para acceder al beneficio la tarjera de debito virtual de Personal Pay debe estar catastrada en la web/app de Cinemark.\n- Beneficio todos los días el precio del 2x1 aplica sobre la tarifa full Price del cine y formato.\n- Aplica solo en Cinemark Paseo la Galería.\n- Aplica sala 2D-3D y XD, 2x1 sobre full price del formato. Precio adulto, fin de semana.\n- No válido para películas con restricción, contenidos alternativos, estrenos, preventas o preestrenos. No aplica en feriados. No acumulable con otras promociones.\n- Las condiciones y/o beneficios podrán ser modificados o ajustados sin aviso previo y a exclusivo criterio de Personal pay.\n- Las eventuales modificaciones serán informadas a los clientes a través de los medios que Personal pay considere necesario.\n- Cualquier situación no prevista en estas Bases y condiciones será resulta por Personal Pay a su solo arbitrio.\n- La promoción NO ES ACUMULABLE con otras promociones.",
     "img": "https://www.personal.com.ar/content/dam/cms-personal-pay/paraguay/beneficios/cinemark-vc.png",
     "href": "https://www.personal.com.py/pay/cinemark.html",
     "bankId": "personalpay",
@@ -20494,7 +20944,7 @@
       "Todos"
     ],
     "installments": null,
-    "validity": "Del 5 de octubre al 31 de diciembre de 2026",
+    "validity": "Hasta el 31 de enero de 2027",
     "expired": false
   }
 ]
