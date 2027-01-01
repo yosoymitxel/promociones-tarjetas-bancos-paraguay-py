@@ -1,4 +1,4 @@
-# APK de Promos: una app Android (Capacitor) que abre https://yosoymitxel.github.io/promociones-tarjetas-bancos-paraguay-py/
+# APK de Hoy con Tarjeta: una app Android (Capacitor) que abre https://yosoymitxel.github.io/promociones-tarjetas-bancos-paraguay-py/
 # Carga el sitio publicado, así que se actualiza sola con cada cambio de la web; el APK solo se
 # vuelve a compilar al tocar este archivo o a mano (Actions → APK → Run workflow).
 # Firma: secretos ANDROID_KEYSTORE_B64 y ANDROID_KEYSTORE_PASSWORD (alias "app"). Sin ellos se firma
@@ -15,7 +15,7 @@ permissions:
   contents: write
 
 env:
-  APP_NAME: Promos
+  APP_NAME: Hoy con Tarjeta
   APP_ID: py.yosoymitxel.promos
   APP_URL: https://yosoymitxel.github.io/promociones-tarjetas-bancos-paraguay-py/
   APK_FILE: promos.apk
@@ -73,5 +73,5 @@ jobs:
       - uses: softprops/action-gh-release@v2
         with:
           tag_name: v1.0.${{ github.run_number }}
-          name: Promos 1.0.${{ github.run_number }}
+          name: Hoy con Tarjeta 1.0.${{ github.run_number }}
           files: ${{ env.APK_FILE }}
