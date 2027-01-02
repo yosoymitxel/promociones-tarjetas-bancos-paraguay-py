@@ -6839,6 +6839,22 @@
     "expired": false
   },
   {
+    "id": "eclub-6751311e",
+    "title": "Reintegro comisión Cobros QR",
+    "desc": "Te reintegramos la comisión de todos los cobros que hagas con tu cuenta eCLUB! Sin limite de reintegro 🙂",
+    "img": "https://eclub.com.py/wp-content/uploads/2025/11/google-pay-e1791034039179-150x150.png",
+    "href": "https://eclub.com.py/wp-content/uploads/2026/12/ByC-COBROS-QR-.pdf",
+    "bankId": "eclub",
+    "bankShort": "eClub",
+    "bankColor": "#EC4899",
+    "category": "Otros",
+    "discount_percent": null,
+    "days": [],
+    "installments": null,
+    "validity": null,
+    "expired": false
+  },
+  {
     "id": "gnb-60286603",
     "title": "Casa Rica - Fiestas Ricas - Sorteo 0km",
     "desc": "Acumulación de cupón adicional por cada compra a partir de Gs. 250.000 abonada con tarjetas de crédito Banco GNB Paraguay.\n \nDel 26 de octubre del 2026 al 13 de enero del 2027.\n\nEl ganador del premio final obtendrá, sin costo, un (1) año de seguro automotor para el vehículo sorteado (Mercedes-Benz GLA 200 Año Modelo 2027), será otorgado únicamente en caso de que el cupón ganador haya sido generado mediante una compra abonada con una tarjeta de crédito Banco GNB Paraguay.\nPagos realizados con tarjetas de crédito del Banco GNB Paraguay S.A.E.C.A.\nPagos realizados con tarjetas de crédito físicas, Apple Pay, Google Pay y/o QR en POS adheridos a la procesadora BANCARD.\nNo participan de la promoción las tarjetas débito, crédito de afinidades Empresariales, Corporativas, Gift Card, Gourmet Card y Prepagas.\nPara más información sobre el sorteo y sus condiciones de participación, acceda al siguiente enlace: casarica.com.py/celebra-como-te-mereces",
